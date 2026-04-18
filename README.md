@@ -23,26 +23,23 @@ Para instalar o módulo no Foundry, são necessários alguns passos simples:
 ### Para que este módulo funcione, o módulo Babele deve estar instalado.
 
 ## Compêndios traduzidos
-Estes são os compêndios que traduzi até agora. Tentarei formular as limitações em subitens.
 
 #### **Criação de Personagem**
 ##### - Classes
-##### - Habilidades (Será modificado para Poderes em uma próxima atualização, de acordo com os novos termos da Jambo Editora).
+##### - Poderes
 ##### - Feitiços
-##### - Habilidades Heroicas  (Será modificado para Poderes Heroicos em uma próxima atualização, de acordo com os novos termos da Jambo Editora).
+##### - Poderes Heroicos
 
 #### **Equipamento**
 ##### - Equipamento Básico
 ##### - Consumíveis
-##### - Tecnosferas (Ainda não traduzido)
-##### - Hoplosferas (Ainda não traduzido)
+##### - Tecnosferas
+##### - Hoplosferas
 ##### - Módulos de Veículo
 
 #### **Ferramentas do Mestre**
 ##### - Narrador 
 ##### >> Feitiços de NPC traduzidos
 ##### - Tabelas
-##### >> Alquimia (Alvo) e Alquimia (Efeito) Traduzidos. Ainda faltam: Efeito de Iguaria, Aposta, Sabor do Ingrediente e Hoploesferas Aleatórias.
   
 #### **Diários (Journals)**
-#####  Nenhuma dos Handouts de Regras foi traduzido ainda. Isso será feito em uma atualização posterior.
