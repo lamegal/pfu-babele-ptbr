@@ -1,0 +1,245 @@
+{
+  "label": "Efeitos de Personagem",
+  "mapping": {
+    "": "system.folder"
+  },
+  "folders": {
+    "Absorption": "Absorção",
+    "Accuracy Bonuses": "Bônus de Precisão",
+    "Affinities": "Afinidades",
+    "Attributes": "Atributos",
+    "Damage Bonuses": "Bônus de Dano",
+    "Immunity": "Imunidade",
+    "Improve Defenses": "Melhoria de Defesa",
+    "NPC Bonuses": "Bônus de PNJ",
+    "Resistance": "Resistência",
+    "Special": "Especial",
+    "Status Effect Immunities": "Imunidade a Efeitos de Condições",
+    "Vulnerability": "Vulnerabilidade",
+    "Weakness": "Fraqueza"
+  },
+  "entries": {
+    "0WU6Pa5rwEi5Fryo": {
+      "name": "Aumento de Dano Corpo a Corpo"
+    },
+    "2sXIFIXiWxRHt8CP": {
+      "name": "Fraqueza contra Veneno"
+    },
+    "3BnJm5HkDhJfm1U1": {
+      "name": "Limite Base de AST"
+    },
+    "3UDw6t6oOCavbBrB": {
+      "name": "Imunidade a Fogo"
+    },
+    "3tAzuVaQvBJcMCDc": {
+      "name": "Aumento de DEF/DEF M."
+    },
+    "3tMyw1mCjd7SfGTD": {
+      "name": "Resistência a Ar"
+    },
+    "3xPA7x9S3fggYHkX": {
+      "name": "Resistência a Veneno"
+    },
+    "4G5iaieFDwGiIVrw": {
+      "name": "Aumento de AST"
+    },
+    "4uRdxtsvkZvEA3yC": {
+      "name": "Absorção de Luz"
+    },
+    "51J6SZkx7gIRTosK": {
+      "name": "Imunidade a Raio"
+    },
+    "62RZnGQvUWIEyeJ7": {
+      "name": "Aumento de Teste de Precisão"
+    },
+    "64onPfJ9EH45XVgW": {
+      "name": "Escudo Zero"
+    },
+    "6JCfyn7Ewt0AJndC": {
+      "name": "Fraqueza contra Físico"
+    },
+    "6csFHmRlLRQ0FhQh": {
+      "name": "Aumento de DEF M."
+    },
+    "6yf1uUJP4vxmU3eW": {
+      "name": "Resistência Física"
+    },
+    "7Vp8dQTW2uTxURrt": {
+      "name": "Vulnerabilidade a Trevas"
+    },
+    "8VUidC7jGyZyDb56": {
+      "name": "Lobo Solitário"
+    },
+    "9JSSN3qPJS2hlzcD": {
+      "name": "Imunidade a Luz"
+    },
+    "9rWD6UhHYa6sM5JY": {
+      "name": "Absorção de Ar"
+    },
+    "AJ3s10l6VtnmFvHg": {
+      "name": "Absorção Física"
+    },
+    "AuQKRUK8sgtUttt3": {
+      "name": "Imunidade a Veneno"
+    },
+    "BOVKFGdnuk8xq5EX": {
+      "name": "Limite Base de VON"
+    },
+    "BVOW692emrw4yxR0": {
+      "name": "Fraqueza contra Gelo"
+    },
+    "FAfKTXxluiqIVP5t": {
+      "name": "Resistência a Fogo"
+    },
+    "FcQbi9hwRJQwmqYA": {
+      "name": "Vulnerabilidade a Gelo"
+    },
+    "H3SJ1fej3GSyHdKG": {
+      "name": "Resistência a Terra"
+    },
+    "JjpKM7hPmzGKt5X3": {
+      "name": "Aumento de Teste Aberto"
+    },
+    "Ki4ReDF50Qs3Ec4B": {
+      "name": "Imunidade a Atordoamento"
+    },
+    "LKQT6lPRU0kp3v4k": {
+      "name": "Absorção de Fogo"
+    },
+    "MRNCMGIcZStGVV9J": {
+      "name": "Fraqueza contra Raio"
+    },
+    "QWbVVZRRKhxwjQAp": {
+      "name": "Imunidade a Lentidão"
+    },
+    "QrEztsujMpK33cpj": {
+      "name": "Resistência a Raio"
+    },
+    "Rs2GMpu0M7aLHFEC": {
+      "name": "Imunidade a Trevas"
+    },
+    "SDc9JdC2tHXUi5xk": {
+      "name": "Imunidade Física"
+    },
+    "SWdZeuJTEq1ig6S8": {
+      "name": "Resistência a Gelo"
+    },
+    "T00l4CRwbgCuXGQJ": {
+      "name": "Imunidade a Gelo"
+    },
+    "Ujw6SLorSRl0zQ7q": {
+      "name": "Imunidade a Envenenamento"
+    },
+    "UwPbW3l5dOc5TawO": {
+      "name": "Limite Base de DES"
+    },
+    "VFfFrNxSyFsBz4jP": {
+      "name": "Absorção de Trevas"
+    },
+    "VhdH4DOOCAJMd197": {
+      "name": "Absorção de Gelo"
+    },
+    "Xab6AwcRhoxVhygu": {
+      "name": "Resistência a Luz"
+    },
+    "YpXM5ClzMzIcwCgd": {
+      "name": "Fraqueza contra Terra"
+    },
+    "ZCe1E7RtKJLMgcn8": {
+      "name": "Imunidade a Ar"
+    },
+    "aI4tsuVswH5gfGab": {
+      "name": "Fraqueza contra Ar"
+    },
+    "aPBdnNy1hA8aRctl": {
+      "name": "Fraqueza contra Luz"
+    },
+    "ax706lkF7lv1c2nn": {
+      "name": "Vulnerabilidade Física"
+    },
+    "azrYbcObDaVQ5GBG": {
+      "name": "Imunidade a Fraqueza"
+    },
+    "bFR5xZ1WYfDZWrru": {
+      "name": "Aumento de Teste Oposto"
+    },
+    "biHVxEgwxC1Px9ZW": {
+      "name": "Aumento de Dano à Distância"
+    },
+    "c9zl1Xr8nOK66ED1": {
+      "name": "Aumento de Teste de Magia"
+    },
+    "dAFACJSQzCbcU9We": {
+      "name": "Fraqueza contra Fogo"
+    },
+    "fBbLvII5LUEqInQQ": {
+      "name": "Resistência a Trevas"
+    },
+    "fUx1ict8YZdCMif8": {
+      "name": "Absorção de Raio"
+    },
+    "gDHa66naYcyypisK": {
+      "name": "Vulnerabilidade a Ar"
+    },
+    "gJLXjO1eEGbwZagp": {
+      "name": "PNJ Personalizado"
+    },
+    "hQ4zcpGgtwoEOgbR": {
+      "name": "Aumento de Dano de Feitiço"
+    },
+    "hX70STpGG5fgAAkp": {
+      "name": "Aumento de VIG"
+    },
+    "k2lBFehmZtleydxx": {
+      "name": "Vulnerabilidade a Fogo"
+    },
+    "kGH0nvB5UPJsPDw2": {
+      "name": "Vulnerabilidade a Terra"
+    },
+    "muWeWDQSvZDY0IcI": {
+      "name": "Limite Base de VIG"
+    },
+    "nNIwjuUtBXu2yGiP": {
+      "name": "Vulnerabilidade a Raio"
+    },
+    "nNMbClOSsYJtQnHV": {
+      "name": "Absorção de Terra"
+    },
+    "nXxz7GyqeIGtQpMG": {
+      "name": "Aumento de VON"
+    },
+    "obBS9muc9G5Gn4FK": {
+      "name": "Aumento de Todos os Testes"
+    },
+    "q1gdoj3MrrAHspQg": {
+      "name": "Vulnerabilidade a Veneno"
+    },
+    "qDOeYhLhY3YX9ro2": {
+      "name": "Absorção de Veneno"
+    },
+    "qJIxAZ2HjnYsbhOB": {
+      "name": "Vulnerabilidade a Luz"
+    },
+    "u23K63sVpVJTN5fh": {
+      "name": "Aumento de DEF"
+    },
+    "u4z5KLTgwzfo9VZs": {
+      "name": "Imunidade a Furioso"
+    },
+    "vv2cqUDHaCJLmEYw": {
+      "name": "Aumento de DES"
+    },
+    "wzssNEeWqZqJEHgJ": {
+      "name": "Imunidade a Terra"
+    },
+    "yQzTwETS2QzFY6YW": {
+      "name": "Aumento de Todo Dano"
+    },
+    "zFQpa3KcSAmBCWdE": {
+      "name": "Fraqueza contra Trevas"
+    },
+    "zSg3jNvLG1FtqOAz": {
+      "name": "Imunidade a Abalado"
+    }
+  }
+}

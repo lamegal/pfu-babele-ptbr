@@ -1,0 +1,25 @@
+{
+  "actor": {},
+  "item": {
+    "0": {
+      "key": "source",
+      "value": "system.source.value"
+    },
+    "1": {
+      "key": "summary",
+      "value": "system.summary.value"
+    },
+    "2": {
+      "key": "description",
+      "value": "system.description"
+    },
+    "3": {
+      "key": "class",
+      "value": "system.class.value"
+    },
+    "4": {
+      "key": "requirement",
+      "value": "system.requirement.value"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "label": "Tabelas",
+  "folders": {},
+  "entries": {
+    "LeFYrfI8SzWK4GAa": {
+      "name": "Efeito de Iguaria",
+      "description": "<p>Quando você combina dois sabores que <strong>nunca combinou antes</strong>, determine o <strong>efeito</strong> dessa combinação rolando um <strong>d12</strong>; a maioria das opções também exigirá que você faça uma <strong>escolha</strong> (como um tipo específico de dano ou condição). Quando terminar, registre o efeito resultante em seu @UUID[Compendium.projectfu.skills.Item.HQTDIy6suF8u6dAl]{Livro de Receitas}: a partir desse momento, essa <strong>combinação</strong> de sabores <strong>sempre</strong> produzirá exatamente o mesmo <strong>efeito</strong> quando for usada. Siga as @UUID[Compendium.projectfu.handouts.JournalEntry.vsXmQQBeh7FSTCc4]{Regras de Ingredientes &amp; Iguarias} para mais instruções.</p>",
+      "results": {
+        "1-1": "Cada um dos alvos desta iguaria se recupera da (escolha uma: atordoado, enfurecido, envenenado, abalado, lento, enfraquecido) condição.",
+        "2-2": "Cada um dos alvos desta iguaria sofre o (escolha um: @EFFECT[dazed]; @EFFECT[shaken]; @EFFECT[slow]; @EFFECT[weak]) efeito de condição.",
+        "3-3": "Cada um dos alvos desta iguaria recupera @GAIN[40 hp]. Esse valor aumenta para @GAIN[50 hp] se você for nível 30 ou superior.",
+        "4-4": "Cada um dos alvos desta iguaria recupera @GAIN[40 mp]. Esse valor aumenta para @GAIN[50 mp] se você for nível 30 ou superior.",
+        "5-5": "Cada um dos alvos desta iguaria sofre @DMG[20 untyped] (escolha um: ar; raio; terra; fogo; gelo; veneno) de dano. Esse valor aumenta para @DMG[30 untyped] de dano se você for nível 30 ou superior.",
+        "6-6": "Até o final do seu próximo turno, toda fonte que cause (escolha um: ar; raio; terra; fogo; gelo; veneno) de dano causa 5 de dano extra a cada um dos alvos desta iguaria.",
+        "7-7": "Cada um dos alvos desta iguaria não pode realizar a ação de Guarda durante o próximo turno.",
+        "8-8": "Cada um dos alvos desta iguaria não pode realizar a ação de Feitiço durante o próximo turno.",
+        "9-9": "Cada um dos alvos desta iguaria não pode realizar a ação de Poder durante o próximo turno.",
+        "10-10": "Cada um dos alvos desta iguaria ganha Resistência a (escolha um: @UUID[Compendium.projectfu.actor-effects.Item.3tMyw1mCjd7SfGTD]{Ar}; @UUID[Compendium.projectfu.actor-effects.Item.QrEztsujMpK33cpj]{Raio}; @UUID[Compendium.projectfu.actor-effects.Item.H3SJ1fej3GSyHdKG]{Terra}; @UUID[Compendium.projectfu.actor-effects.Item.FAfKTXxluiqIVP5t]{Fogo}; @UUID[Compendium.projectfu.actor-effects.Item.SWdZeuJTEq1ig6S8]{Gelo}; @UUID[Compendium.projectfu.actor-effects.Item.3xPA7x9S3fggYHkX]{Veneno}) até o final do seu próximo turno.",
+        "11-11": "Cada um dos alvos desta iguaria trata seu (escolha um: @UUID[Compendium.projectfu.actor-effects.Item.vv2cqUDHaCJLmEYw]{Destreza}; @UUID[Compendium.projectfu.actor-effects.Item.4G5iaieFDwGiIVrw]{Astúcia}; @UUID[Compendium.projectfu.actor-effects.Item.hX70STpGG5fgAAkp]{Vigor}; @UUID[Compendium.projectfu.actor-effects.Item.nXxz7GyqeIGtQpMG]{Vontade}) como se fosse um dado de um tamanho maior (até o máximo de d12) até o final do seu próximo turno.",
+        "12-12": "Durante o próximo turno de cada um dos alvos desta iguaria, todo dano que causarem se torna (escolha um: ar; raio; terra; fogo; gelo; veneno) e seu tipo não pode ser alterado."
+      }
+    },
+    "TvH7gOE0xQYeimUF": {
+      "name": "Alquimia: Efeito",
+      "description": "<p><span class=\"fontstyle0\">When you create a mix, roll the amount of twenty-sided dice indicated by that mix, then assign one of those rolls to the </span><span class=\"fontstyle2\"><strong>@UUID[Compendium.projectfu.rollable-tables.RollTable.vZa3GMOzrEVma2Hv]{target}</strong> </span><span class=\"fontstyle0\">table and one to the </span><span class=\"fontstyle2\"><strong>effect</strong> </span><span class=\"fontstyle0\">table (below). Discard all remaining dice, then describe the effects of the mix!</span></p>",
+      "results": {
+        "1-1": "... trate seus dados de Destreza (@EFFECT[dex-up]) e Vigor (@EFFECT[mig-up]) como se fossem um passo maior (até o máximo de d12) até o fim do seu próximo turno.",
+        "2-2": "... trata seus dados de Astúcia (@EFFECT[ins-up]) e Vontade (@EFFECT[wlp-up]) como se fossem um passo maior (até o máximo de d12) até o fim do seu próximo turno.",
+        "3-3": "... sofre @DMG[20 air] de dano. Esse valor aumenta para @DMG[30 air] de dano se você estivere no nível 20 ou maior, ou para @DMG[40 air] de dano se você estiver no nível 40 ou maior.",
+        "4-4": "... sofre @DMG[20 bolt] de dano. Esse valor aumenta para @DMG[30 bolt] de dano se você estivere no nível 20 ou maior, ou para @DMG[40 bolt] de dano se você estiver no nível 40 ou maior.",
+        "5-5": "... sofre @DMG[20 dark] de dano. Esse valor aumenta para @DMG[30 dark] de dano se você estivere no nível 20 ou maior, ou para @DMG[40 dark] de dano se você estiver no nível 40 ou maior.",
+        "6-6": "... sofre @DMG[20 earth] de dano. Esse valor aumenta para @DMG[30 earth] de dano se você estivere no nível 20 ou maior, ou para @DMG[40 earth] de dano se você estiver no nível 40 ou maior.",
+        "7-7": "... sofre @DMG[20 fire] de dano. Esse valor aumenta para @DMG[30 fire] de dano se você estivere no nível 20 ou maior, ou para @DMG[40 fire] de dano se você estiver no nível 40 ou maior.",
+        "8-8": "... sofre @DMG[20 ice] de dano. Esse valor aumenta para @DMG[30 ice] de dano se você estivere no nível 20 ou maior, ou para @DMG[40 ice] de dano se você estiver no nível 40 ou maior.",
+        "9-9": "... ganha Resistência a danos de Ar. (@EFFECT[eyJuYW1lIjoiUmVzaXN0YW5jZTogQWlyIiwiY2hhbmdlcyI6W3sia2V5Ijoic3lzdGVtLmFmZmluaXRpZXMuYWlyIiwibW9kZSI6MCwidmFsdWUiOiJ1cGdyYWRlIn1dLCJpY29uIjoiaWNvbnMvbWFnaWMvZGVmZW5zaXZlL3NoaWVsZC1iYXJyaWVyLWZsYW1pbmctcGVudGFnb24tdGVhbC1wdXJwbGUud2VicCJ9]) e Fogo (@EFFECT[eyJuYW1lIjoiUmVzaXN0YW5jZTogRmlyZSIsImNoYW5nZXMiOlt7ImtleSI6InN5c3RlbS5hZmZpbml0aWVzLmZpcmUiLCJtb2RlIjowLCJ2YWx1ZSI6InVwZ3JhZGUifV0sImljb24iOiJpY29ucy9tYWdpYy9kZWZlbnNpdmUvc2hpZWxkLWJhcnJpZXItZmxhbWluZy1wZW50YWdvbi1yZWQud2VicCJ9]) até o fim da Cena.",
+        "10-10": "... Ganha Resistência a dano de Raio (@EFFECT[eyJuYW1lIjoiUmVzaXN0YW5jZTogQm9sdCIsImNoYW5nZXMiOlt7ImtleSI6InN5c3RlbS5hZmZpbml0aWVzLmJvbHQiLCJtb2RlIjowLCJ2YWx1ZSI6InVwZ3JhZGUifV0sImljb24iOiJpY29ucy9tYWdpYy9kZWZlbnNpdmUvc2hpZWxkLWJhcnJpZXItZmxhbWluZy1wZW50YWdvbi1ibHVlLXllbGxvdy53ZWJwIn0=]) e Gelo (@EFFECT[eyJuYW1lIjoiUmVzaXN0YW5jZTogSWNlIiwiY2hhbmdlcyI6W3sia2V5Ijoic3lzdGVtLmFmZmluaXRpZXMuaWNlIiwibW9kZSI6MCwidmFsdWUiOiJ1cGdyYWRlIn1dLCJpY29uIjoiaWNvbnMvbWFnaWMvZGVmZW5zaXZlL3NoaWVsZC1iYXJyaWVyLWZsYW1pbmctcGVudGFnb24tYmx1ZS53ZWJwIn0=])  até o fim da Cena.",
+        "11-11": "... ganha Resistência a dano Sombrio (@EFFECT[eyJuYW1lIjoiUmVzaXN0YW5jZTogRGFyayIsImNoYW5nZXMiOlt7ImtleSI6InN5c3RlbS5hZmZpbml0aWVzLmRhcmsiLCJtb2RlIjowLCJ2YWx1ZSI6InVwZ3JhZGUifV0sImljb24iOiJpY29ucy9tYWdpYy9kZWZlbnNpdmUvc2hpZWxkLWJhcnJpZXItZmxhbWluZy1wZW50YWdvbi1tYWdlbnRhLndlYnAifQ==]) e Terra (@EFFECT[eyJuYW1lIjoiUmVzaXN0YW5jZTogRWFydGgiLCJjaGFuZ2VzIjpbeyJrZXkiOiJzeXN0ZW0uYWZmaW5pdGllcy5lYXJ0aCIsIm1vZGUiOjAsInZhbHVlIjoidXBncmFkZSJ9XSwiaWNvbiI6Imljb25zL21hZ2ljL2RlZmVuc2l2ZS9zaGllbGQtYmFycmllci1mbGFtaW5nLXBlbnRhZ29uLW9yYW5nZS53ZWJwIn0=])  até o fim da Cena.",
+        "12-12": "... sofre @EFFECT[enraged].",
+        "13-13": "... sofre @EFFECT[poisoned].",
+        "14-14": "... sofre @EFFECT[dazed], @EFFECT[shaken], @EFFECT[slow], and @EFFECT[weak].",
+        "15-15": "... se recupera de todos os efeitos de condição.",
+        "16-17": "... recupera @GAIN[50 hp] e @GAIN[50 mp].",
+        "18-18": "... recupera @GAIN[100 hp].",
+        "19-19": "... recupera @GAIN[100 mp].",
+        "20-20": "... recupera @GAIN[100 hp] e @GAIN[100 mp]."
+      }
+    },
+    "ZAY11CArn1cYCyqP": {
+      "name": "Aposta",
+      "description": "<p>Você invoca um vórtice de energia caótica. Role seu dado atual de <strong>Vontade</strong> uma vez para cada 10 Pontos de Mente gastos ao conjurar este feitiço, então mantenha o <strong>único</strong> dado que preferir: o número mostrado nesse dado determina os efeitos deste feitiço.</p>",
+      "results": {
+        "1-1": "Você perde metade de seus Pontos de Vida atuais (@LOSS[(@actor.resources.hp.value/2) hp]{Metade dos PV atuais}) e metade de seus Pontos de Mente atuais (@LOSS[(@actor.resources.mp.value/2) mp]{Metade dos PM atuais}).",
+        "2-3": "Cada criatura presente na cena, incluindo você, sofre @EFFECT[poisoned]{envenenado}.",
+        "4-6": "Cada criatura presente na cena, incluindo você, sofre @EFFECT[slow]{lento}.",
+        "7-8": "Escolha até três criaturas que você possa ver: cada uma delas recupera @GAIN[50 hp] e também se recupera de todas as condições.",
+        "9-12": "Escolha qualquer número de criaturas que você possa ver: cada uma delas sofre 30 de dano. O tipo de dano é determinado aleatoriamente rolando um d6: 1. @DMG[30 air] 2. @DMG[30 bolt] 3. @DMG[30 dark] 4. @DMG[30 earth] 5. @DMG[30 fire] 6. @DMG[30 poison]"
+      }
+    },
+    "qcTmft9RHNDX57BS": {
+      "name": "Hoplosferas Aleatórias",
+      "description": "<p>A random table created from the contents of the Hoplospheres Folder.</p>",
+      "results": {
+        "1-1": "Hoploesfera Ágil",
+        "2-2": "Hoploesfera Ártica",
+        "3-3": "Hoploesfera Abeçoada",
+        "4-4": "Hoploesfera Brava",
+        "5-5": "Hoploesfera Cristalino",
+        "6-6": "Hoploesfera Ciclônica",
+        "7-7": "Hoploesfera Trevas",
+        "8-8": "Hoploesfera Atordoante",
+        "9-9": "Hoploesfera Disruptora",
+        "10-10": "Hoploesfera Dreno",
+        "11-11": "Hoploesfera Energizante",
+        "12-12": "Hoploesfera Expansiva",
+        "13-13": "Hoploesfera Assustadora",
+        "14-14": "Hoploesfera Gladiadora",
+        "15-15": "Hoploesfera Cavaleiresca",
+        "16-16": "Hoploesfera Médica",
+        "17-17": "Hoploesfera Forte",
+        "18-18": "Hoploesfera Oculta",
+        "19-19": "Hoploesfera Perfurante",
+        "20-20": "Hoploesfera Venenosa",
+        "21-21": "Hoploesfera Predadora",
+        "22-22": "Hoploesfera Rápida",
+        "23-23": "Hoploesfera Radiante",
+        "24-24": "Hoploesfera Colheita",
+        "25-25": "Hoploesfera Reveladora",
+        "26-26": "Hoploesfera Debochada",
+        "27-27": "Hoploesfera Sísmica",
+        "28-28": "Hoploesfera Afiada",
+        "29-29": "Hoploesfera Cética",
+        "30-30": "Hoploesfera Agarradora",
+        "31-31": "Hoploesfera Feiticeira",
+        "32-32": "Hoploesfera Firme",
+        "33-33": "Hoploesfera Cansativa",
+        "34-34": "Hoploesfera Tóxica",
+        "35-35": "Hoploesfera Vulcânica",
+        "36-36": "Hoploesfera Voltaica"
+      }
+    },
+    "sKStLRxDOy1yZkuJ": {
+      "name": "Sabor do Ingrediente",
+      "description": "<p>Role um <strong>d6</strong> para determinar o <strong>sabor do ingrediente</strong> usando a tabela abaixo, depois descreva sua aparência e dê-lhe um nome.</p>",
+      "results": {
+        "1-1": "Amargo",
+        "2-2": "Salgado",
+        "3-3": "Azedo",
+        "4-4": "Doce",
+        "5-5": "Umami",
+        "6-6": "À sua escolha"
+      }
+    },
+    "vZa3GMOzrEVma2Hv": {
+      "name": "Alquimia: Alvo",
+      "description": "<p><span class=\"fontstyle0\">Quando você cria uma mistura, role o valor designado de d20s indicado por aquela mistura, então escolha um dos resultados para </span><span class=\"fontstyle2\"><strong>target</strong> </span><span class=\"fontstyle0\">table (abaixo) e um para </span><span class=\"fontstyle2\">effect </span><span class=\"fontstyle0\">table <strong>@UUID[Compendium.projectfu.rollable-tables.RollTable.TvH7gOE0xQYeimUF]{Alquimia: Efeito}</strong>. Descarte os dados restantes e então descreva os efeitos da sua mistura! </span> <br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\" /></p>",
+      "results": {
+        "1-6": "... você ou um aliado que você pode ver e esteja presente na cena.",
+        "7-11": "... um inimigo que você pode ver e esteja presente na cena.",
+        "12-16": "... você e todos aliados presentes na cena.",
+        "17-20": "... todos os inimigos presentes na cena."
+      }
+    }
+  }
+}

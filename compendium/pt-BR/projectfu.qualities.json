@@ -1,0 +1,522 @@
+{
+  "label": "Qualidades",
+  "mapping": {
+    "descrição": "system.description",
+    "sumário": "system.summary.value",
+    "título": "system.showTitleCard.value",
+    "razero": "system.rollInfo.useWeapon.hrZero.value",
+    "favorito": "system.isFavored.value",
+    "fonte": "system.source.value",
+    "pastas": "system.folders"
+  },
+  "folders": {
+    "Absorbing": "Absorção",
+    "Check": "Teste",
+    "Damage Change": "Mudança de Dano",
+    "Defensive": "Defensivo",
+    "Effects": "Efeitos",
+    "Immunity": "Imunidade",
+    "Offensive": "Ofensivo",
+    "Resistance": "Resistência",
+    "Resource": "Recursos",
+    "Skill": "Habilidades",
+    "Status": "Condição"
+  },
+  "entries": {
+    "0Ll5Kn716G7lzEtF": {
+      "name": "Looting"
+    },
+    "0oUdQq3Q4zYCjZf0": {
+      "name": "Choque de Crise (Atordoado)"
+    },
+    "11k3Go7W9QcMSltU": {
+      "name": "Amigável"
+    },
+    "1FML5ZLoOiC8r0bV": {
+      "name": "Saúde Perfeita Menor"
+    },
+    "1WCSDjF12nzCKREW": {
+      "name": "Servo (PM)"
+    },
+    "1X1ghmioMY5szEGK": {
+      "name": "Absorção de Vida"
+    },
+    "1dcL4br4NRgKcjnM": {
+      "name": "Melhoria de Atributo (DES)"
+    },
+    "1gTnC7B9zqTJ52d0": {
+      "name": "Condição + (Envenenado)"
+    },
+    "1pxv1FzRMAdwX3QR": {
+      "name": "Anticondição (Enfurecido)"
+    },
+    "2pkM0cF3UHzAHY4O": {
+      "name": "Punitivo (Lento)"
+    },
+    "2sl18gwi3mQSDgbT": {
+      "name": "Condição M. + (Envenenado)"
+    },
+    "3QK7LBGcWmjIR82z": {
+      "name": "Condição M. (Atordoado)"
+    },
+    "3cspAfNs5aItsvgB": {
+      "name": "Alquimista"
+    },
+    "40v6tktYr0P5N1Hl": {
+      "name": "Lançamento da Morte"
+    },
+    "4nD0tVA0ENbWJ2Qg": {
+      "name": "Choque de Crise (Lento)"
+    },
+    "4qvWcqLkTUP9D4YY": {
+      "name": "Resistência (Terra)"
+    },
+    "5DPUifME4peCHI5B": {
+      "name": "Perfuração de Condição (Enfurecido)"
+    },
+    "5WWWPUNHTceiEXzW": {
+      "name": "Caçador Duplo"
+    },
+    "5sh2Tpq68yh0TwuW": {
+      "name": "Resistência (Veneno)"
+    },
+    "64zC0RVMq9H8n8fC": {
+      "name": "Fabuloso"
+    },
+    "6NIgH2cLGNbQ0TVT": {
+      "name": "Proteção"
+    },
+    "6TwWKGsOacyqiqUr": {
+      "name": "Vingativo (Fogo)"
+    },
+    "6YRL3FpGHDXzWxF6": {
+      "name": "Perfuração +"
+    },
+    "76qU2RZ6qoWhag3B": {
+      "name": "Imunidade Dupla"
+    },
+    "7apWCrFijyWDFohw": {
+      "name": "Imunidade (Gelo)"
+    },
+    "7z4sulLR3j2HIDLd": {
+      "name": "Mudança de Dano (Terra)"
+    },
+    "8p2To2xOqMwkYhg3": {
+      "name": "Melhoria de Arma Corpo-a-Corpo"
+    },
+    "9FekPHgxntCVmguX": {
+      "name": "Condição + (Enfurecido)"
+    },
+    "9PHdbX3YxVxjJKZy": {
+      "name": "Melhoria de Precisão Menor (Espada)"
+    },
+    "9qAemeMNQKm2IrC5": {
+      "name": "Anticondição (Lento)"
+    },
+    "9uefS1VrZg8xR7xZ": {
+      "name": "Crise de Choque (Fraco)"
+    },
+    "A0skwCyrYpLZcEmN": {
+      "name": "Perfuração de Condição (Envenenado)"
+    },
+    "AfqIw5DIhfSZeB6Z": {
+      "name": "Condição M. (Abalado)"
+    },
+    "AgOI1da4vrHPOOFc": {
+      "name": "Perfuração de Condição (Fraco)"
+    },
+    "BXA0uUdj8K85Ghtz": {
+      "name": "Melhoria de Precisão Menor (Arcano)"
+    },
+    "C6tZfH4sMNopSqhU": {
+      "name": "Melhoria de Arma (Arco)"
+    },
+    "CBxLJhCbYs4SfKUs": {
+      "name": "Caminhante"
+    },
+    "CU5qUQKWd5UPIzC3": {
+      "name": "Condição (Abalado)"
+    },
+    "Cb8OoM97sEtLE0ID": {
+      "name": "Imunidade (Luz)"
+    },
+    "CmZjA213lw0UOo0T": {
+      "name": "Multíplo +"
+    },
+    "CtKjtDnFX2zu8xTs": {
+      "name": "Feitiço Perfurante"
+    },
+    "CuQcpit4eshnQxa1": {
+      "name": "Condição (Fraco)"
+    },
+    "DV4dKTCWIPz0wZoC": {
+      "name": "Perfuração de Condição (Abalado)"
+    },
+    "DhbG57WPOM5DJHJg": {
+      "name": "Matador"
+    },
+    "Eb7NaTthLV4izTaU": {
+      "name": "Anticondição (Fraco)"
+    },
+    "FpbuB0diSwGFmz2u": {
+      "name": "Melhoria de Arma Menor (Malho)"
+    },
+    "GOu1M0t76ZPxlhnG": {
+      "name": "Melhoria de Arma (Luta)"
+    },
+    "HVMwDrq1DfpZ8M9m": {
+      "name": "Melhoria de Atributo (VIG)"
+    },
+    "Hr5oNiFGeBKQoBaP": {
+      "name": "Immunity (Fire)"
+    },
+    "J2sA4Zpha9wKz0eB": {
+      "name": "Impulso de Feitiço"
+    },
+    "KDII9LCszZ4bpH1E": {
+      "name": "Melhoria de Precisão Menor (Pesada)"
+    },
+    "KZZN6ZrvMsxOUuRl": {
+      "name": "Valquíria"
+    },
+    "L2nC3uVVEBchwP70": {
+      "name": "Multíplo"
+    },
+    "L8CoylUEPf72ym8u": {
+      "name": "Absorção (Luz)"
+    },
+    "L8aFfpKBj5qcoqEx": {
+      "name": "Mudança de Dano (Fogo)"
+    },
+    "LBIpSfT41343Hu3c": {
+      "name": "Mágico"
+    },
+    "LlRCKBanWqSGmq5Y": {
+      "name": "Desperado"
+    },
+    "M0zdKtrq0lYa8D6t": {
+      "name": "Absorção (Gelo)"
+    },
+    "MeVQe9CTYemZTNZw": {
+      "name": "Melhoria de Precisão (Arremesso)"
+    },
+    "Mqo6u7jiNhe2ver2": {
+      "name": "Dominado"
+    },
+    "N5GWml2vvNMjYm8N": {
+      "name": "Vingativo (Veneno)"
+    },
+    "NHP8FASwfMCFYhXb": {
+      "name": "Mudança de Dano (Ar)"
+    },
+    "NsFMu2YMF1YC12YU": {
+      "name": "Novato"
+    },
+    "OCAncRRXiqK6394Y": {
+      "name": "Cura M. Extra"
+    },
+    "OOKlw5WUU43Ob76d": {
+      "name": "Aumento de Cura"
+    },
+    "OTfWVmUqsRANH4cQ": {
+      "name": "Vingativo (Sombrio)"
+    },
+    "OjQWK94r7IGruo8A": {
+      "name": "Resistência (Ar)"
+    },
+    "OoVoFJX2iHbAeGMw": {
+      "name": "Punitivo (Fraco)"
+    },
+    "OvN9xYs92C0r3CaK": {
+      "name": "Servo (PV)"
+    },
+    "P5EhbBsO0lgWZARs": {
+      "name": "Condição M. + (Enfurecido)"
+    },
+    "P8wmCmCvgcyDgAqv": {
+      "name": "Dissipar Encantamento"
+    },
+    "PYNuWJqhk7bnoYmZ": {
+      "name": "Baluarte"
+    },
+    "PuVGthegP71MPdFB": {
+      "name": "Meditativo"
+    },
+    "Q2rqE7Nx29pCmrmS": {
+      "name": "Encorajador"
+    },
+    "QJr8b6k3Zu0lkoOK": {
+      "name": "Absorção (Ar)"
+    },
+    "QaQCgU75z5IH1m6a": {
+      "name": "Absorção (Veneno)"
+    },
+    "RDUHh4gK2HFfzhAl": {
+      "name": "Saúde Perfeita"
+    },
+    "RdRVDbUtEuOsn8SQ": {
+      "name": "Resistance (Sombrio)"
+    },
+    "S1mW8Kz9YIuDEtGM": {
+      "name": "Resistência Dupla"
+    },
+    "S8ZQsctNMOvFWC3C": {
+      "name": "Exaustivo"
+    },
+    "SiZtIYSVzaz7LZQo": {
+      "name": "Vingativo (Luz)"
+    },
+    "SuNaI5fwjUzul2py": {
+      "name": "Aterramento"
+    },
+    "TIPflnzCPE0JG4qm": {
+      "name": "Quebrador de Lâminas"
+    },
+    "TUOOuzz1bX2aNrzg": {
+      "name": "Especializado"
+    },
+    "Tb3fkVd6BMCKAJD8": {
+      "name": "Melhoria de Arma (Lança)"
+    },
+    "TyCzWArgh6A6X1Mv": {
+      "name": "Vingativo (Gelo)"
+    },
+    "UKYI6yjQHKM9DPuT": {
+      "name": "Melhoria de Precisão (Luta)"
+    },
+    "UPsT9I8rFFlyZVbM": {
+      "name": "Vingativo (Raio)"
+    },
+    "UVDkaCM5dpZO0DtU": {
+      "name": "Banho Elemental"
+    },
+    "VDOijA3HhPOkD41w": {
+      "name": "Melhoria de Feitiço"
+    },
+    "VStbJrco5IzfXBwg": {
+      "name": "Mudança de Dano (Luz)"
+    },
+    "VTsc5IWCb7Te1gDd": {
+      "name": "Caçador"
+    },
+    "WB5NWS5cpbPgXj9T": {
+      "name": "Desimpedido"
+    },
+    "WdZkLWrUUAVthe1f": {
+      "name": "Oposição"
+    },
+    "WgVesebPk5QEbO08": {
+      "name": "Resistência (Gelo)"
+    },
+    "Wsvu8LQWqFbFBzEq": {
+      "name": "Choque de Crise (Abalado)"
+    },
+    "XMc91sdnVFsR2PY6": {
+      "name": "Expansivo"
+    },
+    "Y1LUOm8m3N9p9aoW": {
+      "name": "Alcance"
+    },
+    "Y8si00wGvlL1iBg7": {
+      "name": "Absorção (Terra)"
+    },
+    "YM22XEqfYfspqo7b": {
+      "name": "Condição M. (Fraco)"
+    },
+    "YSBToYZxhYAjtrGh": {
+      "name": "Resistência (Fogo)"
+    },
+    "YVVbUDnhRaqleeBa": {
+      "name": "Imunidade (Raio)"
+    },
+    "YWpULyMuk55HT40W": {
+      "name": "Perseguição"
+    },
+    "aNgj9QMonBGMpc7r": {
+      "name": "Invejoso"
+    },
+    "aOpk5j3kBmUq4A5y": {
+      "name": "Melhoria de Arma (Espada)"
+    },
+    "arIfUZNLjtMuEfTB": {
+      "name": "Melhoria de Arma (Pesada)"
+    },
+    "axAToSPgs9EAGn2T": {
+      "name": "Melhoria de Precisão (Lança)"
+    },
+    "bxZvJ1VhGkRPzo5T": {
+      "name": "Melhoria de Laço"
+    },
+    "cCSnx0QvqiFBuBuB": {
+      "name": "Resistência (Raio)"
+    },
+    "da0H0teobKlswmkZ": {
+      "name": "Anticondição (Atordoado)"
+    },
+    "euwO8KHkKgIVVQh0": {
+      "name": "Proteção contra Espécie"
+    },
+    "exv4k0HLBK9WVA5K": {
+      "name": "Mudança de Dano (Veneno)"
+    },
+    "f2lRymjpnod6HrP4": {
+      "name": "Imunidade (Sombrio)"
+    },
+    "feKyPQfluKymMeXP": {
+      "name": "Precisão Multípla"
+    },
+    "fxddJr6n20NrdD6K": {
+      "name": "Vingativo (Terra)"
+    },
+    "gJf3dg0fEMboarzh": {
+      "name": "Melhoria de Precisão Menor (Malho)"
+    },
+    "gZP3IvKNuZdvY8Mv": {
+      "name": "Menestrel"
+    },
+    "igo76cWJYNyxabtx": {
+      "name": "Punitivo (Abalado)"
+    },
+    "ioSKLq0Jzt7l90Uj": {
+      "name": "Melhoria de Iniciativa"
+    },
+    "j32RDUSN5wd0qU3W": {
+      "name": "Melhoria de Arma Menor (Arremesso)"
+    },
+    "jUjOaHuFZr7I6okz": {
+      "name": "Melhoria de Arma Menor (Arma de Fogo)"
+    },
+    "jxFmAeSJ8ZzSBiVc": {
+      "name": "Melhoria de Precisão"
+    },
+    "jyLNUQrZZ7MfdueX": {
+      "name": "Dreno Mental"
+    },
+    "kwzxxCs62v1LVO8C": {
+      "name": "Melhoria de Vitalidade"
+    },
+    "l8Iw5eSxnGsKIvGj": {
+      "name": "Perfurante"
+    },
+    "lQpf7HAyDedULKIJ": {
+      "name": "Imunidade (Ar)"
+    },
+    "mqVzej4YRk2DDUBy": {
+      "name": "Melhoria de Precisão (Arma de Fogo)"
+    },
+    "nWyqjIY3XkhWi3Db": {
+      "name": "Melhoria Mágica"
+    },
+    "niL4kfx4CjVpwUV4": {
+      "name": "Resistência (Luz)"
+    },
+    "oCoDJyldCweASnBk": {
+      "name": "Mudança de Dano (Sombrio)"
+    },
+    "p34FHmhkyMWI8Xj2": {
+      "name": "Mudança de Dano (Gelo)"
+    },
+    "pQBwAAH3MqpkcfmZ": {
+      "name": "Punitivo (Enfurecido)"
+    },
+    "pQVSoX6ol3vmg1eC": {
+      "name": "Mudança de Dano (Sem Tipo)"
+    },
+    "pZsv4Y8XI94W0SEm": {
+      "name": "Punitivo (Envenenado)"
+    },
+    "qZ8IGVTwLMhDG2lP": {
+      "name": "Vingativo"
+    },
+    "r80BWEwDLh3BLy4I": {
+      "name": "Melhoria de Atributo (VON)"
+    },
+    "rfUsmho7TGsKQbpb": {
+      "name": "Condição M. (Lento)"
+    },
+    "s1Llnczh9ncnV2CG": {
+      "name": "Imunidade (Veneno)"
+    },
+    "s6zWA81S8gYFRCru": {
+      "name": "Vingativo (Ar)"
+    },
+    "sA4Ow3sFpVUnfcII": {
+      "name": "Mudança de Dano (Raio)"
+    },
+    "smyUnT3kbI1Pd2cG": {
+      "name": "Melhoria de Precisão (Arco)"
+    },
+    "stTasPf8EoIfS8CW": {
+      "name": "Anticondição (Abalado)"
+    },
+    "t1NMvwGstDfqy2Ir": {
+      "name": "Mudança de Dano (Físico)"
+    },
+    "t5FP3Uh0EYcIXAmg": {
+      "name": "Cebola"
+    },
+    "t6RWoa7H787IjXEp": {
+      "name": "Condição (Lento)"
+    },
+    "tLLTcpJyHkzFCrby": {
+      "name": "Melhoria de Precisão Menor (Adaga)"
+    },
+    "tRMBKaBfyJ7g2tYZ": {
+      "name": "Vingativo (Físico)"
+    },
+    "tdYcukW0Ht9H60eH": {
+      "name": "Amuleto"
+    },
+    "tgjENgEDOEDrjBFH": {
+      "name": "Absorção (Raio)"
+    },
+    "uFSwuBABR5DxKy7j": {
+      "name": "Omniescudo"
+    },
+    "vJI8NVDvpaMLwpk4": {
+      "name": "Melhoria de Arma à Distância"
+    },
+    "vPC2RPgYt3TV7Lmq": {
+      "name": "Perfurante de Condição (Lento)"
+    },
+    "vUkNlmjhDa8kH7be": {
+      "name": "Imunidade (Terra)"
+    },
+    "viXvk3m0YI2fZTUP": {
+      "name": "Melhoria de Atributo (AST)"
+    },
+    "wByTCD9ut1Gt0Ib7": {
+      "name": "Absorção (Sombrio)"
+    },
+    "wIacWltdhmEyb4Vx": {
+      "name": "Fluído"
+    },
+    "wP5SEqOrxM7B4pvV": {
+      "name": "Mudança de Dano"
+    },
+    "xFShFs7K0QKPKGXR": {
+      "name": "Anticondição (Envenenado)"
+    },
+    "y0ttkAwaeMo7NuSq": {
+      "name": "Condição (Atordoado)"
+    },
+    "yMxuCPgqdwBoYGPd": {
+      "name": "Desafiante"
+    },
+    "yWzt84YJGI0hYSuX": {
+      "name": "Absorção (Fogo)"
+    },
+    "zH0g3YoQKMxbvmhb": {
+      "name": "Perfuração de Condição (Atordoado)"
+    },
+    "zb9X9lQ6CsMKhXaV": {
+      "name": "Assassino"
+    },
+    "zhp3g41ZQVWINSrf": {
+      "name": "Melhoria de Arma Menor (Arcano)"
+    },
+    "zi86YMI5irsWUXOH": {
+      "name": "Heróico"
+    }
+  }
+}

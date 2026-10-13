@@ -1,27 +1,39 @@
 {
   "id": "pfu-babele-ptbr",
   "title": "[pt-BR] localization for ProjectFU",
-  "description": "[pt-BR] localization for ProjectFU's System Compendium.",
+  "description": "<p>Localização dos Compêndios do Sistema Fabula Ultima para o Foundry VTT.</p>",
   "authors": [
     {
-      "name": "Lamegal"
+      "name": "Lamegal",
+      "email": "murilolamegal2@gmail.com",
+      "discord": "lamegal",
+      "flags": {}
     }
   ],
-  "version": "1.0.0",
+  "version": "1.0.8",
   "compatibility": {
-    "minimum": "12",
-    "verified": "13"
+    "minimum": "13",
+    "verified": "13.351"
   },
   "esmodules": [
     "register.js"
   ],
+  "url": "https://github.com/lamegal/pfu-babele-ptbr",
+  "manifest": "https://github.com/lamegal/pfu-babele-ptbr/releases/latest/download/module.json",
+  "download": "https://github.com/lamegal/pfu-babele-ptbr/releases/latest/download/pfu-babele-ptbr.zip",
+  "license": "https://github.com/lamegal/pfu-babele-ptbr/blob/main/LICENSE",
   "relationships": {
-    "requires": [
-      {
-        "id": "babele",
-        "type": "module",
-        "compatibility": {}
-      }
-    ]
-  }
+  "requires": [
+    {
+      "id": "babele",
+      "type": "module",
+      "compatibility": {}
+    },
+    {
+      "id": "lib-wrapper",
+      "type": "module"
+    }
+  ]
+  },
+  "flags": {}
 }

@@ -1,0 +1,228 @@
+{
+  "label": "Equipamento Básico",
+  "mapping": {
+    "source": "system.source.value",
+    "summary": "system.summary.value",
+    "description": "system.description",
+    "quality": "system.quality.value"
+  },
+  "entries": {
+    "Brigandine": {
+      "name": "Brigandina",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Broadaxe": {
+      "name": "Machado Largo",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Bronze Plate": {
+      "name": "Couraça de Bronze",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Bronze Shield": {
+      "name": "Escudo de Bronze",
+      "source": "FUCR133",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Bronze Sword": {
+      "name": "Espada de Bronze",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Chain Whip": {
+      "name": "Chicote de Corrente",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Combat Tunic": {
+      "name": "Túnica de Combate",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Crossbow": {
+      "name": "Balestra",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Greatsword": {
+      "name": "Espadão",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Heavy Spear": {
+      "name": "Lança Pesada",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Improvised (Melee)": {
+      "name": "Improvisado (Corpo a Corpo))",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "<p>Breaks after the attack.</p>",
+      "quality": ""
+    },
+    "Improvised (Ranged)": {
+      "name": "Improvisado (À Distância)",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "<p>Breaks after the attack.</p>",
+      "quality": ""
+    },
+    "Iron Hammer": {
+      "name": "Martelo de Ferro",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Iron Knuckle": {
+      "name": "Manopla de Ferro",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Katana": {
+      "name": "Katana",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Light Spear": {
+      "name": "Lança Leve",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Pistol": {
+      "name": "Pistola",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Rapier": {
+      "name": "Florete",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Runic Plate": {
+      "name": "Couraça Rúnica",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Runic Shield": {
+      "name": "Escudo Rúnico",
+      "source": "FUCR133",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Sage Robe": {
+      "name": "Manto do Sábio",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Shortbow": {
+      "name": "Arco Curto",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Shuriken": {
+      "name": "Shuriken",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Silk Shirt": {
+      "name": "Camisa de Seda",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Staff": {
+      "name": "Cajado",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Steel Dagger": {
+      "name": "Adaga de Aço",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Steel Plate": {
+      "name": "Couraça de Aço",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Tome": {
+      "name": "Tomo",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Travel Garb": {
+      "name": "Traje de Viagem",
+      "source": "FUCR132",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Unarmed Strike": {
+      "name": "Golpe Desarmado",
+      "source": "FUCR130",
+      "summary": "",
+      "description": "<p>Equipado automaticamente em cada espaço de mão vazio.</p>",
+      "quality": ""
+    },
+    "Waraxe": {
+      "name": "Machado de Guerra",
+      "source": "FUCR131",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    }
+  }
+}

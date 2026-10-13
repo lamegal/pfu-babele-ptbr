@@ -1,0 +1,228 @@
+{
+  "label": "Módulos de Veículo",
+  "mapping": {
+    "source": "system.source.value",
+    "summary": "system.summary.value",
+    "description": "system.data.description",
+    "quality": "system.data.quality"
+  },
+  "folders": {
+    "Vehicle Frame": "Estruturas de Veículo",
+    "Weapons Modules": "Módulos de Arma",
+    "Support Modules": "Módulos de Suporte",
+    "Armor Modules": "Módulos de Armadura"
+  },
+  "entries": {
+    "Advanced Targeting Module": {
+      "name": "Módulo de Mira Avançada",
+      "summary": "",
+      "description": "<p>Enquanto dirigir seu <strong>veículo pessoal</strong>, você ganha um bônus de +2 em seus testes de Precisão e testes de Magia para feitiços ofensivos ( @ICON[offensive] ) ofensivos que você lançar.</p><hr><p>@EFFECT[eyJuYW1lIjoiQWNjdXJhY3kvTWFnaWMgVXAiLCJjaGFuZ2VzIjpbeyJrZXkiOiJzeXN0ZW0uYm9udXNlcy5hY2N1cmFjeS5hY2N1cmFjeUNoZWNrIiwibW9kZSI6MiwidmFsdWUiOjJ9LHsia2V5Ijoic3lzdGVtLmJvbnVzZXMuYWNjdXJhY3kubWFnaWNDaGVjayIsIm1vZGUiOjIsInZhbHVlIjoyfV0sImljb24iOiJpY29ucy9jb21tb2RpdGllcy90ZWNoL21ldGFsLWJsdWUud2VicCJ9]</p>"
+    },
+    "Aerial Module": {
+      "name": "Módulo Aéreo",
+      "summary": "",
+      "description": "<h5>(CONTA COMO DOIS MÓDULOS ATIVOS)</h5><p>Esse veículo pessoal pode voar e sua <strong>distância</strong> se torna ×3.</p><p>Enquanto dirigir esse <strong>veículo pessoal</strong>, seus ataques <strong>corpo-a-corpo</strong> podem atingir criaturas <strong>voadoras </strong>, e nenhuma das criaturas dentro do<strong>veículo pessoal</strong> pode ser atingida por ataques <strong>corpo-a-corpo</strong> a não ser que o atacante esteja voando ou seja capaz de atingir alvos voadores.</p><p>Esses benefícios não se aplicam enquanto o <strong>veículo pessoal</strong> stiver desligado ou em terra, enquanto você estiver em <strong>Crise</strong>, ou enquanto estiver dando <strong>cobertura</strong> a outra criatura com a ação <strong>Guarda</strong>. Além disso, se uma criatura a bordo desse <strong>veículo pessoal</strong> sofrer dano de <strong>ar,</strong> <strong>raio</strong> ou <strong>gelo</strong> durante um conflito, os benefícios desse módulo cessam até o início do seu próximo turno.</p>"
+    },
+    "Anti-Element Module": {
+      "name": "Módulo Antielemento",
+      "summary": "",
+      "description": "<p>Toda vez que você ativar esse módulo em seu <strong>veículo pessoal</strong>, escolha um tipo de dano: <strong>ar</strong>, <strong>raio</strong>, <strong>terra</strong>, <strong>fogo</strong> ou <strong>gelo</strong>. Criaturas a bordo desse <strong>veículo pessoal</strong> são Resistentes ao dano escolhido enquanto esse módulo permanecer ativ.</p><hr><p>@EFFECT[eyJuYW1lIjoiQWlyIFJlc2lzdGFuY2UiLCJjaGFuZ2VzIjpbeyJrZXkiOiJzeXN0ZW0uYWZmaW5pdGllcy5haXIiLCJtb2RlIjowLCJ2YWx1ZSI6InVwZ3JhZGUifV0sImljb24iOiJpY29ucy9tYWdpYy9kZWZlbnNpdmUvc2hpZWxkLWJhcnJpZXItZmxhbWluZy1wZW50YWdvbi10ZWFsLXB1cnBsZS53ZWJwIn0=] @EFFECT[eyJuYW1lIjoiQm9sdCBSZXNpc3RhbmNlIiwiY2hhbmdlcyI6W3sia2V5Ijoic3lzdGVtLmFmZmluaXRpZXMuYm9sdCIsIm1vZGUiOjAsInZhbHVlIjoidXBncmFkZSJ9XSwiaWNvbiI6Imljb25zL21hZ2ljL2RlZmVuc2l2ZS9zaGllbGQtYmFycmllci1mbGFtaW5nLXBlbnRhZ29uLWJsdWUteWVsbG93LndlYnAifQ==] @EFFECT[eyJuYW1lIjoiRWFydGggUmVzaXN0YW5jZSIsImNoYW5nZXMiOlt7ImtleSI6InN5c3RlbS5hZmZpbml0aWVzLmVhcnRoIiwibW9kZSI6MCwidmFsdWUiOiJ1cGdyYWRlIn1dLCJpY29uIjoiaWNvbnMvbWFnaWMvZGVmZW5zaXZlL3NoaWVsZC1iYXJyaWVyLWZsYW1pbmctcGVudGFnb24tb3JhbmdlLndlYnAifQ==] @EFFECT[eyJuYW1lIjoiRmlyZSBSZXNpc3RhbmNlIiwiY2hhbmdlcyI6W3sia2V5Ijoic3lzdGVtLmFmZmluaXRpZXMuZmlyZSIsIm1vZGUiOjAsInZhbHVlIjoidXBncmFkZSJ9XSwiaWNvbiI6Imljb25zL21hZ2ljL2RlZmVuc2l2ZS9zaGllbGQtYmFycmllci1mbGFtaW5nLXBlbnRhZ29uLXJlZC53ZWJwIn0=] @EFFECT[eyJuYW1lIjoiSWNlIFJlc2lzdGFuY2UiLCJjaGFuZ2VzIjpbeyJrZXkiOiJzeXN0ZW0uYWZmaW5pdGllcy5pY2UiLCJtb2RlIjowLCJ2YWx1ZSI6InVwZ3JhZGUifV0sImljb24iOiJpY29ucy9tYWdpYy9kZWZlbnNpdmUvc2hpZWxkLWJhcnJpZXItZmxhbWluZy1wZW50YWdvbi1ibHVlLndlYnAifQ==]</p>"
+    },
+    "Arcane Module": {
+      "name": "Módulo Arcano",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>arcana</strong>.</p>",
+      "quality": ""
+    },
+    "Axe Module": {
+      "name": "Módulo Machado",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>pesada</strong>.</p>",
+      "quality": ""
+    },
+    "Blade Module": {
+      "name": "Módulo Lâmina",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>adaga</strong>.</p>",
+      "quality": ""
+    },
+    "Bow Module": {
+      "name": "Módulo Arco",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>arco</strong>.</p><p>Um <strong>veículo pessoal</strong> com esse módulo ativo não pode ter outros <strong>módulo de arma</strong> ativos.</p>",
+      "quality": ""
+    },
+    "Cannon Module": {
+      "name": "Módulo Canhão",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>arma de fogo</strong>.</p><p>Um <strong>veículo pessoal</strong> com esse módulo ativo não pode ter outros <strong>módulo de arma</strong> ativos.</p>",
+      "quality": ""
+    },
+    "Claw Module": {
+      "name": "Módulo Garra",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>luta</strong>.</p><p>Essa arma pode ser usada para interagir na cena como se fosse uma mão livre.</p>",
+      "quality": ""
+    },
+    "Claymore Module": {
+      "name": "Módulo Claymore",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>espada</strong>.</p><p>Um <strong>veículo pessoal</strong> com esse módulo ativo não pode ter outros <strong>módulo de arma</strong> ativos.</p>",
+      "quality": ""
+    },
+    "Counterstrike Module": {
+      "name": "Módulo Contraofensiva",
+      "summary": "",
+      "description": "<p>Após uma criatura a bordo desse <strong>veículo pessoal</strong> ser atingida por um <strong>ataque à distância,</strong>, se você estiver dirigindo o <strong>veículo,</strong>, pode gastar @LOSS[1 ip]. Se fizer isso, você causa 10 de dano @DMG[10 physical] (após o ataque dele ser resolvido). Esse número aumenta em 5 se você estiver no <strong>nível 20 ou acima</strong>, ou em 10 se estiver no <strong>nível 40 ou acima</strong>.</p>"
+    },
+    "Esoteric Module": {
+      "name": "Módulo Esotérico",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>arcana</strong>.</p><p>Um <strong>veículo pessoal</strong> com esse módulo ativo não pode ter outros <strong>módulo de arma</strong> ativos.</p>",
+      "quality": ""
+    },
+    "Excavation Module": {
+      "name": "Módulo Escavador",
+      "summary": "",
+      "description": "<p>Esse <strong>veículo pessoal</strong> pode escavar o solo e está equipado com luzes potentes.</p>"
+    },
+    "Exoskeleton": {
+      "name": "Exoesqueleto",
+      "summary": "",
+      "description": "<p>Esse <strong>veículo pessoal</strong> pode ter até <strong>2 módulos de arma, 1 módulo de armadura </strong>e<strong> qualquer número de módulos de apoio</strong> ativos.</p><p>Se usar a habilidade @UUID[Compendium.projectfu.skills.Item.kMQH13lhWY4Mlbh8]{Compression Tech} com esse veículo pessoal, ignore o custo em PI.</p>"
+    },
+    "Expanded Plating Module": {
+      "name": "Módulo de Cobertura Expandida",
+      "summary": "",
+      "description": "<h5>(APENAS ESTRUTURAS DE MECHA E MONTARIA)</h5><p>Enquanto dirigir esse veículo pessoal, se tiver um módulo de Cobertura Pesada, Rúnica ou Padrão ativo, todos os passageiros a bordo podem considerar sua Defesa e Defesa Mágica como igual à providenciada pelo módulo de armadura em questão (eles ainda podem usar os valores normais se forem melhores).</p>"
+    },
+    "Flail Module": {
+      "name": "Módulo Malho",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>malho</strong>.</p>",
+      "quality": ""
+    },
+    "Flamer Module": {
+      "name": "Módulo Lança-Chamas",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>arma de fogo</strong>.</p>",
+      "quality": ""
+    },
+    "Flexible Plating Module": {
+      "name": "Cobertura Flexível",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Heavy Plating Module": {
+      "name": "Cobertura Pesada",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Machine Gun Module": {
+      "name": "Módulo Metralhadora",
+      "summary": "",
+      "description": "<p>Essa arma pertence a Categoria <strong>arma de fogo</strong>.</p><p>Um <strong>veículo pessoal</strong> com esse módulo ativo não pode ter outros <strong>módulo de arma</strong> ativos. Além disso, quando você realiza a ação de <strong>Ataque</strong> e ataca com este módulo de arma, pode realizar dois ataques separados em vez de um (contra o mesmo alvo ou contra alvos diferentes). Se o fizer, ambos os ataques seguem as regras de <strong>combate com duas armas</strong>: cada ataque perde a propriedade <strong>multi</strong> e não pode recebê-la, e você trata a <strong>Rolagem Alta</strong> de cada Teste de Precisão como sendo igual a 0 ao determinar o dano.</p>",
+      "quality": ""
+    },
+    "Magistatic Module": {
+      "name": "Módulo Magiestático",
+      "summary": "",
+      "description": "<p>Depois de pagar o custo de PM do <strong>Arcana</strong>, <strong>Feitiço</strong>, ou <strong>Verso</strong> (Alta Fantasia, página 138), se você estiver pilotando esse <strong>veículo pessoal</strong> e possuir uma arma <strong>arcana</strong> equipada, você recupera @GAIN[5 mp], ou @GAIN[10 mp] se o custo for <strong>igual ou maior que 30 PM</strong>.</p>"
+    },
+    "Mecha": {
+      "name": "Mecha",
+      "summary": "",
+      "description": "<p>Este veículo pessoal pode ter até <strong>2 módulos de armas, 1 módulo de cobertura e </strong>qualquer número de módulos de apoio</strong> enabled.</p>"
+    },
+    "Power Module": {
+      "name": "Módulo de Poder",
+      "summary": "",
+      "description": "<h5>(SOMENTE ESTRUTURAS EXOESQUELETO E DE MECHA)</h5><p>Ao dirigir este <strong>veículo pessoal</strong>, você ganha um bônus de +2 em todos os Testes Opostos que dependem de <strong>força bruta</strong> ou <strong>resistência física</strong>.</p>"
+    },
+    "Rapid Interface Module": {
+      "name": "Módulo Interface Rápida",
+      "summary": "",
+      "description": "<p>Quando você <strong>entra</strong> neste <strong>veículo pessoal</strong> em seu turno durante um conflito, você pode imediatamente executar uma ação adicional.</p>"
+    },
+    "Rifle Module": {
+      "name": "Módulo Rifle",
+      "summary": "",
+      "description": "<p>Esta arma pertence à categoria <strong>arma de fogo</strong>.</p>",
+      "quality": ""
+    },
+    "Runic Plating Module": {
+      "name": "Cobertura Rúnica",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Scythe Module": {
+      "name": "Módulo Foice",
+      "summary": "",
+      "description": "<p>Esta arma pertence à categoria <strong>pesada</strong>.</p><p>Um <strong>veículo pessoal</strong> com este módulo habilitado não pode ter nenhum outro <strong>módulo de arma</strong> habilitado.</p>",
+      "quality": ""
+    },
+    "Seafarer Module": {
+      "name": "Módulo Navegante",
+      "summary": "",
+      "description": "<p>Este <strong>veículo pessoal</strong> pode viajar na água e debaixo d'água.</p>"
+    },
+    "Seat Module": {
+      "name": "Módulo Assento",
+      "summary": "",
+      "description": "<h5>(SOMENTE ESTRUTURAS MECHA E MONTARIA)</h5><p>Este <strong>veículo pessoal</strong> pode transportar um passageiro adicional de tamanho humano.</p>"
+    },
+    "Secondary Offensive Module": {
+      "name": "Módulo Ofensiva Secundária",
+      "summary": "",
+      "description": "<h5>(SOMENTE ESTRUTURAS EXOESQUELETO E MECHA )</h5><p> Cada vez que você habilitar este módulo em seu <strong>veículo pessoal</strong>, escolha um <strong>módulo de arma desabilitado</strong>. Enquanto o módulo escolhido estiver desabilitado e este módulo estiver habilitado, você pode usar uma ação para realizar um <strong>ataque livre</strong> com aquele <strong>módulo de arma</strong>..</p>"
+    },
+    "Sensor Module": {
+      "name": "Módulo Sensor",
+      "summary": "",
+      "description": "<p>Ao dirigir este <strong>veículo pessoal</strong>, você ganha um bônus de +2 em Testes Abertos feitos para examinar criaturas, itens e locais próximos.</p>"
+    },
+    "Shield Module": {
+      "name": "Módulo Escudo",
+      "summary": "",
+      "description": "<h5>(SOMENTE ESTRUTURAS MECHA E EXOESQUELETO)</h5><p>Ao dirigir este <strong>veículo pessoal</strong>, você ganha um bônus de +2 em Defesa e um bônus de +2 em Defesa Mágica. Além disso, este módulo de arma <strong>não</strong> conta como uma arma: em vez disso, conta como um <strong>escudo</strong> equipado. Este módulo <strong>não</strong> pode ser equipado no seu <strong>espaço de mão principal</strong>, a menos que você tenha adquirido a Habilidade <strong>Portador de Escudo Duplo</strong> (consulte o <strong>Livro Básico</strong>, página <strong>197</strong>). Se tiver, seus <strong>Escudos Duplos</strong> causam 2 de dano extra (isso é cumulativo se você tiver dois <strong>módulos de Escudo</strong> habilitados ao mesmo tempo).</p>",
+      "quality": ""
+    },
+    "Spear Module": {
+      "name": "Módulo Lança",
+      "summary": "",
+      "description": "<p>Esta arma pertence à categoria <strong>lança</strong>.</p>",
+      "quality": ""
+    },
+    "Standard Plating Module": {
+      "name": "Cobertura Padrão",
+      "summary": "",
+      "description": "",
+      "quality": ""
+    },
+    "Steed": {
+      "name": "Montaria",
+      "summary": "",
+      "description": "<p>Este <strong>veículo pessoal</strong>pode ter até <strong>1 módulo de arma</strong>, <strong>1 módulo de blindagem</strong> e <strong>qualquer número de módulos de suporte</strong>habilitados.</p><p>Se você usar a habilidade <strong>@UUID[Compendium.projectfu.skills.Item.HCzLtYgEWScIeJNq]{Coração na Máquina}</strong> com este <strong>veículo pessoal</strong>, ignore o custo de MP.</p>"
+    },
+    "Sword Module": {
+      "name": "Módulo Espada",
+      "summary": "",
+      "description": "<p>Esta arma pertence à categoria <strong>espada</strong>.</p>",
+      "quality": ""
+    },
+    "Trident Module": {
+      "name": "Módulo Tridente",
+      "summary": "",
+      "description": "<p>Esta arma pertence à categoria <strong>lança</strong>.</p><p>Um <strong>veículo pessoal</strong> com este módulo habilitado não pode ter nenhum outro <strong>módulo de arma</strong> habilitado.</p>",
+      "quality": ""
+    },
+    "Turbo Module": {
+      "name": "Módulo Turbo",
+      "summary": "",
+      "description": "<p>Enquanto pilotar este <strong>veículo pessoal</strong>, você ganha um bônus de +2 em todos os Testes Opostos que dependem de <strong>velocidade</strong> e <strong>manobras rápidas</strong>.</p>"
+    }
+  }
+}

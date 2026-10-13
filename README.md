@@ -1,45 +1,38 @@
-### Project Fabula Ultima - Localização para Português Brasileiro
-![Fabula Ultima Mod](https://need.games/wp-content/uploads/2024/06/FU-MOD-bgW-300x121.png)
+# Here is the working module for your translation!
 
-## Prefácio
-Há algum tempo, tenho me dedicado a traduzir os termos e itens dos diversos compêndios do nosso maravilhoso sistema Fabula Ultima dentro do Project FU para FoundryVTT. Este módulo tem como objetivo traduzir os títulos, termos, descrições e demais características dos compêndios disponíveis no sistema de acordo com a Licença Aberta e com as traduções oficiais realizadas pela Jambo Editora no Brasil.
-##### Esta localização é uma produção independente deste autor e não possui qualquer vínculo com a Need Games, Rooster Games ou Jambo Editora. As regras do jogo fornecidas no compêndio do sistema seguem e são publicadas sob a LICENÇA ABERTA DE FABULA ULTIMA TTRPG v1.0. É possível ler todo o conteúdo desta licença através da aquisição gratuita deste item no site da Jambo Editora (https://jamboeditora.com.br/produto/fabula-ultima-recompensas-digitais-2).
-##### Segui as diretrizes da RoosterEma e da editora-chefe da Jambo, Karen Soarele, garantindo que o livro básico e seus suplementos permaneçam parte integrante da sua experiência. Para utilizar este sistema em sua totalidade, você precisará do Livro de Regras Básico de Fabula Ultima.
+Please take time todo some adjustments:
 
-##### O código-fonte deste repositório está sujeito aos termos da Licença MIT. Para mais detalhes, consulte o arquivo LICENÇA incluído neste repositório.
+* Change the ID of the module (currently `projectfu-en`, example: `projectfu-pt_BR` or `projectfu-fr`)
+    * In the `module.json` file: `"id": "projectfu-xx"` Change the xx with your language code!
+    * In the `register.js` file: `const MODULE_ID = 'projectfu-xx';` Change the xx with your language code!
+    * In the `compendium` folder, rename `en` to your language code!
+    * The name of this directory
+* Customize the name and the description of the module and your name in the `module.json`
 
-##### Fabula Ultima é um jogo de RPG criado por Emanuele Galletto e publicado pela Need Games. Fabula Ultima é © Need Games e Rooster Games. A Jambo Editora é a responsável pela publicação deste conteúdo no território brasileiro. Para adquirir, visite o site da editora.
+Feel free to make any changes you want.
 
-## Instalação manual
-Para instalar o módulo no Foundry, são necessários alguns passos simples:
-1. Abra a página de configuração da sua instância do FoundryVTT.
-2. Mude para a aba Módulos Adicionais.
-3. Clique em Instalar Módulo.
-4. Insira este URL no campo URL do Manifesto: https://github.com/lamegal/pfu-babele-ptbr/releases/latest/download/module.json
-5. Clique em Instalar.
+Once all is done, all you have to do now is to move it into your Foundry `modules/` directory and activate it in a
+world.
 
-## **Aviso**
+## How to Format Source in Compendium
 
-### Para que este módulo funcione, o módulo Babele deve estar instalado.
+When providing source, it’s best to follow the naming scheme PFU uses:
 
-## Compêndios traduzidos
+**[PDF Code][Page Number]**
 
-#### **Criação de Personagem**
-##### - Classes
-##### - Poderes
-##### - Feitiços
-##### - Poderes Heroicos
+The following acronyms and their book associations:
 
-#### **Equipamento**
-##### - Equipamento Básico
-##### - Consumíveis
-##### - Tecnosferas
-##### - Hoplosferas
-##### - Módulos de Veículo
+- FUCR - Fabula Ultima Core Rulebook
+- FUHF - Fabula Ultima High Fantasy
+- FUTF - Fabula Ultima Techno Fantasy
+- FUNF - Fabula Ultima Natural Fantasy
+- FUAC - Fabula Ultima Ace of Cards
+- FUEF - Fabula Ultima Edgar Forging Rules
+- FUNM - Fabula Ultima Necromancer
 
-#### **Ferramentas do Mestre**
-##### - Narrador 
-##### >> Feitiços de NPC traduzidos
-##### - Tabelas
-  
-#### **Diários (Journals)**
+## Important Notice
+
+With the exception of English and Italian compendium localization (which is covered under the [Fabula Ultima Third-Party Tabletop License 1.0](https://need.games/wp-content/uploads/2024/06/Fabula-Ultima-Third-Party-Tabletop-License-1.0.pdf)), 
+please do not share your localization module on official channels (e.g., Reddit, Discord, including Rooster Games and Need Games), as well as the PFU developer Discord. Only until your language's publisher releases a third party license of their own, will you be permitted to share your localization.
+
+I cannot be held responsible for anyone who disregards these guidelines.

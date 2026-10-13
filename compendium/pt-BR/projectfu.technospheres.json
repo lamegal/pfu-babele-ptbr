@@ -1,0 +1,186 @@
+{
+  "label": "Tecnoesferas",
+  "mapping": {
+    "folder": "system.folders",
+    "skill": "system.skill",
+    "skills": "system.skills",
+    "class": "system.class.value",
+    "description": "system.description",
+    "title": "system.title",
+    "classes": "system.class"
+  },
+  "folders": {
+    "Mnemospheres": "Mnemoesferas",
+    "Hoplospheres": "Hoploesferas"
+  },
+  "entries": {
+    "Ghastly Hoplosphere": {
+      "name": "Hoploesfera Assustadora"
+    },
+    "Mnemosphere: Chanter": {
+      "name": "Mnemoesfera: Virtuoso",
+      "classes": "Virtuoso"
+    },
+    "Piercing Hoplosphere": {
+      "name": "Hoploesfera Perfurante"
+    },
+    "Seismic Hoplosphere": {
+      "name": "Hoploesfera Sísmica"
+    },
+    "Snaring Hoplosphere": {
+      "name": "Hoploesfera Agarradora"
+    },
+    "Scornful Hoplosphere": {
+      "name": "Hoploesfera Debochada"
+    },
+    "Skeptical Hoplosphere": {
+      "name": "Hoploesfera Cética"
+    },
+    "Cyclonic Hoplosphere": {
+      "name": "Hoploesfera Ciclônica"
+    },
+    "Gladiator Hoplosphere": {
+      "name": "Hoploesfera Gladiadora"
+    },
+    "Quick Hoplosphere": {
+      "name": "Hoploesfera Rápida"
+    },
+    "Volcanic Hoplosphere": {
+      "name": "Hoploesfera Vulcânica"
+    },
+    "Revealing Hoplosphere": {
+      "name": "Hoploesfera Reveladora"
+    },
+    "Mnemosphere: Guardian": {
+      "name": "Mnemoesfera: Guardião",
+      "classes": "Guardião"
+    },
+    "Draining Hoplosphere": {
+      "name": "Hoploesfera Dreno"
+    },
+    "Mighty Hoplosphere": {
+      "name": "Hoploesfera Forte"
+    },
+    "Sharpening Hoplosphere": {
+      "name": "Hoploesfera Afiada"
+    },
+    "Occult Hoplosphere": {
+      "name": "Hoploesfera Oculta"
+    },
+    "Mnemosphere: Esper": {
+      "name": "Mnemoesfera: Esper",
+      "classes": "Esper"
+    },
+    "Mnemosphere: Chimerist": {
+      "name": "Mnemoesfera: Quimerista",
+      "classes": "Quimerista"
+    },
+    "Dark Hoplosphere": {
+      "name": "Hoploesfera Trevas"
+    },
+    "Voltaic Hoplosphere": {
+      "name": "Hoploesfera Voltaica"
+    },
+    "Knightly Hoplosphere": {
+      "name": "Hoploesfera Cavaleiresca"
+    },
+    "Agile Hoplosphere": {
+      "name": "Hoploesfera Ágil"
+    },
+    "Mnemosphere: Elementalist": {
+      "name": "Mnemoesfera: Elementalista",
+      "classes": "Elementalista"
+    },
+    "Predator Hoplosphere": {
+      "name": "Hoploesfera Predadora"
+    },
+    "Dazing Hoplosphere": {
+      "name": "Hoploesfera Atordoante"
+    },
+    "Mnemosphere: Commander": {
+      "name": "Mnemoesfera: Comandante",
+      "classes": "Comandante"
+    },
+    "Medical Hoplosphere": {
+      "name": "Hoploesfera Médica"
+    },
+    "Mnemosphere: Orator": {
+      "name": "Mnemoesfera: Orador",
+      "classes": "Orador"
+    },
+    "Toxic Hoplosphere": {
+      "name": "Hoploesfera Tóxica"
+    },
+    "Poisonous Hoplosphere": {
+      "name": "Hoploesfera Venenosa"
+    },
+    "Blessed Hoplosphere": {
+      "name": "Hoploesfera Abeçoada"
+    },
+    "Mnemosphere: Rogue": {
+      "name": "Mnemoesfera: Ladino",
+      "classes": "Ladino"
+    },
+    "Energizing Hoplosphere": {
+      "name": "Hoploesfera Energizante"
+    },
+    "Sorcerous Hoplosphere": {
+      "name": "Hoploesfera Feiticeira"
+    },
+    "Crystalline Hoplosphere": {
+      "name": "Hoploesfera Cristalino"
+    },
+    "Expansive Hoplosphere": {
+      "name": "Hoploesfera Expansiva"
+    },
+    "Mnemosphere: Sharpshooter": {
+      "name": "Mnemoesfera: Atirador",
+      "classes": "Atirador"
+    },
+    "Mnemosphere: Dancer": {
+      "name": "Mnemosfera: Dançarino",
+      "classes": "Dançarino"
+    },
+    "Steadfast Hoplosphere": {
+      "name": "Hoploesfera Firme"
+    },
+    "Mnemosphere: Fury": {
+      "name": "Mnemoesfera: Furioso",
+      "classes": "Furioso"
+    },
+    "Reaping Hoplosphere": {
+      "name": "Hoploesfera Colheita"
+    },
+    "Mnemosphere: Loremaster": {
+      "name": "Mnemoesfera: Erudito",
+      "classes": "Erudito"
+    },
+    "Disrupting Hoplosphere": {
+      "name": "Hoploesfera Disruptora"
+    },
+    "Mnemosphere: Spiritist": {
+      "name": "Mnemoesfera: Espiritualista",
+      "classes": "Espiritualista"
+    },
+    "Arctic Hoplosphere": {
+      "name": "Hoploesfera Ártica"
+    },
+    "Tiring Hoplosphere": {
+      "name": "Hoploesfera Cansativa"
+    },
+    "Mnemosphere: Entropist": {
+      "name": "Mnemoesfera: Entropista",
+      "classes": "Entropista"
+    },
+    "Brave Hoplosphere": {
+      "name": "Hoploesfera Brava"
+    },
+    "Mnemosphere: Weaponmaster": {
+      "name": "Mnemoesfera: Mestre de Armas",
+      "classes": "Mestre de Armass"
+    },
+    "Radiant Hoplosphere": {
+      "name": "Hoploesfera Radiante"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "label": "Condições",
+  "entries": {
+    "Dazed": {
+      "name": "Atordoado"
+    },
+    "Enraged": {
+      "name": "Enfurecido"
+    },
+    "Poisoned": {
+      "name": "Envenenado"
+    },
+    "Shaken": {
+      "name": "Abalado"
+    },
+    "Slow": {
+      "name": "Lento"
+    },
+    "Weak": {
+      "name": "Fraco"
+    }
+  }
+}

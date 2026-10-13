@@ -1,0 +1,49 @@
+{
+  "label": "Efeitos de Equipamento",
+  "folders": {
+    "Alter Damage Type": "Alterar Tipo de Dano",
+    "Alter Target Defense": "Alterar Defesa do Alvo",
+    "Item Damage Bonuses": "Bônus de Dano de Item"
+  },
+  "entries": {
+    "7z4sulLR3j2HIDLd": {
+      "name": "Alterar Tipo de Dano (Terra)"
+    },
+    "ClYmatnFgHgO5nhP": {
+      "name": "Alterar Defesa do Alvo (DEF)"
+    },
+    "L8aFfpKBj5qcoqEx": {
+      "name": "Alterar Tipo de Dano (Fogo)"
+    },
+    "NHP8FASwfMCFYhXb": {
+      "name": "Alterar Tipo de Dano (Ar)"
+    },
+    "VStbJrco5IzfXBwg": {
+      "name": "Alterar Tipo de Dano (Luz)"
+    },
+    "Xyj06G4k7oBerngN": {
+      "name": "Aumento de Dano de Arma"
+    },
+    "exv4k0HLBK9WVA5K": {
+      "name": "Alterar Tipo de Dano (Veneno)"
+    },
+    "gOLlYa89olnLeLhK": {
+      "name": "Alterar Defesa do Alvo (DEF M.)"
+    },
+    "oCoDJyldCweASnBk": {
+      "name": "Alterar Tipo de Dano (Sombrio)"
+    },
+    "p34FHmhkyMWI8Xj2": {
+      "name": "Alterar Tipo de Dano (Gelo)"
+    },
+    "pQVSoX6ol3vmg1eC": {
+      "name": "Alterar Tipo de Dano (Sem Tipo)"
+    },
+    "sA4Ow3sFpVUnfcII": {
+      "name": "Alterar Tipo de Dano (Raio)"
+    },
+    "t1NMvwGstDfqy2Ir": {
+      "name": "Alterar Tipo de Dano (Físico)"
+    }
+  }
+}

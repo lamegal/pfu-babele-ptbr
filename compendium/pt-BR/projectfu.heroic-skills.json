@@ -1,0 +1,876 @@
+{
+  "label": "Poderes Heroicos",
+  "mapping": {
+    "Description1": "system.description",
+    "Sumário": "system.summary.value",
+    "Qualidade": "system.quality.value",
+    "Classe": "system.class.value",
+    "Feitiços": "system.opportunity",
+    "Feitiços 2": "system.target.value",
+    "Requisitos": "system.requirement.value",
+    "Pasta": "system.folders",
+    "Efeito": "system.effect",
+    "features": "system.features",
+    "classfeatures": "system.classfeatures",
+    "subFolder": "system.subfolders",
+    "Description2": "system.data.description",
+    "Folderdata": "system.data.folders",
+    "Triggers": "system.data.triggers",
+    "Source": "system.source",
+    "": ""
+  },
+  "folders": {
+    "April Fool's Special 2023": "Especial 1º de Abril 2023",
+    "Effects": "Efeitos",
+    "Halloween Special 2022": "Especial de Halloween 2022",
+    "Halloween Special 2024": "Especial de Halloween 2024",
+    "Heroic Skills [BC]": "Poderes Heroicos [Bônus]",
+    "Heroic Skills [CR]": "Poderes Heroicos [Básico]",
+    "Heroic Skills [HF]": "Poderes Heroicos [Alta Fantasia]",
+    "Heroic Skills [NF]": "Poderes Heroicos [Fantasia Natural]",
+    "Heroic Skills [TF]": "Poderes Heroicos [TecnoFantasia]"
+  },
+  "entries": {
+    "0YxqgUTI6wRu7pV8": {
+      "name": "Dragão Empalador",
+      "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Comandante</strong> e <strong>Guerreiro Sombrio</strong> e deve ter adquirido os Poderes <strong>Carga de Cavalaria</strong> e <strong>Golpe das Sombras</strong>.</p></blockquote><p>Ao usar o Poder <strong>Golpe das Sombras</strong>, você pode considerar sua <strong>Rolagem Alta</strong> como 0 ao determinar o dano causado por este ataque. Se fizer isso, após resolver os efeitos concedidos por <strong>Golpe das Sombras</strong>, você pode imediatamente usar o Poder <strong>Carga de Cavalaria</strong> de graça (pagando o custo apropriado em PM).</p>",
+      "Sumário": "Use Carga de Cavalaria depois de Golpe das Sombras.",
+      "Requisitos": "Dominar uma ou mais classes entre comandante e guerreiro sombrio; ter os poderes Carga de Cavalaria e Golpe das Sombras.",
+      "Source": "FUBC29"
+    },
+    "18sj4s6SHmfIicUj": {
+      "name": "Isca Chamariz",
+      "Description1": "<blockquote><p>Requisitos: você deve ter dominado a Classe <strong>Atirador</strong> e deve ter adquirido o Poder <strong>Hawkeye</strong>.</p></blockquote><p>Quando você usar seu Poder @UUID[Compendium.projectfu.skills.Item.hmDCgX5OEk5l4uXW]{Olhos de Águia} e escolher a <strong>primeira opção</strong>, se não houver uma <strong>isca chamariz</strong> na cena, você pode gastar 10 Pontos de Mente. Se fizer isso, você cria uma <strong>isca chamariz</strong> com Pontos de Vida iguais a <strong>【metade do seu nível + (5 × seu NP em Olhos de Águia)】</strong>.</p><p>Quando um inimigo que possa ver sua <strong>isca chamariz</strong> causar dano a uma ou mais criaturas, a <strong>isca chamariz</strong> automaticamente sofre dano <strong>no lugar de uma dessas criaturas</strong>, escolhida <strong>aleatoriamente</strong> (sempre considera-se que a <strong>isca chamariz</strong> tem Afinidade neutra a todos os tipos de dano e não pode receber nenhuma outra Afinidade).</p><p>Quando um inimigo reduzir sua <strong>isca chamariz</strong> a 0 Pontos de Vida, ela é destruída automaticamente e você rola [[/r 1d10]]. Se o resultado for igual ou menor que <strong>【3 + seu NP em Olhos de Águia】</strong>, você pode imediatamente realizar um ataque livre com um <strong>arco</strong> ou uma <strong>arma de fogo</strong> que tenha equipado. Este ataque pode <strong>somente</strong> ter esse inimigo como alvo, recebe um bônus igual a <strong>【seu NP em Olhos de Águia】</strong> no seu Teste de Precisão e seu dano ignora Imunidades e Resistências.</p><p>Sua <strong>isca chamariz</strong> não pode recuperar Pontos de Vida e é automaticamente destruída no fim da cena. Não esqueça de descrever a aparência dela!</p><hr /><ul><li><p><strong>Você perde:</strong> @LOSS[10 mp]</p></li><li><p>Para <strong>automatizar</strong>, importe o seguinte ator no mundo: @UUID[Compendium.projectfu.npcs.Actor.3Nt3Kj1uUlYg7P1E]{Isca Chamariz}</p></li><li><p>Então, navegue até a aba '<strong>Configurações</strong>'. Em '<strong>Jogador</strong>', selecione o ator que possui esta isca chamariz e, em '<strong>Poder</strong>', selecione o Poder '<strong>Olhos de Águia</strong>'.</p></li></ul>",
+      "Sumário": "Olhos de Águia cria uma isca e garante um ataque devastador.",
+      "Requisitos": "Atirador e Olhos de Águia",
+      "Source": "FUTF172"
+    },
+    "1Oq4CktThiUInrbk": {
+      "name": "Efeito: Previsível!"
+    },
+    "1jiLF3jy7eEinL1k": {
+      "name": "Caçador Silencioso",
+      "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Ladino</strong>, <strong>Atirador</strong> e <strong>Mestre de Armas</strong> e deve ter adquirido o Poder <strong>Alta Velocidade</strong></p></blockquote><p>Ao usar o Poder @UUID[Compendium.projectfu.skills.Item.tiu0D74YNxirN6Tr]{Alta Velocidade} para realizar um <strong>ataque livre</strong> com uma arma das Categorias <strong>arco</strong>, <strong>lança</strong> ou <strong>arremesso</strong>, esse ataque causa dano adicional igual a <strong>【5 × seu NP em Alta Velocidade】</strong>. Além disso, quando você atacar uma ou mais criaturas com uma arma das Categorias <strong>arco</strong>, <strong>lança</strong> ou <strong>arremesso</strong>, essas criaturas não podem realizar <strong>ataques livres</strong> até o fim do turno atual.</p><hr /><ul><li><p><strong>Você recebe:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.ZtkCjHSDVNy27Oid]{Efeito: Caçador Silencioso}</p></li></ul>",
+      "Sumário": "Aprimora Alta Velocidade com arcos, lanças e armas de arremesso, além de negar ataques livres.",
+      "Requisitos": "Ladino, Atirador, Mestre de Armas e Alta Velocidade",
+      "Source": "FUNF167"
+    },
+    "1wnsaeyJ46ElqvPX": {
+      "name": "Dosagem Precisa",
+      "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Erudito</strong>, <strong>Gourmet</strong>, <strong>Inventor</strong> e <strong>Mercador</strong></p></blockquote><p>Poções e iguarias que você criar, assim como os <strong>feitiços</strong> que você lançar, agora podem fazer com que as criaturas recuperem Pontos de Vida e Pontos de Mente além dos seus <strong>PV e PM máximos</strong>, até 150% dos respectivos valores. No fim de cada cena, se os <strong>Pontos de Vida e/ou Pontos de Mente atuais</strong> de uma criatura ainda estiverem acima dos valores máximos, eles se igualam ao valor máximo.</p>",
+      "Sumário": "Iguarias, poções e feitiços recuperam PV e PM acima dos valores máximos.",
+      "Requisitos": "",
+      "Source": "FUNF167"
+    },
+    "2BCHomNzOGzj2SNa": {
+      "name": "Trilha Épica",
+      "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Virtuoso</strong>.</p></blockquote><p>Quando você cantar um <strong>verso</strong> com volume <strong>médio</strong> ou <strong>alto</strong>, você pode dobrar o custo do <strong>verso</strong> em Pontos de Mente <strong>ou</strong> gastar 1 Ponto de Fábula. Se fizer isso, você e todos os aliados que puderem ouvi-lo ganham o seguinte benefício até o início do seu próximo turno: seus Testes de Precisão são considerados um <strong>sucesso crítico</strong> se ambos os dados rolarem o mesmo número (desde que o teste não seja uma <strong>falha crítica</strong>).</p><hr /><ul><li><p><strong>Você gasta:</strong> @LOSS[1 fp]</p></li><li><p><strong>Alvos recebem:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.BMx3YxxDpgUahmgI]{Efeito: Trilha Épica}</p></li></ul>",
+      "Sumário": "Aumente a chance de sucessos críticos de aliados com canções.",
+      "Requisitos": "Virtuoso",
+      "Source": "FUHF158"
+    },
+    "2bYmGoMPJ8jNP8hP": {
+      "name": "Nebulização",
+      "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Inventor</strong> e deve ter adquirido o benefício <strong>Alquimia: Avançada</strong> do Poder <strong>Engenhocas</strong>.</p></blockquote><p>Ao criar uma <strong>poção</strong>, você recebe <strong>1 Ponto de Nebulização</strong>, ou <strong>2 Pontos de Nebulização </strong>se a poção foi criada através do benefício <strong>Alquimia</strong> do Poder <strong>Engenhocas</strong>.</p><p>Poções e fragmentos elementais criados por você causam dano adicional igual ao <strong>dobro</strong> de seus Pontos de Nebulização atuais.</p><p>Poções criadas por você que recuperem Pontos de Vida e/ou Pontos de Mente restauram PV e/ou PM adicionais equivalentes a <strong>【5 × seus Pontos de Nebulização atuais】</strong>.</p><p>Você nunca pode ter mais do que <strong>5 Pontos de Nebulização</strong> e perde todos eles no fim de cada cena.</p><hr /><ul><li><p><strong>Recurso:</strong> @PROGRESS[rising-tide update 1]{Avançar 1 Ponto de Nebulização}, @PROGRESS[rising-tide update 2]{Avançar 2 Pontos de Nebulização} ou @PROGRESS[rising-tide reset]{Reiniciar Ponto de Nebulização}</p></li><li><p><strong>Você recupera:</strong> @GAIN[@item.rp.current*5 hp] e/ou @GAIN[@item.rp.current*5 mp]</p></li></ul>",
+      "Sumário": "Suas poções se fortalecem com o uso repetido.",
+      "Requisitos": "Inventor e Alquimia Avançada",
+      "Source": "FUTF176"
+    },
+    "3Fxytf91dQuKMn74": {
+      "name": "Sincronização Dinâmica",
+      "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Piloto</strong>.</p></blockquote><p>No início do seu turno em um conflito, se estiver pilotando seu <strong>veículo pessoal</strong>, você pode escolher um: você <strong>sincroniza</strong> com outro Personagem de Jogador que esteja presente na cena e pilotando seu próprio <strong>veículo pessoal</strong>; <strong>ou</strong> você <strong>sincroniza</strong> com outro Personagem de Jogador que seja um passageiro no seu <strong>veículo pessoal</strong>. Descreva como vocês unem forças! Ambos, você e o escolhido, recebem os seguintes benefícios enquanto a <strong>sincronização</strong> estiver ativa:</p><ul><li><p>Quando fizer um teste, você pode usar os tamanhos atuais dos dados de Atributo do outro Personagem de Jogador no lugar dos seus (para um ou ambos os dados).</p></li><li><p>Quando causar dano, cause dano adicional igual a <strong>【a força do seu Laço com o outro PJ + a força do Laço dele com você】</strong>.</p></li><li><p>Você pode usar uma ação para realizar um <strong>ataque livre</strong> com um <strong>módulo de arma ativo ou inativo</strong> presente no <strong>veículo pessoal</strong> em que o outro PJ estiver no momento.</p></li><li><p>Após o fim do seu turno, se o outro PJ ainda não tiver jogado o turno dele nesta rodada, ele pode fazê-lo <strong>imediatamente</strong> após o fim do seu turno.</p></li></ul><p>Essa sincronização dura até o fim da cena, ou até você ou o outro Personagem de Jogador morrer, ficar inconsciente, sair de cena, <strong>sincronizar</strong> novamente ou não estiver mais a bordo de um <strong>veículo pessoal</strong>.</p>",
+      "Sumário": "Junte forças com outro piloto ou passageiro.",
+      "Requisitos": "Piloto",
+      "Source": "FUTF173"
+    },
+    "3h38Nob5B8AWsexP": {
+      "name": "Campo Psíquico",
+      "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Esper</strong>.</p></blockquote><p>Seus dons com o evento \"Quando você <strong>causa dano</strong>\" também podem ser usados \"Quando um aliado que consegue ouvir você <strong>causa dano</strong>\".</p><p>Seu @UUID[Compendium.projectfu.skills.Item.aqgXqI567dkudwMN]<strong> dom</strong>, se você o tiver adquirido, tem seu <strong>efeito</strong> alterado para \"Para esse teste, você e todos os aliados que possam ouvir você podem considerar sua Defesa e Defesa Mágica como sendo iguais a <strong>【seu dado de Vontade atual + (2 × o número de seções preenchidas em seu Relógio Mental)】</strong> contra esse teste (se seus valores atuais forem melhores, você ainda pode usá-los).\"</p>",
+      "Sumário": "Estenda seus dons psíquicos para seus aliados.",
+      "Requisitos": "Esper",
+      "Source": "FUTF176"
+    },
+    "3wlO92LRBQOzfEB7": {
+      "name": "Palavras de Sabedoria",
+      "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado uma ou mais Classes entre <span class=\"fontstyle0\"><strong>Comandante</strong> </span><span class=\"fontstyle2\">(veja </span><span class=\"fontstyle0\"><strong>Atlas: High Fantasy</strong></span><span class=\"fontstyle2\">, página </span><span class=\"fontstyle0\"><strong>136</strong></span><span class=\"fontstyle2\">), </span><strong>Erudito</strong> e <strong>Orador</strong></p></blockquote><p>Ao fazer um <strong>Teste de Apoio</strong>, se o <strong>líder</strong> do Teste em Grupo puder ouvir e entender você, você pode usar <strong>【AST + AST】</strong>,<strong>【 AST + VON】</strong> ou <strong>【VON + VON】 </strong>em vez dos Atributos normalmente exigidos pelo <strong>Teste de Apoio</strong>. <br />Descreva como você dá seu conselho! <br />Além disso, ao usar a opção <strong>trabalho em equipe</strong> (veja <strong>Livro Básico</strong>, página <strong>76</strong>) para apoiar o teste de outro Personagem de Jogador em seu turno durante uma cena de conflito,<span class=\"fontstyle0\"> você pode gastar @GAIN[10 mp]</span> você pode escolher <strong>até dois</strong> dos seguintes benefícios:</p><ul><li>O personagem alvo recupera @GAIN[20 mp].</li><li>O personagem alvo se recupera das condições <strong>atordoado</strong>, <strong>furioso</strong> e <strong>abalado.</strong></li><li>No fim do turno desse personagem, escolha um: faça um <strong>ataque livre</strong> com uma arma equipada; <strong>ou</strong> faça a ação <strong>Feitiço</strong> de graça, lançando um feitiço cujo custo total em PM seja <strong>igual ou inferior a 20.</strong></li><li>Se esse personagem obtiver sucesso em seu teste e isso permitir que ele preencha ou apague uma ou mais seções de um relógio, ele pode preencher ou apagar 1 seção adicional dele.</li></ul>",
+      "Sumário": "Seus testes de Apoio conferem benefícios adicionais ao líder.",
+      "Requisitos": "",
+      "Source": "FUNF169"
+    },
+    "4suciB7e8kbt17Zh": {
+      "name": "Efeito: Sumir",
+      "Source": "FUCR241"
+    },
+    "562YcXPjzRCWpeLh": {
+      "name": "Rodízio",
+      "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Gourmet</strong></p></blockquote><p>Uma vez por cena, ao usar a perícia <strong>Culinária</strong>, você pode combinar <strong>quatro ingredientes em uma iguaria</strong> (ignorando o limite normal de três ingredientes). Fora isso, a iguaria segue a regra padrão.</p>",
+      "Sumário": "Combine quatro ingredientes em uma iguaria.",
+      "Requisitos": "Gourmet",
+      "Source": "FUNF161"
+    },
+    "6UzPwOYtyU0inH48": {
+      "name": "Varredura Rápida",
+      "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Erudito</strong>.</p></blockquote><p>Ao fazer a ação <strong>Estudo</strong> em um conflito, você pode examinar as <strong>fichas </strong>de <strong>todos os inimigos</strong> que você possa ver. Se fizer isso, você faz um único teste aberto <strong>【AST + AST】</strong> e aplica o resultado <strong>separadamente</strong> a cada inimigo (<strong>Livro Básico</strong>, página <strong>319</strong>).</p><p>No entanto, esse teste <strong>não pode</strong> ativar seu Poder @UUID[Compendium.projectfu.skills.Item.J5KbrSiczxizbdM3]{Lampejo de Saber} (se você o tiver).</p>",
+      "Sumário": "Examine múltiplas criaturas.",
+      "Requisitos": "Erudito",
+      "Source": "FUTF177"
+    },
+    "6bLqejGbDDsGTj93": {
+      "name": "Rituais Ágeis",
+      "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Elementalista</strong>, <strong>Entropista</strong>, <strong>Espiritualista</strong> e <strong>Quimerista</strong>.</p></blockquote><p>Ao iniciar um Ritual em uma cena de conflito, seu Relógio de Ritual é criado com <strong>duas seções a menos</strong> que o normal, até um mínimo de <strong>quatro seções</strong>. </p>",
+      "Sumário": "Reduz o número de seções em relógios de rituais durante conflitos.",
+      "Requisitos": "",
+      "Source": "FUHF155"
+    },
+    "6xjSns6UPuZcIbXs": {
+      "name": "Vanguarda de Cartas",
+      "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Carteador</strong> e deve ter adquirido o Poder <strong>Cartas Mágicas</strong>. <br /></p></blockquote><p>Durante um conflito, se você tiver <strong>duas ou menos cartas de vanguarda</strong> em jogo, você pode usar uma ação para escolher <strong>1 carta</strong> da sua <strong>mão </strong>e baixá-la com a face para baixo como uma <strong>carta de vanguarda</strong>; se fizer isso, compre 1 carta do seu <strong>baralho</strong>.</p><p>Ao sofrer dano, se você tiver uma ou mais <strong>cartas de vanguarda</strong> em jogo, você pode revelar uma delas e colocá-la no topo da sua <strong>pilha de descarte</strong>: se fizer isso e a carta for um <strong>curinga</strong> ou seu <strong>naipe</strong> corresponder ao tipo de dano que você sofreu, em vez disso, você não sofre dano e recupera PM em uma quantidade igual ao dano que sofreria. No fim de cada conflito, se você tiver uma ou mais <strong>cartas de vanguarda</strong> em jogo, embaralhe-as de volta no seu <strong>baralho</strong>.</p>",
+      "Sumário": "Use cartas de vanguarda para recuperar PM.",
+      "Requisitos": "Carteador e Cartas Mágicas",
+      "Source": "FUBC10"
+    },
+  "7X5Douk1Esbc0LJf": {
+    "name": "Magicanhão Quântico",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Inventor</strong> e deve ter adquirido o benefício <strong>tecnomagia: avançada</strong> do Poder <strong>Engenhocas</strong>.</p></blockquote><p>Seus ataques com o @UUID[Compendium.projectfu.consumables.Item.AbazTRyaMTW4ouhx]{Magicanhão (Item)} causam 5 pontos de dano adicional.</p><p>Ao fazer a ação <strong>Ataque</strong> com seu <strong>magicanhão</strong>, você pode escolher um: destruir o magicanhão e <strong>imediatamente</strong> criar e equipar um novo <strong>sem custo</strong> (ignore o custo de PI), usando este <strong>magicanhão</strong> recém-equipado no ataque; <strong>ou</strong> o ataque ganha <strong>multi (3)</strong>; <strong>ou</strong> você faz dois ataques separados em vez de um, seguindo as regras de <strong>ataque com duas armas</strong> (<strong>Livro Básico</strong>, página <strong>69</strong>).</p><hr /><ul><li><p><span style=\"font-family:'PT Sans Narrow', sans-serif\"><strong>Magicanhão recebe:</strong> @UUID[Compendium.projectfu.equipment-effects.Item.Xyj06G4k7oBerngN]{Dano de Arma +}</span></p></li></ul>",
+    "Sumário": "Melhore seu magicanhão e o use para ataques explosivos.",
+    "Requisitos": "Inventor e Tecnomagia: Avançada",
+    "Source": "FUTF177"
+  },
+  "8Djx8D9cU36qHQYz": {
+    "name": "Desalmado",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Guerreiro Sombrio </strong>.</p></blockquote><p>Quando atinge uma criatura com um ataque, se apenas essa criatura for o alvo e você tiver um <strong>Laço </strong>com ela, pode gastar a metade de seus Pontos de Vida atuais, arredondada para baixo. Se fizer isso, o ataque causa dano adicional igual a <strong>【10 vezes a força de seu Laço com o alvo】</strong>.</p><p>Este poder só pode ser usado em seu turno durante um conflito e <strong>apenas uma vez por turno</strong>.</p><hr /><ul><li><p><strong>Você perde:</strong> @LOSS[@source.level.value/2 hp]</p></li><li><p><strong>Alvo perde:</strong> @DMG[10 untyped]{1 Laço: 10 Sem Tipo}, @DMG[20 untyped]{2 Laço: 20 Sem Tipo} ou @DMG[30 untyped]{3 Laço: 30 Sem Tipo}</p></li></ul>",
+    "Sumário": "Sacrifique PV para causar dano massivo.",
+    "Requisitos": "Guerreiro Sombrio",
+    "Source": "FUCR236"
+  },
+  "8Y5cFfBejJdnj9bb": {
+    "name": "Teia de Aranha",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre <strong>Furioso</strong> e <strong>Mestre de Armas</strong>.</p></blockquote><p>Quando você faz a ação <strong>Ataque </strong>com uma arma <strong>corpo a corpo </strong>da categoria <strong>mangual </strong>, se você não tiver <strong>nenhuma outra arma equipada</strong>, pode fazer dois ataques separados em vez de um (contra um mesmo alvo ou contra alvos diferentes). Se o fizer, ambos os ataques seguem as regras de <strong>ataque com duas armas</strong>: cada ataque perde a propriedade <strong>multi </strong>(e não pode recuperá-la nestes ataques) e você deve considerar a Rolagem Alta de cada teste de Precisão como 0 ao determinar o dano.</p><p>Note que este Poder Heroico <strong>não é cumulativo</strong> com a personalização <strong>rápida </strong>de uma arma personalizada (ou seja: usar <strong>Teia de Aranha</strong> com um mangual <strong>rápido </strong>não permite que você faça mais de dois ataques).</p>",
+    "Sumário": "Ataque duas vezes com manguals.",
+    "Requisitos": "Furioso, Mestre de Armas",
+    "Source": "FUHF159"
+  },
+  "8tBwzNz4egN1Lu4L": {
+    "name": "Maré Crescente",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Furioso </strong>e <strong>Mestre de Armas</strong>.</p></blockquote><p>Quando faz um ataque <strong>corpo a corpo </strong>com uma arma da categoria <strong>luta</strong>,<strong> se não tiver nenhuma armadura marcial nem escudos equipados</strong>, você recebe <strong>1 Ponto de Coragem</strong>.</p><p>Seus ataques <strong>corpo a corpo </strong>com armas da categoria <strong>luta</strong> causam dano adicional igual a <strong>【2 + seus Pontos de Coragem atuais】</strong>.</p><p>No fim da cena <strong>ou </strong>se acumular <strong>5 Pontos de Coragem ou mais</strong> no final do seu turno, você <strong>deve </strong>gastar todos os seus <strong>Pontos de Coragem</strong> acumulados e recuperar 10 Pontos de Vida e Pontos de Mente.</p><hr /><ul><li><p><strong>Recurso:</strong> @PROGRESS[rising-tide update 1]{Avançar Ponto de Coragem} ou @PROGRESS[rising-tide reset]{Reiniciar Ponto de Coragem}</p></li><li><p><strong>Você recupera:</strong> @GAIN[10 hp] e/ou @GAIN[10 mp]</p></li></ul>",
+    "Sumário": "Receba bônus por ataques consecutivos com armas de luta.",
+    "Requisitos": "Furioso, Mestre de Armas",
+    "Source": "FUHF158"
+  },
+  "8vzHUmPg4Cksad7D": {
+    "name": "Mimeoclepse",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado uma ou mais Classes entre <strong>Mutante</strong> e <strong>Quimerista</strong> e deve ter adquirido os Poderes <strong>Genoclepse</strong> e <strong>Imitação Mágica</strong> das duas Classes.</p></blockquote><p>Ao usar o Poder @UUID[Compendium.projectfu.skills.Item.mWqx8pto9gbbwMoG]{Genoclepse} em um PNJ, se a espécie do PNJ estiver entre aquelas que você consegue aprender feitiços com o Poder <strong>Imitação Mágica</strong> (<strong>Livro Básico</strong>, página <strong>183</strong>), o mestre deve revelar todos os <strong>feitiços</strong> conhecidos por esse PNJ. Então, se esse PNJ conhecer um ou mais feitiços, você pode <strong>aprender um desses feitiços</strong> como um feitiço de Quimerista seu.</p>",
+    "Sumário": "Aprenda feitiços por meio da Genoclepse do mutante.",
+    "Requisitos": "Quimerista, Mutante",
+    "Source": "FUTF175"
+    },
+  "9ga5k07i5o6nEE1c": {
+    "name": "Floresta de Ferro",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado uma ou mais Classes entre <strong>Comandante </strong>e <strong>Mestre de Armas</strong>.</p></blockquote><p>Após acertar uma ou mais criaturas com um ataque <strong>corpo a corpo </strong>usando uma arma da categoria <strong>lança </strong>, se você não tiver <strong>nenhuma outra arma equipada</strong>, você pode gastar 20 Pontos de Mente e escolher uma dessas criaturas. Se fizer isso, o ataque causa <strong>metade </strong>do dano normal a cada um de seus alvos e você escolhe um tipo de ação entre as seguintes: <strong>Ataque</strong>, <strong>Guarda</strong>, <strong>Objetivo</strong>, <strong>Feitiço</strong> ou <strong>Poder</strong>. A partir de então, a criatura escolhida deve gastar 10 Pontos de Mente sempre que quiser realizar esse tipo de ação. Se ela não puder, deve realizar um tipo diferente de ação. Este efeito dura até o início do seu próximo turno ou até que você use este Poder novamente.</p><hr /><ul><li><p><strong>Você perde:</strong> @LOSS[20 mp]</p></li><li><p><strong>Alvo sofre:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.SZAZdgiDWIvxWE00]{Efeito: Floresta de Ferro}</p></li></ul>",
+    "Sumário": "Força o inimigo a gastar PM para agir após sofrer ataques de lança.",
+    "Requisitos": "Comandante, Mestre de Armas",
+    "Source": "FUHF157"
+  },
+  "A0NEGshlzb52Tv7h": {
+    "name": "Espetáculo",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Dançarino</strong>.</p></blockquote><p>No início do seu turno durante um conflito, se você não tiver <strong>nenhuma armadura marcial </strong>equipada, você pode gastar 1 Ponto de Fábula para <strong>imediatamente</strong> apresentar<strong> até três danças diferentes </strong>entre aquelas que você conhece, na ordem que preferir e sem pagar o custo em PM delas. Se fizer isso, você <strong>não pode apresentar danças de forma alguma</strong> até o fim do seu próximo turno.</p><hr /><ul><li><p><strong>Você gasta:</strong> @LOSS[1 fp]</p></li><li><p><strong>Você sofre:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.WJD7tqc73P24UFg4]{Efeito: Espetáculo}</p></li></ul>",
+    "Sumário": "Apresente três danças, depois faça um intervalo temporário.",
+    "Requisitos": "Dançarino",
+    "Source": "FUHF159"
+  },
+  "BD2TjjMN3s8DfZEu": {
+    "name": "Companheiro Heroico",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Andarilho</strong> e deve ter adquirido o Poder <strong>Companheiro Fiel</strong>.</p></blockquote><p>Seu laço com seu companheiro cresce mais forte. Você recebe os seguintes benefícios:</p><ul><li>Os Pontos de Vida máximos do companheiro aumentam em 10.</li><li>Escolha um dos Atributos do companheiro: <strong>Destreza</strong>, <strong>Astúcia</strong>, <strong>Vigor</strong> ou <strong>Vontade</strong>. O Atributo escolhido é permanentemente aumentado em um passo no tamanho do dado (até um máximo de <strong>d12</strong>).</li><li>O companheiro recebe um Poder adicional. Quando você alcançar o nível <strong>40</strong>, ou se já o tiver alcançado, o companheiro recebe um Poder adicional. Certifique-se de discutir suas escolhas de Poder com o Narrador e os outros jogadores.</li></ul><hr /><ul><li><p><strong>Companheiro recebe:</strong> @UUID[Compendium.projectfu.heroic-skills.Item.qZPjSnXWgwN7Wg0t]{Efeito: Companheiro Heroico}</p></li><li><p>Então, navegue até a aba \"<strong>Efeitos</strong>\" do efeito ativo, escolha um atributo para aumentar e remova o restante.</p></li></ul>",
+    "Sumário": "Seu companheiro fica mais forte.",
+    "Requisitos": "Andarilho e Companheiro Fiel",
+    "Source": "FUCR236"
+  },
+  "BMx3YxxDpgUahmgI": {
+    "name": "Efeito: Trilha Épica"
+  },
+  "BsWM80bfvYRZjbED": {
+    "name": "Ataque Poderoso",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre as seguintes: <strong>Furioso </strong>ou <strong>Mestre de Armas</strong>.</p></blockquote><p>Quando você acerta uma ou mais criaturas com um ataque <strong>corpo a corpo</strong>, esse ataque causa 5 pontos de dano adicional a cada criatura. </p><p>A quantidade de dano adicional aumenta para 10 se você estiver no <strong>nível 40 ou acima</strong>. </p>",
+    "Sumário": "Cause dano adicional em corpo a corpo.",
+    "Requisitos": "Furioso,  Mestre de Armas",
+    "Source": "FUCR239"
+  },
+  "C85rsZpRK6htfbv6": {
+    "name": "Truque do Caçador",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Atirador</strong> e <strong>Mestre de Armas</strong>.</p></blockquote><p>Ao transformar uma <strong>arma personalizada mutável</strong> durante o seu turno, escolha <strong>um</strong>: se você não tiver feito ataques neste turno, o próximo ataque que fizer com esta arma durante este turno causa 5 pontos de dano adicional; <strong>ou</strong> se você acertar uma ou mais criaturas com um ataque usando esta arma durante este turno, você recupera 5 Pontos de Vida e 5 Pontos de Mente.</p>",
+    "Sumário": "Aprimore a transformação de armas personalizadas.",
+    "Requisitos": "Atirador, Mestre de Armas",
+    "Source": "FUBC29"
+  },
+  "D0wG80uPK1MmHUf5": {
+    "name": "Segredo do Grande Caldeirão",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe Inventor e deve ter adquirido o benefício <strong>alquimia superior</strong> do Poder <strong>Engenhocas</strong>.</p></blockquote><p>Ao criar uma <strong>poção</strong> por meio de <strong>Alquimia</strong>, você pode considerar que o dado atribuído a <strong>\"alvo\"</strong> mostra o valor <strong>13</strong> ou <strong>17</strong> (mesmo se o dado mostrar um número diferente).</p>",
+    "Sumário": "Escolha o tipo de alvo ao usar Alquimia.",
+    "Requisitos": "Inventor, Alquimia: Superior",
+    "Source": "FUBC29"
+  },
+  "DVaiA90aHgq9gPYI": {
+    "name": "Refração Auramante",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Arcanista</strong> e <strong>Espiritualista</strong> e deve ter aprendido o feitiço <strong>Aura</strong> e/ou o feitiço <strong>Barreira</strong></p></blockquote><p>Escolha um tipo de dano entre <strong>ar, raio, terra, fogo, gelo</strong> e <strong>luz</strong>.<br />Quando um inimigo que você possa ver causar dano a uma ou mais criaturas sob efeito de um feitiço @UUID[Compendium.projectfu.spells.Item.jd9jMsj2PNq99M64]{Aura} e/ou @UUID[Compendium.projectfu.spells.Item.pGDJPfT1bc2vErY9]{Barreira} que você tenha lançado, o dano sofrido por cada uma dessas criaturas é reduzido em uma quantidade igual a <strong>【metade do seu nível de espiritualista】</strong> <strong>ou</strong> a <strong>【seu nível ÷ 10】</strong> (use o valor <strong>maior</strong>; essa redução é aplicada <strong>antes </strong>de Afinidades de dano). Em seguida, você pode causar uma quantidade de dano do tipo escolhido igual a <strong>【metade do seu nível】 </strong>a esse inimigo. Se fizer isso, você não pode causar dano desta forma novamente até o início do seu próximo turno.</p>",
+    "Sumário": "Aprimora Aura e Barreira, além de retaliar contra inimigos que causam dano a alvos protegidos.",
+    "Requisitos": "Arcanista, Espiritualista, Feitiço: Aura",
+    "Source": "FUNF162"
+    },
+  "DkaqHnTnEw2eMRDa": {
+    "name": "Corte Infernal",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Elementalista</strong>, <strong>Guerreiro Sombrio</strong> e <strong>Piloto</strong> e deve ter adquirido o Poder <strong>Golpe das Sombras</strong>.</p></blockquote><p>Ao usar o Poder <strong>Golpe das Sombras</strong>, você pode escolher <strong>fogo</strong> ou <strong>gelo</strong>. Se fizer isso, todo dano causado por este ataque torna-se do tipo escolhido em vez de <strong>trevas</strong> (esse tipo não pode mudar, como padrão) e você torna-se Resistente ao tipo de dano não escolhido até o início do seu próximo turno.</p><p>Ao fazer um <strong>ataque livre</strong> com uma arma <strong>corpo a corpo</strong> como parte do Poder <strong>Golpe das Sombras</strong>, este ataque pode atingir inimigos que não podem ser escolhidos como alvos de ataques <strong>corpo a corpo</strong>.</p>",
+    "Sumário": "Converte seu Golpe das Sombras em fogo ou gelo.",
+    "Requisitos": "Elementalista, Guerreiro Sombrio, Piloto, Poder: Golpe das Sombras",
+    "Source": "FUBC30"
+  },
+  "DppL1AyvffBGbjDM": {
+    "name": "Golpe Pulverizador",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Furioso</strong>, <strong>Guerreiro Sombrio</strong> e <strong>Mestre de Armas</strong>.</p></blockquote><p>Após acertar uma criatura com @UUID[Compendium.projectfu.skills.Item.WZDdQfw9VF64La2P]{Trespassar}, se o ataque foi feito com uma arma <strong>pesada</strong> <strong>corpo a corpo</strong>, você pode escolher causar dano igual à sua <strong>Rolagem Alta (RA)</strong>, em vez de não causar dano. Todas as fontes de dano adicional, inclusive o dano adicional da terceira opção de Trespassar, ainda são aplicadas normalmente — ignore o dano causado pela arma.</p>",
+    "Sumário": "Trespassar causa dano com armas pesadas.",
+    "Requisitos": "Furioso, Guerreiro Sombrio",
+    "Source": "FUHF158"
+  },
+  "E3OppAz7I4f0g19B": {
+    "name": "Soldado Arcano",
+    "Description1": "<blockquote><p>Requisitos: você deve ter dominado uma ou mais Classes entre <strong>Atirador</strong>, <strong>Elementalista</strong> e <strong>Mestre de Armas</strong> e deve conhecer pelo menos dois feitiços ofensivos ( @ICON[offensive] ).</p></blockquote><p>Você pode usar uma ação para fazer um <strong>ataque livre</strong> com uma arma equipada. Esse ataque deve ter como alvo <strong>um único inimigo</strong>. Se acertar, sua <strong>Rolagem Alta</strong> é considerada como 0 para calcular o dano causado por ele. Depois de resolver o ataque, se acertou, você pode fazer a ação <strong>Feitiço</strong> de graça: o feitiço lançado desta forma <strong>deve</strong> ser ofensivo ( @ICON[offensive] ), ter um custo total em PM <strong>igual ou menor que 20</strong> e pode ter como alvo <strong>apenas</strong> o inimigo que você atacou (ainda é preciso gastar os Pontos de Mente apropriados e fazer o Teste de Magia). A Rolagem Alta do seu Teste de Magia é considerada como 0 para calcular o dano ou outros efeitos desse feitiço.</p>",
+    "Sumário": "Faça um ataque livre contra um alvo e imediatamente lance um feitiço ofensivo contra ele.",
+    "Requisitos": "Atirador, Elementalista, Mestre de Armas, 2 Feitiços Ofensivos",
+    "Source": "FUTF171"
+  },
+  "F663zXMwqDGSCfOp": {
+    "name": "Voz da Bruxaria",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Orador</strong> e <strong>Virtuoso</strong>.</p></blockquote><p>Após cantar um <strong>verso assustador</strong> ou após obter sucesso em um Teste Oposto do seu Poder <strong>Condenar</strong>, você pode escolher um inimigo entre os alvos daquele <strong>verso</strong> ou Poder.</p><p>Se fizer isso, escolha uma condição da qual esse inimigo esteja sofrendo no momento: esse inimigo fica <strong>enfeitiçado</strong> até o início do seu próximo turno ou até se recuperar da condição escolhida. Inimigos que você tiver <strong>enfeitiçado</strong> devem incluir você entre os alvos de seus ataques e feitiços ofensivos ( @ICON[offensive] ), se puderem.</p>",
+    "Sumário": "Atraia ataques inimigos.",
+    "Requisitos": "Orador, Virtuoso",
+    "Source": "FUBC31"
+  },
+  "FPzCCSJAdIwVLVqB": {
+    "name": "Manancial Interior",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado a Classe <strong>Invocador</strong></p></blockquote><p>Ao adquirir este Poder Heroico e sempre que você <strong>descansar</strong>, você pode escolher um <strong>manancial: água, ar, fogo, raio</strong> ou <strong>terra</strong>. Se fizer isso, você recebe os seguintes benefícios até o seu próximo <strong>descanso</strong>:</p><ul><li>Você <strong>sempre</strong> considera o <strong>manancial</strong> escolhido como disponível em todas as cenas, além dos <strong>mananciais</strong> já disponíveis.</li><li>Você pode fazer Rituais da disciplina <strong>Elementalismo</strong>, mas apenas se esses Rituais manipularem o elemento do <strong>manancial</strong> escolhido.</li><li>Você torna-se Resistente ao tipo de dano correspondente ao <strong>manancial</strong> escolhido.</li><li>Ao causar dano, você pode mudar o tipo do dano causado para o correspondente ao <strong>manancial</strong> escolhido. Se fizer isso, esse dano ignora Resistências.</li></ul>",
+    "Sumário": "Leve um manancial elemental à sua escolha dentro de si.",
+    "Requisitos": "Invocador",
+    "Source": "FUNF166"
+  },
+  "FpTkfuZ5p4zCQKDP": {
+    "name": "Vulcão",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Elementalista</strong>.</p></blockquote><p><span>Você aprende o feitiço supremo de <strong>Elementalista</strong>: <strong>Vulcão</strong>.</span></p><table style=\"width:96.2791%\" border=\"1\"><colgroup><col style=\"width:15.3584%\"></col><col style=\"width:12.9693%\"></col><col style=\"width:27.3038%\"></col><col style=\"width:44.3686%\"></col></colgroup><tbody><tr><td style=\"text-align:center\"><strong>Vulcão</strong></td><td style=\"text-align:center\"><strong>PM:</strong> 40</td><td style=\"text-align:center\"><strong>Alvo:</strong> Especial</td><td style=\"text-align:center\"><strong>Duração:</strong> Instantânea</td></tr></tbody></table><p><span>Você canaliza a fúria do planeta em uma poderosa onda de fogo e magma. Escolha um: uma criatura que você possa ver sofre @DMG[50 fire] de dano; <strong>ou</strong> você escolhe qualquer quantidade de criaturas que possa ver e cada uma delas sofre @DMG[30 fire] de dano. Esses valores aumentam em 5 se você estiver no <strong>nível 20 ou acima</strong> ou em 10 se você estiver no <strong>nível 40 ou acima</strong>.</span></p><p><span>O dano causado por este feitiço ignora Resistências e Imunidades.</span></p><hr /><p>Adicione o feitiço @UUID[Compendium.projectfu.spells.Item.BfZqKbr38FBxLtmH]{Vulcão} à sua ficha de personagem a partir da lista de feitiços de <strong>Elementalista</strong>.</p>",
+    "Sumário": "Aprenda o feitiço Vulcão.",
+    "Requisitos": "Elementalista",
+    "Source": "FUCR241"
+  },
+  "FvqC34UYxD3O2bFt": {
+    "name": "Muralha de Espinhos",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado uma ou mais classes entre <strong>Floralista</strong> e <strong>Guerreiro Sombrio</strong> e deve ter adquirido o Poder <strong>Cloromancia</strong></p></blockquote><p>Você tem Resistência a dano de <strong>luz</strong> e de <strong>veneno</strong>.</p><p>Após perder Pontos de Vida, se você estiver em <strong>Crise</strong> e uma <strong>magissemente</strong> estiver presente em seu <strong>jardim</strong>, você pode preencher <strong>1 seção</strong> do seu <strong>Relógio de Germinação</strong>.</p><p>Além disso, ao usar o Poder @UUID[Compendium.projectfu.skills.Item.W5hE9L8x7AsJI7a1]{Golpe das Sombras}, você pode fazer o ataque deste Poder causar dano de <strong>veneno</strong>, em vez de dano de <strong>trevas</strong> (esse tipo de dano ainda não pode ser mudado). Se fizer isso, seu <strong>Golpe das Sombras</strong> causa dano adicional igual a <strong>【2 × o número de seções preenchidas em seu Relógio de Germinação】</strong>.</p>",
+    "Sumário": "Seus espinheiros o protegem e reagem aos ataques dos inimigos.",
+    "Requisitos": "Floralista, Guerreiro Sombrio, Cloromancia",
+    "Source": "FUNF162"
+  },
+  "HEOsMRPIujE75Sll": {
+    "name": "Música Tema",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Virtuoso </strong>.</p></blockquote><p>Ao adquirir este Poder, você recebe uma <strong>música-tema</strong> — escolha um nome para ela e uma <strong>escala </strong>entre as que você aprendeu (também é possível escolher uma música do mundo real para isso).</p><p>Uma vez por cena de conflito, após cantar um <strong>verso</strong> na escala da sua música-tema, você pode dar início à sua <strong>música-tema</strong> — se for uma música real, é uma boa ideia deixá-la tocando ao fundo!</p><p>Ao cantar sua música-tema, você recebe os seguintes benefícios:</p><ul><li><p>Você torna-se Resistente a dano de <strong>【tipo da escala da música-tema】 </strong>.</p></li><li><p>Ao causar dano do tipo <strong>【tipo da escala da música-tema】</strong>, você causa 5 pontos de dano adicional e o tipo desse dano não pode ser mudado.</p></li><li><p>O custo em PM para cantar <strong>versos </strong>na mesma escala da sua <strong>música-tema</strong> é reduzido à metade. Isso se aplica a você e a <strong>quaisquer </strong>aliados seus que também possam cantar <strong>versos</strong>.</p></li></ul><p>Sua <strong>música-tema</strong> dura até o fim da cena ou até você sair de cena, morrer ou ficar inconsciente. A <strong>música-tema</strong> também termina assim que você cantar um <strong>verso </strong>em uma <strong>escala </strong>diferente da da sua <strong>música-tema</strong>, se seu turno terminar e você não tiver cantado nenhum <strong>verso</strong>, ou se outro personagem iniciar sua <strong>música-tema</strong>.</p>",
+    "Sumário": "Receba uma música-tema com diversos benefícios.",
+    "Requisitos": "Virtuoso",
+    "Source": "FUHF161"
+    },
+  "HMQApiczSy0sas6z": {
+    "name": "Especialidade da Casa",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado a Classe <strong>Gourmet</strong></p></blockquote><p>Ao adquirir este Poder Heroico, escolha <strong>três sabores diferentes</strong> entre <strong>amargo, salgado, azedo, doce</strong> e <strong>umami</strong>. Então, escolha <strong>três efeitos diferentes</strong> entre os a seguir:</p><ul><li>Você causa 20 <strong>(escolha um: </strong>@DMG[20 dark],<strong> </strong>@DMG[20 light]<strong>)</strong> pontos de dano a cada um dos alvos desta <strong>iguaria</strong>. Se estiver no <strong>30º nível ou acima</strong>, essa quantidade aumenta para 30. Escolha o tipo deste efeito ao adquirir este Poder Heroico.</li><li>Durante o próximo turno de cada um dos alvos desta <strong>iguaria</strong>, todo o dano que eles causam torna-se <strong>(escolha um: </strong>@TYPE[damage all dark], @TYPE[damage all light]<strong>)</strong> e esse tipo não pode ser mudado. Escolha o tipo deste efeito ao adquirir este Poder Heroico.</li><li>Para cada um dos alvos desta <strong>iguaria</strong>, se ele estiver sob efeito de um ou mais feitiços com <strong>duração</strong> de \"\"Cena\"\", em vez disso ele deixa de estar sob efeito de quaisquer desses feitiços.</li><li>Escolha você mesmo ou um aliado que você possa ver. Para cada um dos alvos desta <strong>iguaria</strong>, da próxima vez que esse alvo fizer um ataque ou lançar um feitiço ofensivo ( @ICON[offensive] ) antes do fim desta cena, ele deve incluir a criatura escolhida entre os alvos desse ataque ou feitiço (se puder).</li><li>Cada um dos alvos desta <strong>iguaria</strong> sofre @EFFECT[enraged].</li><li>Cada um dos alvos desta <strong>iguaria</strong> sofre<strong> </strong>@EFFECT[poisoned].</li><li>Cada um dos alvos desta <strong>iguaria</strong> recupera @GAIN[30 hp] e @GAIN[30 mp], ou @GAIN[40 hp] e @GAIN[40 mp] se você estiver no <strong>30º nível ou acima</strong>.</li><li>Cada um dos alvos desta <strong>iguaria</strong> se recupera de uma única condição à sua escolha.</li><li>Cada um dos alvos desta <strong>iguaria</strong> se recupera das condições <strong>atordoado</strong>, <strong>enfurecido</strong> e <strong>abalado</strong>.</li><li>Cada um dos alvos desta <strong>iguaria</strong> se recupera das condições <strong>envenenado</strong>, <strong>lento</strong> e <strong>fraco</strong>.</li></ul><p>Quando criar uma <strong>iguaria</strong> usando <strong>exatamente 3 ingredientes</strong> durante um conflito, se cada ingrediente corresponder a um dos <strong>sabores</strong> que você escolheu ao adquirir este Poder Heroico, você pode ignorar <strong>todos</strong> os efeitos normais dessa <strong>iguaria</strong>. Se fizer isso, você pode, em vez disso, aplicar <strong>um</strong>, <strong>dois</strong> ou <strong>todos</strong> os efeitos que você escolheu ao adquirir este Poder Heroico.</p>",
+    "Sumário": "Prepare uma iguaria única com efeitos alternativos.",
+    "Requisitos": "Gourmet",
+    "Source": "FUNF168"
+  },
+  "HsdYyIcbdvcleXQP": {
+    "name": "Manipular Magia",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Elementalista</strong>, <strong>Entropista</strong>, <strong>Invocador</strong> e <strong>Simbolista</strong> (consulte <strong>High Fantasy</strong>, página <strong>146</strong>) e deve ter adquirido o Poder <strong>Invocação</strong></p></blockquote><p>Após um inimigo que você possa ver acertar ou errar você com um feitiço ofensivo<strong> ( </strong>@ICON[offensive] <strong>)</strong>, se o resultado do Teste de Magia dele for um <strong>número par</strong>, você pode imediatamente usar o Poder <strong>Invocação</strong> de graça (após o feitiço ser totalmente resolvido) para fazer uma <strong>invocação</strong> à qual você tenha acesso contra esse inimigo, sem gastar Pontos de Mente. Essa invocação não pode ser uma \"<strong>praga</strong>\" e pode ter como alvo <strong>apenas</strong> esse inimigo (você não pode usar o Poder <strong>Invocação Conectada</strong> com ela).</p>",
+    "Sumário": "Reaja aos feitiços do inimigo com suas invocações.",
+    "Requisitos": "Entropista, Invocador, Simbolista",
+    "Source": "FUNF162"
+  },
+  "HvneaDgpLe2cAKH7": {
+    "name": "Fluxo de Yin e Yang",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Dançarino</strong>, <strong>Elementalista</strong>, <strong>Esper</strong> e <strong>Invocador</strong>.</p></blockquote><p>Ao causar dano de <strong>trevas</strong>, <strong>terra</strong>, <strong>gelo</strong> ou <strong>físico</strong> pela primeira vez durante um turno, você recebe <strong>1 Ponto de Yin</strong> e, se tiver <strong>pelo menos 1 Ponto de Yang</strong>, você causa 5 pontos de dano adicional.</p><p>Ao causar dano de <strong>ar</strong>, <strong>raio</strong>, <strong>fogo</strong> ou <strong>luz</strong> pela primeira vez durante um turno, você recebe <strong>1 Ponto de Yang</strong> e, se tiver <strong>pelo menos 1 Ponto de Yin</strong>, você causa 5 pontos de dano adicional.</p><p>No fim do seu turno, se você tiver <strong>3 ou mais Pontos de Yin e/ou Yang</strong> e tiver <strong>pelo menos 1 ponto de cada tipo</strong>, você perde todos os <strong>Pontos de Yin e Yang</strong> e realiza um dos seguintes efeitos com base nos pontos que perdeu (realize <strong>ambos</strong> em caso de empate):</p><ul><li><p><strong>Maioria Yin</strong>: cada inimigo presente na cena perde uma quantidade de Pontos de Mente igual a <strong>【metade do seu nível】</strong>.</p></li><li><p><strong>Maioria Yang</strong>: uma criatura que você possa ver e que esteja presente na cena recupera uma quantidade de Pontos de Mente igual a <strong>【seu nível】</strong>.</p></li></ul><p>Você só pode ganhar e usar <strong>Pontos de Yin e Yang</strong> durante conflitos, e perde todos os seus <strong>Pontos de Yin e Yang</strong> no fim de cada cena.</p>",
+    "Sumário": "Transite entre danos de elementos diferentes para carregar o yin e yang.",
+    "Requisitos": "Dançarino, Elementalista, Esper, Invocador",
+    "Source": "FUBC28"
+  },
+  "IMg6ssWeH5hyBtIi": {
+    "name": "Pisar no Calo",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado uma ou mais Classes entre <strong>Virtuoso</strong> (<strong>High Fantasy</strong>, página <strong>136</strong>) e <strong>Orador</strong> e deve ter adquirido o Poder <strong>Condenar</strong>.</p></blockquote><p>Quando usar com sucesso o Poder @UUID[Compendium.projectfu.skills.Item.DtEiCkDsC1amYABn]{Condenar} contra um inimigo do qual você conhece <strong>um ou mais Traços</strong>, você recupera uma quantidade de Pontos de Mente igual à <strong>metade</strong> dos PM perdidos pelo alvo e pode fazer com que ele sofra <strong>enfurecido</strong> em vez das condições normais.</p><p>Além disso, ao realizar um <strong>Teste Oposto</strong> contra uma criatura <strong>enfurecida</strong>, ou ao fazer um <strong>Teste de Precisão ou Teste de Magia</strong> para um ataque ou feitiço ofensivo ( @ICON[offensive] ) que inclua uma ou mais criaturas <strong>enfurecidas</strong> entre os alvos, você obtém um <strong>sucesso crítico</strong> quando ambos os dados mostram o mesmo número (desde que o teste não seja uma <strong>falha crítica</strong>).</p><hr /><ul><li><p><strong>Você Recupera</strong>: @LOSS[(&amp;sl('condemn')*10)/2 mp]</p></li><li><p><strong>Alvo Sofre:</strong> @EFFECT[enraged]</p></li></ul>",
+    "Sumário": "Use Condenar para infligir enfurecido e ganhar benefícios contra criaturas enfurecidas.",
+    "Requisitos": "Orador, Virtuoso, Poder: Condenar",
+    "Source": "FUTF174"
+  },
+  "IgteRExMGSKQwg1G": {
+    "name": "Tela em Branco",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Simbolista</strong>.</p></blockquote><p>Você pode usar uma ação e gastar até 30 Pontos de Mente para escolher uma criatura que você possa ver para cada 5 PM gastos desta forma. Cada criatura escolhida desta forma se recupera de todas as condições e deixa de ser afetada por quaisquer feitiços com <strong>duração</strong> de “Cena” que a estivessem afetando.</p><hr /><ul><li><p><strong>Você Perde:</strong> @LOSS[5 mp]{1 Criatura: 5 PM}, @LOSS[10 mp]{2 Criatura: 10 PM}, @LOSS[15 mp]{3 Criatura: 15 PM}, @LOSS[20 mp]{4 Criatura: 20 PM}, @LOSS[25 mp]{5 Criatura: 25 PM}, ou @LOSS[30 mp]{6 Criatura: 30 PM}</p></li></ul>",
+    "Sumário": "Dissipe feitiços e condições.",
+    "Requisitos": "Simbolista",
+    "Source": "FUHF155"
+  },
+    "JARz8rLQIoE9qUSe": {
+      "name": "Efeito: Desafio"
+    },
+
+  "JkU2SSeR5kMcDIXQ": {
+    "name": "Acromorfose Maior",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Mutante</strong> e deve ter adquirido o Poder <strong>Acromorfose</strong>.</p></blockquote><p>Você recebe os seguintes benefícios, com base na Categoria atual dos seus <strong>ataques desarmados</strong>.</p><ul><li><p><strong>Arcana, luta, adaga, arremesso</strong>: seus ataques desarmados consideram a Defesa de cada alvo como sendo igual ao dado de Astúcia atual do alvo.</p></li><li><p><strong>Arco, espada</strong>: seus ataques com <strong>ataques desarmados</strong> que tenham <strong>duas ou mais criaturas</strong> como alvo causam 5 pontos de dano adicional.</p></li><li><p><strong>Arma de fogo, pesada</strong>: seus <strong>ataques desarmados</strong> causam 5 pontos de dano adicional a <strong>construtos</strong> e causam 5 pontos de dano adicional a criaturas que não sejam <strong>construtos</strong> e que tenham pelo menos um <strong>escudo</strong> e/ou <strong>armadura marcial</strong> equipados.</p></li><li><p><strong>Malho, lança</strong>: você recebe +2 de bônus em Defesa e seus ataques com <strong>ataques desarmados</strong> podem ter como alvo criaturas <strong>voadoras</strong>.</p></li></ul><p>Se seus <strong>ataques desarmados</strong> forem considerados como pertencentes a <strong>mais de uma Categoria</strong> (por exemplo, devido ao Poder Heroico @UUID[Compendium.projectfu.heroic-skills.Item.s316rQUTr3lgeTx7]{Adepto das Lâminas}; consulte <strong>High Fantasy Atlas</strong>, página <strong>154</strong>), você recebe todos os benefícios das Categorias correspondentes.</p>",
+    "Sumário": "Ganhe diferentes benefícios com base na categoria de seus ataques desarmados.",
+    "Requisitos": "Mutante, Poder: Acromorforse",
+    "Source": "FUTF174"
+  },
+  "KLo8fztm26jzY2Zn": {
+    "name": "Luar Purificador",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Entropista</strong> e <strong>Espiritualista</strong></p></blockquote><p>Quando atingir uma ou mais criaturas com um feitiço ofensivo ( @ICON[offensive] ), se você tiver uma arma <strong>arcana</strong> equipada e a <strong>Rolagem Alta</strong> do seu <strong>Teste de Magia</strong> for <strong>8 ou mais</strong>, você pode fazer com que cada uma dessas criaturas deixe de estar sob efeito de <strong>todos</strong> os feitiços com duração \"\"Cena\"\" que as estiverem afetando no momento.</p><p>Quando lançar um feitiço que tenha um ou mais aliados como alvo, se você tiver uma arma <strong>arcana</strong> equipada, você pode escolher uma condição entre <strong>atordoado</strong>, <strong>enfurecido</strong>, <strong>envenenado</strong>, <strong>abalado</strong>, <strong>lento</strong> e <strong>fraco</strong>: se fizer isso, cada alvo se recupera da condição escolhida.</p>",
+    "Sumário": "Seus feitiços podem remover condições e feitiços dos alvos.",
+    "Requisitos": "Espiritualista, Entropista",
+    "Source": "FUNF164"
+  },
+  "KT1FGhqeq1MYkrtJ": {
+    "name": "Por um Futuro Melhor",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado a Classe <strong>Mercador</strong> e deve ter adquirido os Poderes <strong>Tesouro de Verdade</strong> e <strong>Ventos do Comércio</strong></p></blockquote><p>Quando você precisar gastar um ou mais Pontos de Fabula, se você <strong>não</strong> estiver gastando-os para <strong>alterar a história</strong> (consulte <strong>Core Rulebook</strong>, página <strong>98</strong>), você pode gastar essa mesma quantidade de <strong>Pontos de Comércio</strong> em vez disso. Descreva quais memórias de suas negociações e jornadas te dão força!</p><p>Além disso, quando você ganhar <strong>dois ou mais</strong> Pontos de Comércio por meio dos Poderes @UUID[Compendium.projectfu.skills.Item.lFYCdvybWS7x8e6L]{Verdadeiro Tesouro} ou @UUID[Compendium.projectfu.skills.Item.zXB7pBEv1JED1xkh]{Ventos do Comércio}, você pode escolher ganhar <strong>exatamente 1 Ponto de Comércio</strong> em vez disso. Se fizer isso, escolha um assentamento a <strong>1 dia de viagem</strong> da sua posição e aumente a <strong>prosperidade</strong> dele em uma quantidade igual a <strong>【seu Nível de Poder em Ventos do Comércio + seu Nível de Poder em Verdadeiro Tesouro】</strong>; a prosperidade de um assentamento começa em 0 e não tem limite máximo.</p><p>A tabela abaixo indica os efeitos de suas doações sobre o assentamento e sobre tudo a <strong>1 dia de viagem</strong> dele.</p><table border><tbody><tr><th><p>Prosperidade</p></th><th><p>Efeitos a 1 dia de viagem do assentamento</p></th></tr><tr><td><p>10 ou mais</p></td><td><p>Quando você ou um aliado precisar pagar um custo em zênites, seja qual for o motivo, esse custo é <strong>reduzido à metade</strong>.</p></td></tr><tr><td><p>15 ou mais</p></td><td><p>Pessoas acomodam você e seus aliados de bom grado: enquanto estiverem nesta área, vocês sempre podem <strong>descansar</strong> livremente, sem gastar zênites. Além disso, quaisquer <strong>testes de viagem</strong> feitos nesta área nunca usam um dado maior que <strong>d8</strong>.</p></td></tr><tr><td><p>20 ou mais</p></td><td><p>Quando um Vilão nesta área gastar Pontos de Ultima, ele deve gastar <strong>o dobro</strong> de Pontos de Ultima.</p></td></tr></tbody></table>",
+    "Sumário": "Use Pontos de Comércio em vez de Pontos de Fabula e melhore assentamentos com doações.",
+    "Requisitos": "Mercador, Poder: Tesouro de Verdade, Ventos do Comércio",
+    "Source": "FUNF165"
+  },
+  "LDgRVXFVnUdJTvit": {
+    "name": "Tiro Poderoso",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Atirador</strong>.</p></blockquote><p>Quando atingir uma ou mais criaturas com um ataque <strong>à distância</strong>, esse ataque causa 5 pontos de dano adicional a cada criatura.</p><p>O dano adicional aumenta para 10 se você estiver no <strong>40º nível ou acima</strong>.</p>",
+    "Sumário": "Cause dano adicional à distância.",
+    "Requisitos": "Atirador",
+    "Source": "FUCR238"
+  },
+  "LaGJKkBP3v61ra1v": {
+    "name": "Poder dos Cinco Mananciais",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado a Classe <strong>Invocador</strong></p></blockquote><p>Após fazer uma <strong>invocação</strong> durante um conflito, você <strong>e</strong> até um aliado que você possa ver aumentam em um passo o tamanho do dado de um de seus Atributos (até o máximo de <strong>d12</strong>). Esse aumento dura até o fim da cena ou até você usar este Poder novamente, e o Atributo depende do <strong>manancial</strong> que você invocou: <strong>ar (Astúcia)</strong>, <strong>terra (um Atributo à sua escolha)</strong>, <strong>fogo (Destreza)</strong>, <strong>raio (Vigor)</strong> ou <strong>água (Vontade)</strong>.</p><hr /><ul><li><p><strong>Alvos Recebem:</strong> @UUID[Compendium.projectfu.actor-effects.Item.4G5iaieFDwGiIVrw]{AST + (Ar)}, @UUID[Compendium.projectfu.actor-effects.Item.vv2cqUDHaCJLmEYw]{DES + (Fogo)}, @UUID[Compendium.projectfu.actor-effects.Item.hX70STpGG5fgAAkp]{VIG + (Raio)} ou @UUID[Compendium.projectfu.actor-effects.Item.nXxz7GyqeIGtQpMG]{VON + (Água)}</p></li></ul>",
+    "Sumário": "Invocações aprimoram Atributos.",
+    "Requisitos": "Invocador",
+    "Source": "FUNF169"
+  },
+  "LhE2uHqEfh9L179L": {
+    "name": "Está Vivo!",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Inventor</strong> e <strong>Andarilho</strong> e deve ter adquirido os Poderes <strong>Companheiro Fiel</strong> (Espécie <strong>construto</strong>) e <strong>Visionário</strong>.</p></blockquote><p>A Afinidade básica do seu companheiro a dano de <strong>raio</strong> torna-se <strong>Absorção</strong> e os PV máximos dele aumentam em uma quantidade igual a <strong>【2 × seu Nível de Poder em Visionário】</strong>.</p><p>Quando seu companheiro causar dano, se ele não tiver armas equipadas, ele causa dano adicional igual a <strong>【seu Nível de Poder em Visionário】</strong>.</p>",
+    "Sumário": "Aprimore Companheiros Fiéis da espécie construto.",
+    "Requisitos": "Inventor, Andarilho, Poder: Companheiro Fiel, Visionário",
+    "Source": "FUBC29"
+  },
+  "MNSD1FKJfOk8BCKr": {
+    "name": "Tabula Rasa",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Comandante</strong>.</p></blockquote><p>Após usar os Poderes @UUID[Compendium.projectfu.skills.Item.FGihIPfif7yWsBCp]{Decreto do Bispo} ou @UUID[Compendium.projectfu.skills.Item.79xGJD8jn4zGzYpX]{Roque do Rei}, se você estiver em <strong>Crise</strong>, você pode fazer com que cada inimigo presente na cena perca 10 Pontos de Vida. Essa quantidade aumenta para 20 Pontos de Vida se você estiver no <strong>20º nível ou acima</strong> ou para 30 Pontos de Vida se você estiver no <strong>40º nível ou acima</strong>.</p><hr /><ul><li><p><strong>Alvos Perdem:</strong> @LOSS[10 hp], @LOSS[20 hp] ou @LOSS[30 hp]</p></li></ul>",
+    "Sumário": "Seus poderes causam perda de PV.",
+    "Requisitos": "Comandante",
+    "Source": "FUHF160"
+  },
+  "MoUQhgRVKo5HTqhl": {
+    "name": "Adversidade",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Guerreiro Sombrio</strong>.</p></blockquote><p>Enquanto estiver sofrendo uma ou mais condições, você recebe +1 em todos os Testes para cada condição da qual estiver sofrendo e causa 2 pontos de dano adicional para cada condição da qual estiver sofrendo (seja com ataques, feitiços, Arcanos, itens ou qualquer outro método).</p>",
+    "Sumário": "Condições deixam você mais forte.",
+    "Requisitos": "Guerreiro Sombrio",
+    "Source": "FUCR234"
+    },
+  "Njj84qeVxijnlVB9": {
+    "name": "Imbatível",
+    "Description1": "<blockquote><p><span>Requisitos: você deve ter dominado a Classe <strong>Guardião</strong>.</span></p></blockquote><p><span>Uma vez por cena, quando estiver prestes a ser reduzido a 0 Pontos de Vida, você pode, em vez disso, escolher resistir à dor e ficar com exatamente 1 Ponto de Vida.</span></p><hr /><ul><li><p><strong>Você Recupera:</strong> @GAIN[1 hp]</p></li></ul>",
+    "Sumário": "Sobreviva a um golpe fatal uma vez por cena.",
+    "Requisitos": "Guardião",
+    "Source": "FUCR240"
+  },
+  "OSJ4PCp6GmSnLaS3": {
+    "name": "Preto e Branco",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Carteador</strong>, <strong>Guerreiro Sombrio</strong>, <strong>Entropista</strong> e <strong>Espiritualista</strong> e deve ter adquirido o Poder <strong>Cartas Mágicas</strong>. <br /></p></blockquote><p>Ao resolver o efeito <strong>Encrenca em Dobro</strong>, você pode fazer com que todo o dano dele se torne de <strong>luz</strong> ou <strong>trevas</strong> (em vez de ser de um tipo correspondente aos <strong>naipes</strong> das cartas resolvidas).</p><p>Além disso, enquanto houver um <strong>curinga</strong> na sua <strong>pilha de descarte</strong>, todo o dano causado pelos efeitos <strong>Flush Ofuscante</strong>, <strong>Encrenca em Dobro</strong> e <strong>Flush Mágico</strong> ignora Imunidades e Resistências.</p>",
+    "Sumário": "Modifique Encrenca em Dobro; curingas ficam mais fortes.",
+    "Requisitos": "Carteador, Guerreiro Sombrio, Entropista, Espiritualista, Poder: Cartas Mágicas",
+    "Source": "FUBC10"
+  },
+  "OpGuNhPQN1GOOxXQ": {
+    "name": "Efeito: Muralha"
+  },
+  "Q2Xiuen9jKw7CEpW": {
+    "name": "Cloromancia Maior",
+    "Description1": "<blockquote><p><strong>Pré-requisitos:</strong> você deve ter dominado a Classe <strong>Floralista</strong></p></blockquote><p><span class=\"fontstyle0\">Uma vez por turno, quando uma </span><span class=\"fontstyle2\"><strong>magissemente</strong> </span><span class=\"fontstyle0\">deixar seu </span><span class=\"fontstyle2\"><strong>jardim</strong></span><span class=\"fontstyle0\">, se essa </span><span class=\"fontstyle2\"><strong>magissemente</strong> </span><span class=\"fontstyle0\">tiver um ou mais efeitos “no fim do seu turno”, você pode gastar </span>20<span class=\"fontstyle0\"> Pontos de Mente. Se fizer isso, reproduza </span><span class=\"fontstyle2\"><strong>um</strong> </span><span class=\"fontstyle0\">desses efeitos (você também pode escolher um efeito que não seja equivalente às seções atuais do seu </span><span class=\"fontstyle2\"><strong>Relógio de Germinação</strong></span><span class=\"fontstyle0\">).</span></p><p><span class=\"fontstyle0\">Além disso, se você tiver adquirido o Poder </span><span class=\"fontstyle2\">@UUID[Compendium.projectfu.skills.Item.ilAq8Q2OSE3oCVdi]{Influência Verdejante} </span><span class=\"fontstyle0\">, seus Rituais agora também podem influenciar e controlar criaturas de patente </span><span class=\"fontstyle2\"><strong>soldado</strong></span><span class=\"fontstyle0\"> da Espécie </span><span class=\"fontstyle2\"><strong>planta</strong> </span><span class=\"fontstyle0\">(mas você ainda não é capaz de </span><span class=\"fontstyle2\"><strong>criá-las</strong> </span><span class=\"fontstyle0\">).</span></p><hr /><ul><li><p><strong>Você Gasta:</strong> @LOSS[20 mp]<strong><br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\" /></strong></p></li></ul>",
+    "Sumário": "Reproduza efeitos de magissementes e manipule a vegetação.",
+    "Requisitos": "Floralista",
+    "Source": "FUNF165"
+  },
+  "RD8MoXlaZMNolEnN": {
+    "name": "Câmera Lenta",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Entropista</strong> e <strong>Ladino</strong> e deve ter adquirido um ou mais Poderes entre <strong>Esquiva</strong> e <strong>Tempo Roubado</strong>.</p></blockquote><p>Você recebe um bônus no seu modificador de Iniciativa igual a <strong>【seu Nível de Poder em Esquiva + seu Nível de Poder em Tempo Roubado】</strong>.</p><p>Enquanto você não tiver <strong>escudo</strong> e nenhuma <strong>armadura marcial</strong> equipados, todo o dano que você sofrer é reduzido em uma quantidade igual a <strong>【seu NP em Esquiva】 </strong>(aplicado <strong>antes</strong> das Afinidades a dano) e você causa dano adicional igual a <strong>【seu NP em Tempo Roubado】</strong>.</p>",
+    "Sumário": "Ganhe vários benefícios de Esquiva e Tempo Roubado.",
+    "Requisitos": "Ladino, Entropista",
+    "Source": "FUTF172"
+  },
+  "RRKlW2mwN7sA8YJh": {
+    "name": "Sumir",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Ladino</strong>.</p></blockquote><p><span>Quando atingir uma ou mais criaturas com um ataque, você pode gastar 1 Ponto de Fabula. Se fizer isso, cada uma dessas criaturas ficará incapaz de realizar qualquer ação que exija que ela seja capaz de ver você até o início do seu próximo turno.</span></p><hr /><ul><li><p><strong>Você Gasta:</strong> @LOSS[1 fp]</p></li><li><p><strong>Você Recebe:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.4suciB7e8kbt17Zh]{Efeito: Sumir}</p></li></ul>",
+    "Sumário": "Desapareça após um ataque.",
+    "Requisitos": "Ladino",
+    "Source": "FUCR241"
+  },
+  "RSacdfMknVY24eCH": {
+    "name": "PI Extras",
+    "Description1": "<p>Aumente permanentemente seus Pontos de Inventário máximos em 4.</p>",
+    "Sumário": "Aumente seus Pontos de Inventário máximos.",
+    "Requisitos": "Andarilho, Arcanista, Atirador, Carteador, Comandante, Dançarino, Elementalista, Entropista, Erudito, Esper, Espiritualista, Floralista, Furioso, Gourmet, Guardião, Guerreiro Sombrio, Inventor, Invocador, Ladino, Mercador, Mestre de Armas, Mutante, Necromante, Orador, Piloto, Quimerista, Simbolista, Virtuoso",
+    "Source": "FUCR235"
+  },
+  "RhoZgyaCPn1IPixe": {
+    "name": "Muralha",
+    "Description1": "<blockquote><p><span>Requisitos: você deve ter dominado a Classe <strong>Guardião</strong>.</span></p></blockquote><p><span>Durante a primeira rodada de cada cena de conflito, você tem Resistência a todos os tipos de dano e não pode sofrer condições (você não se recupera de condições preexistentes, porém). Esses benefícios duram apenas até o fim da primeira rodada.</span></p><hr /><ul><li><p><strong>Alvo Recebe:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.OpGuNhPQN1GOOxXQ e:eor i:1 t:self]{Efeito: Muralha}</p></li></ul>",
+    "Sumário": "Resista a dano e condições durante a primeira rodada.",
+    "Requisitos": "Guardião",
+    "Source": "FUCR239"
+  },
+  "S64viyPBB8VsH9cQ": {
+    "name": "Domínio Quimérico",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado a Classe <strong>Quimerista</strong>. </p></blockquote><p>Escolha duas Espécies entre <strong>construto</strong>, <strong>demônio</strong>, <strong>elemental</strong> e <strong>morto-vivo</strong>. Agora você pode usar <strong>imitação mágica</strong> para aprender feitiços de criaturas das Espécies escolhidas. </p><p>Este Poder Heroico <strong>pode ser adquirido até duas vezes</strong>, escolhendo duas Espécies da lista acima a cada vez.</p><p>Sempre que adquirir este Poder, você também aumenta em +2 seu limite máximo de feitiços de Quimérico memorizados. </p>",
+    "Sumário": "Aprenda feitiços de novas espécies e aumente seu limite de feitiços.",
+    "Requisitos": "Quimerista",
+    "Source": "FUCR234"
+  },
+  "SZAZdgiDWIvxWE00": {
+    "name": "Efeito: Floresta de Ferro"
+  },
+  "UhjNswMk6idkCg0c": {
+    "name": "Rito Proibido",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Carteador</strong> e <strong>Arcanista</strong> e deve ter adquirido <strong>3 Níveis de Poder</strong> no Poder <strong>Cartas Mágicas</strong>.</p></blockquote><p>Enquanto houver uma ou mais cartas na sua pilha de descarte, você tem Resistência ao tipo de dano correspondente ao naipe da carta no topo da sua pilha de descarte (se essa carta for um curinga, você tem Resistência aos quatro tipos de dano: ar, terra, fogo e gelo).</p><p>Você também adiciona o seguinte efeito à sua lista de conjuntos:</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9621%\"></col><col style=\"width:72.0379%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Efeito</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisitos do Conjunto</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Monarca Proibido</strong></td><td style=\"height:17px;border-width:1px\"><p><strong>4 cartas</strong> do <strong>mesmo valor</strong>, <strong>nenhuma</strong> das quais é um <strong>curinga</strong> + <strong>1 curinga</strong></p></td></tr></tbody></table><p>Você causa 777 pontos de dano a cada inimigo presente na cena; o tipo desse dano é luz se o valor comum das 4 cartas for par, ou trevas se esse total for ímpar.</p><p>Se houver um curinga na sua pilha de descarte, o dano causado por este efeito ignora Imunidades e Resistências.</p>",
+    "Sumário": "Ganhe acesso ao conjunto Monarca Proibido. Seu descarte concede força.",
+    "Requisitos": "Carteador, Arcanista, Poder: Cartas Mágicas (3)",
+    "Source": "FUBC11"
+  },
+  "VUOVB6ej86Ml3d1j": {
+    "name": "Conjuração Maromba",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Quimerista</strong>, <strong>Guerreiro Sombrio</strong>, <strong>Esper</strong> (consulte <strong>Techno Fantasy</strong>, página <strong>150</strong>), <strong>Furioso</strong> e <strong>Andarilho</strong></p></blockquote><p><span class=\"fontstyle0\">Ao fazer um Teste de Magia para um feitiço ou Ritual, você pode substituir </span><span class=\"fontstyle2\"><strong>um</strong> </span><span class=\"fontstyle0\">dos Atributos por </span><span class=\"fontstyle2\"><strong>Vigor</strong> </span><span class=\"fontstyle0\">(como </span><span class=\"fontstyle3\"><strong>【</strong></span><span class=\"fontstyle2\"><strong>VIG + VIG</strong></span><span class=\"fontstyle3\"><strong>】</strong> </span><span class=\"fontstyle0\">para um Ritual de Quimerismo).<br />Enquanto a fórmula de <strong>Precisão</strong> de uma arma que você tenha equipada incluir </span><span class=\"fontstyle2\"><strong>Vigor</strong></span><span class=\"fontstyle0\">, você pode tratar essa arma como se ela também pertencesse à Categoria </span><span class=\"fontstyle2\"><strong>arcana</strong> </span><span class=\"fontstyle0\">para fins de Poderes e efeitos que a exijam.</span></p>",
+    "Sumário": "Use Vigor em Testes de Magia e trate armas baseadas em Vigor como arcanas.",
+    "Requisitos": "Esper, Guerreiro Sombrio, Quimerista, Furioso, Andarilho",
+    "Source": "FUNF164"
+  },
+  "VwPy5u5mcj9xLF6T": {
+    "name": "PM Extras",
+    "Description1": "<p>Aumente permanentemente seus Pontos de Mente máximos em 10.</p><p>A quantidade de PM adicionais aumenta para 20 se você estiver no <strong>40º nível ou acima</strong>.</p>",
+    "Sumário": "Aumente seus Pontos de Mente máximos.",
+    "Requisitos": "Andarilho, Arcanista, Atirador, Carteador, Comandante, Dançarino, Elementalista, Entropista, Erudito, Esper, Espiritualista, Floralista, Furioso, Gourmet, Guardião, Guerreiro Sombrio, Inventor, Invocador, Ladino, Mercador, Mestre de Armas, Mutante, Necromante, Orador, Piloto, Quimerista, Simbolista, Virtuoso",
+    "Source": "FUCR236"
+  },
+  "W1UsYgp1MDCKkOV0": {
+    "name": "Momento Fugaz",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Mestre de Armas</strong> e deve ter adquirido o Poder <strong>Contra-ataque</strong>.</p></blockquote><p>Quando fizer um @UUID[Compendium.projectfu.skills.Item.XhcTVGtGEk7L2Ddq]{Contra-ataque}<strong> </strong>usando uma arma <strong>corpo a corpo</strong> da Categoria <strong>espada</strong>, você pode somar sua Rolagem Alta ao dano causado pelo ataque (você não precisa considerá-la como 0). </p>",
+    "Sumário": "Some sua Rolagem Alta ao Contra-ataque com uma espada.",
+    "Requisitos": "Mestre de Armas, Poder: Contra-Ataque",
+    "Source": "FUHF155"
+  },
+  "WJD7tqc73P24UFg4": {
+    "name": "Efeito: Espetáculo"
+  },
+  "WKJ4ZSPBnlg4U3qt": {
+    "name": "Enxame Rodopiante",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Dançarino</strong>, <strong>Furioso</strong> e <strong>Atirador</strong>.</p></blockquote><p>Quando fizer um ataque <strong>à distância</strong> usando uma arma da Categoria <strong>arremesso</strong>, <strong>se você não tiver nenhuma armadura marcial e nenhum escudo equipados</strong>, você recebe <strong>1 Ponto de Ímpeto</strong>.</p><p>Você nunca pode ter mais do que <strong>5 Pontos de Ímpeto</strong>.</p><p>Seus ataques <strong>à distância</strong> usando armas da Categoria <strong>arremesso</strong> causam dano adicional igual aos seus <strong>Pontos de Ímpeto</strong> atuais.</p><p>Quando uma criatura atinge você com um ataque que tem como alvo sua <strong>Defesa</strong>, você <strong>deve</strong> gastar todos os seus Pontos de Ímpeto acumulados e aumentar sua Defesa em um valor igual a essa quantidade contra esse ataque (isso pode transformar o acerto em uma falha).</p><p>Você também perde todos os <strong>Pontos de Ímpeto</strong> no fim de cada cena.</p><hr /><ul><li><p><strong>Recurso:</strong> @PROGRESS[swirling-swarm update 1]{Avançar Ponto de Ímpeto} ou @PROGRESS[swirling-swarm reset]{Reiniciar Ponto de Ímpeto}</p><p></p></li></ul>",
+    "Sumário": "Ganhe benefícios por ataques consecutivos com armas de arremesso.",
+    "Requisitos": "Dançarino, Furioso , Atirador",
+    "Source": "FUHF160"
+  },
+  "ZfAZkP1rc6RrFjre": {
+    "name": "Mira Perfeita",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Atirador</strong> e deve ter adquirido o Poder <strong>Tiro de Aviso</strong>.</p></blockquote><p>Quando atingir uma ou mais criaturas com um ataque <strong>à distância</strong> e escolher não causar dano para obter os benefícios do Poder @UUID[Compendium.projectfu.skills.Item.Ovmw7cMrN6qvagG4]{Tiro de Aviso}, você pode escolher <strong>duas</strong> opções em vez de uma (por exemplo, você poderia infligir <strong>abalado</strong> e <strong>lento</strong> em cada criatura, ou infligir uma condição em cada criatura enquanto também reduz os Pontos de Mente delas).</p>",
+    "Sumário": "Escolha duas opções ao usar Tiro de Aviso.",
+    "Requisitos": "Atirador, Poder: Tiro de Aviso",
+    "Source": "FUCR238"
+  },
+  "ZtkCjHSDVNy27Oid": {
+    "name": "Efeito: Caçador Silencioso"
+  },
+  "ZwYXOZJHtRxsmHXl": {
+    "name": "Pilhar",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Ladino</strong> e deve ter adquirido o Poder <strong>Roubar Alma</strong>.</p></blockquote><p>Quando usar o Poder @UUID[Compendium.projectfu.skills.Item.bpCv5Vkr1aWZiFSw]{Roubar Alma}, você pode escolher como alvo qualquer número de criaturas ao mesmo tempo (você faz um único teste e compara-o à Defesa Mágica de cada criatura da qual está tentando roubar).  </p>",
+    "Sumário": "Roube de várias criaturas.",
+    "Requisitos": "Ladino, Poder: Roubar Alma",
+    "Source": "FUCR238"
+  },
+  "aFS46NM5EYoywktL": {
+    "name": "Imunidade à Condição",
+    "Description1": "<blockquote><p><span>Requisitos: você deve ter dominado a Classe <strong>Andarilho</strong>.</span></p></blockquote><p><span>Você se torna completamente imune a uma única condição à sua escolha.</span></p>",
+    "Sumário": "Ignore uma condição.",
+    "Requisitos": "Andarilho",
+    "Source": "FUCR240"
+  },
+  "ap1qHpIHqNFIKTsT": {
+    "name": "Tiroteio",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Atirador</strong>.</p></blockquote><p>Após negar um ataque <strong>à distância</strong> com o Poder @UUID[Compendium.projectfu.skills.Item.sIkQa2NzkqsvczBr]{Fogo Cruzado}<strong> </strong>, se o resultado do Teste de Precisão tiver sido um <strong>número par</strong>, você pode fazer um <strong>ataque livre</strong> contra o atacante com uma arma de fogo <strong>à distância</strong> que você tenha equipada. Este ataque deve ter esse inimigo como seu <strong>único</strong> alvo; considere sua <strong>Rolagem Alta (RA)</strong> como 0 ao calcular o dano causado por ele. </p>",
+    "Sumário": "Contra-ataque com armas de fogo após usar Fogo Cruzado.",
+    "Requisitos": "Atirador",
+    "Source": "FUHF154"
+  },
+  "awqSSh3rbNZW8L5V": {
+    "name": "Corte Triplo",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado uma ou mais Classes entre <strong>Dançarino</strong> e <strong>Mestre de Armas</strong>.</p></blockquote><p>Enquanto você tiver uma arma <strong>corpo a corpo</strong> de uma mão da Categoria <strong>adaga</strong> ou <strong>espada</strong> equipada em cada um dos seus espaços de mão normais, você pode tratar seu espaço de <strong>armadura</strong> como se fosse um segundo espaço de <strong>mão secundária</strong>. Você só pode usar esse espaço especial para equipar uma arma <strong>corpo a corpo</strong> de uma mão da Categoria <strong>adaga</strong> ou <strong>espada</strong> — observe que o Poder <strong>Mão de Gorila</strong> não transforma armas de duas mãos em armas de uma mão e, portanto, não pode ser usado em combinação com <strong>Corte Triplo</strong>.</p><p>Quando fizer a ação <strong>Ataque</strong> enquanto tiver três <strong>adagas</strong> e/ou <strong>espadas</strong> equipadas, você pode atacar uma vez com cada arma. Isso segue as regras normais de <strong>luta com duas armas</strong>: cada um dos três ataques perde a propriedade multi e não pode ganhá-la, e você considera a <strong>Rolagem Alta (RA)</strong> de cada Teste de Precisão como sendo 0 ao determinar o dano.</p><hr /><ul><li><p>Para <strong>automatizar</strong>, navegue até a aba '<strong>Itens</strong>\" onde a arma que você quer equipar está localizada e pressione <strong>Ctrl+Clique</strong> no ícone na coluna '<strong>Equipar?</strong>'. O item será adicionado ao <strong>Espaço Fantasma</strong>. Equipe armas tanto no seu espaço de mão principal quanto no de mão secundária. <strong>Shift+Clique</strong> em cada arma para rolar como <strong>RA Zero</strong>. Garanta que seu <strong>Espaço de Armadura</strong> esteja vazio.</p></li></ul>",
+    "Sumário": "Equipe três adagas/espadas e faça ataques triplos.",
+    "Requisitos": "Mestres de Armas, Dançarino",
+    "Source": "FUHF161"
+  },
+  "bNl3nhk2ULBwLaE4": {
+    "name": "Lido Como um Livro",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Erudito</strong>, <strong>Esper</strong> e <strong>Ladino</strong> e deve ter adquirido o Poder <strong>Roubar Alma</strong>.</p></blockquote><p>Após usar com sucesso o Poder <strong>Roubar Alma</strong> contra um ou mais inimigos, você pode escolher um deles. Se fizer isso, você imediatamente faz a ação <strong>Estudo</strong> de graça contra esse inimigo: considere o Resultado e a Rolagem Alta desse Teste Aberto como sendo iguais ao Resultado e à Rolagem Alta do teste que você fez para <strong>Roubar Alma</strong> (não role dados para esse Teste Aberto).</p><p>Quando causar dano a um inimigo de patente <strong>elite</strong> ou <strong>campeão</strong>, se você roubou o tesouro da alma desse inimigo durante esta cena, você causa dano adicional igual a <strong>【seu Nível de Poder em Roubar Alma】</strong> a esse inimigo.</p>",
+    "Sumário": "Ganhe benefícios adicionais ao usar Roubar Alma com sucesso.",
+    "Requisitos": "Ladino, Esper, Erudito, Poder: Roubar Alma",
+    "Source": "FUBC30"
+  },
+  "cSzzcGmQur0Zo6R5": {
+    "name": "Levanta a Cabeça!",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Virtuoso</strong> (consulte <strong>High Fantasy</strong>, página <strong>136</strong>), <strong>Esper</strong> (consulte <strong>Techno Fantasy</strong>, página <strong>150</strong>) e <strong>Orador</strong> e deve ter adquirido o Poder <strong>Confio em Você</strong></p></blockquote><p>Quando usar @UUID[Compendium.projectfu.skills.Item.lK9onKSiMuQEe3zd]{Confio em Você} em outro Personagem de Jogador, esse personagem escolhe <strong>Destreza, Astúcia, Vigor</strong> ou <strong>Vontade</strong>: ele considera o Atributo escolhido como tendo seu dado aumentado em um passo (até o máximo de <strong>d12</strong>) até o fim da cena ou até você usar <strong>Confio em Você</strong> nele novamente.</p><hr /><ul><li><p><strong>Aliado Recebe:</strong> @EFFECT[des-up e:eos i:1 t:source], @EFFECT[ast-up e:eos i:1 t:source], @EFFECT[vig-up e:eos i:1 t:source] ou @EFFECT[von-up e:eos i:1 t:source]</p></li></ul>",
+    "Sumário": "Aprimora Confio em Você.",
+    "Requisitos": "Orador, Virtuoso, Esper, Poder: Confio em Você",
+    "Source": "FUNF163"
+  },
+  "ca4n2hFwIzfP4F12": {
+    "name": "Bolsos Fundos",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a Classe <strong>Inventor</strong>.</p></blockquote><p>Quando gastar Pontos de Inventário, você gasta 1 Ponto de Inventário a menos (mínimo 1).</p>",
+    "Sumário": "Reduza custos de Pontos de Inventário.",
+    "Requisitos": "Inventor",
+    "Source": "FUCR235"
+  },
+  "dweyiPp3Ujt9sE43": {
+    "name": "Efeito: Cochilo Poderoso"
+  },
+  "dwmA3TWb8Ya3VSDZ": {
+    "name": "Guarda Mágica",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado uma ou mais Classes entre <strong>Quimerista</strong>, <strong>Elementalista</strong>, <strong>Entropista</strong> e <strong>Espiritualista</strong>.</p></blockquote><p>Quando fizer a ação <strong>Guarda</strong>, se você escolher não fornecer cobertura a outra criatura, você recebe o seguinte benefício até o início do seu próximo turno: quando uma criatura que você possa ver lançar um feitiço, após ela pagar o custo em PM do feitiço, você pode gastar uma quantidade de Pontos de Mente igual a <strong>【10 + o custo total em PM do feitiço】</strong> para interromper completamente a conjuração do feitiço e negar seus efeitos (o feitiço não é lançado, mas a criatura ainda é considerada como tendo gasto a ação dela).</p>",
+    "Sumário": "Negue feitiços inimigos enquanto estiver em Guarda.",
+    "Requisitos": "Espiritualista, Elementalista, Entropista, Quimerista",
+    "Source": "FUHF157"
+  },
+  "eNGAXzS3LaIrSukF": {
+    "name": "Feitiços Extras",
+    "Description1": "<p>Ao adquirir este Poder, aprenda quaisquer dois feitiços de uma das seguintes listas: <strong>Elementalista</strong>, <strong>Entropista</strong> ou <strong>Espiritualista</strong>. Ambos os feitiços escolhidos desta forma devem vir da mesma lista e seguem as regras padrão de conjuração dos feitiços dessa Classe.</p>",
+    "Sumário": "Aprenda dois feitiços de uma Classe à sua escolha.",
+    "Requisitos": "Elementalista, Entropista, Espiritualista",
+    "Source": "FUCR236"
+  },
+  "eOGrMEqq2sBta0AN": {
+    "name": "Golpe Valente",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais Classes entre <strong>Comandante</strong> (consulte <strong>High Fantasy</strong>, página <strong>140</strong>), <strong>Guardião</strong> e <strong>Mestre de Armas</strong></p></blockquote><p><span class=\"fontstyle0\">Quando usar o Poder </span><span class=\"fontstyle2\">@UUID[Compendium.projectfu.skills.Item.7jWycVYFgZ1BMxch]{Quebra-ossos} </span><span class=\"fontstyle0\">, se seu ataque tiver como alvo </span><span class=\"fontstyle2\"><strong>apenas uma criatura</strong> </span><span class=\"fontstyle0\">e você tiver um </span><span class=\"fontstyle2\"><strong>escudo</strong> </span><span class=\"fontstyle0\">equipado, você pode </span><span class=\"fontstyle2\"><strong>desafiar</strong> </span><span class=\"fontstyle0\">essa criatura até o fim do seu próximo turno. O </span><span class=\"fontstyle2\"><strong>desafio</strong> </span><span class=\"fontstyle0\">também termina se essa criatura for </span><span class=\"fontstyle2\">desafiada </span><span class=\"fontstyle0\">por outra pessoa ou se você </span><span class=\"fontstyle2\"><strong>desafiar</strong> </span><span class=\"fontstyle0\">outra criatura.</span></p><p><span class=\"fontstyle0\">A criatura que você está </span><span class=\"fontstyle2\"><strong>desafiando</strong> </span><span class=\"fontstyle0\">deve incluir você entre os alvos dos ataques e feitiços ofensivos ( </span><span class=\"fontstyle3\">@ICON[offensive] </span><span class=\"fontstyle0\">), se puder; além disso, uma vez por turno (inclusive turnos de outras criaturas), quando você causar dano à criatura que está </span><span class=\"fontstyle2\"><strong>desafiando</strong> </span><span class=\"fontstyle0\"> com um </span><span class=\"fontstyle2\"><strong>ataque livre</strong> </span><span class=\"fontstyle0\">usando uma arma </span><span class=\"fontstyle2\"><strong>corpo a corpo</strong> </span><span class=\"fontstyle0\">de </span><span class=\"fontstyle2\"><strong>uma mão</strong> </span><span class=\"fontstyle0\">ou uma </span><span class=\"fontstyle2\"><strong>arma personalizada</strong> </span><span class=\"fontstyle0\">da Categoria </span><span class=\"fontstyle2\"><strong>adaga</strong> </span><span class=\"fontstyle0\">ou </span><span class=\"fontstyle2\"><strong>espada</strong> </span><span class=\"fontstyle0\">, você pode causar 5 pontos de dano adicional a essa criatura.</span> <br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\" /></p>",
+    "Sumário": "Use Quebra-ossos para desafiar inimigos com um escudo e então causar dano adicional.",
+    "Requisitos": "Mestre de Armas, Comandante, Guardião",
+    "Source": "FUNF163"
+    },
+  "eRWAdOPqb5aU9k9x": {
+    "name": "Golpe Tempestuoso",
+    "Description1": "<blockquote><p><span><strong>Requisitos:</strong> você deve dominar a classe <strong>Mestre de Armas</strong>.</span></p></blockquote><p><span>Quando faz um ataque <strong>corpo a corpo</strong> com a propriedade <strong>multi</strong>, se você escolher ter apenas uma criatura como alvo, o ataque causa 5 pontos de dano adicional se o ataque tiver <strong>multi (2)</strong>, ou 10 pontos de dano adicional se o ataque tiver <strong>multi (3 ou mais)</strong>.</span></p>",
+    "Sumário": "Concentre ataques multi em 1 alvo.",
+    "Requisitos": "Mestre de Armas",
+    "Source": "FUCR240"
+  },
+  "gMC0t7NhWgv6BTcl": {
+    "name": "Ecdise Maior",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve dominar a classe <strong>Mutante</strong>.</p></blockquote><p>Ao usar o Poder @UUID[Compendium.projectfu.skills.Item.ij6vcA9nnD915bgI]{Ecdise}, você também pode escolher uma ou as duas opções: você se recupera de todas as condições, <strong>e/ou</strong>, se estiver sendo afetado por um ou mais feitiços com <strong>duração</strong> “Cena”, você não é mais afetado por nenhum desses feitiços.</p>",
+    "Sumário": "Ecdise permite que você encerre condições e feitiços.",
+    "Requisitos": "Mutante",
+    "Source": "FUTF174"
+  },
+  "gnyG5SfCFuw0whnu": {
+    "name": "Raízes Simbióticas",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Quimerista</strong>, <strong>Floralista</strong>, <strong>Mutante</strong> e <strong>Andarilho</strong>, e ter adquirido o Poder <strong>Companheiro Fiel</strong> (espécie <strong>construto</strong>).</p></blockquote><p>Ao recuperar Pontos de Vida, você pode escolher recuperar apenas <strong>metade</strong> dessa quantidade; se fizer isso, seu companheiro recupera essa mesma quantidade de Pontos de Vida.</p><p>No fim do seu turno durante um conflito, se os Pontos de Vida atuais do seu companheiro forem <strong>iguais ou maiores que</strong> os Pontos de Vida máximos dele e seu companheiro não tiver feito ações ou ataques neste turno, você pode fazer seu companheiro realizar um <strong>ataque livre</strong> com um de seus ataques básicos.</p>",
+    "Sumário": "Compartilhe sua força com Companheiros Fieis da espécie planta.",
+    "Requisitos": "Andarilho, Floralista, Quimerista, Mutante, Poder: Companheiro Fiel",
+    "Source": "FUBC31"
+  },
+  "h8keSqFfvEilNhF7": {
+    "name": "Paso Doble",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Dançarino</strong> e deve ter adquirido o Poder @UUID[Compendium.projectfu.skills.Item.3mqtdzwMU62J1ogW]{Me Acompanhe}.</p></blockquote><p>Enquanto estiver em <strong>Crise</strong>, você ignora o custo em PM do seu Poder @UUID[Compendium.projectfu.skills.Item.3mqtdzwMU62J1ogW]{Me Acompanhe}.</p>",
+    "Sumário": "Ignore o custo em PM de Me Acompanhe quando estiver em Crise.",
+    "Requisitos": "Dançarino, Poder: Me Acompanhe",
+    "Source": "FUHF158"
+  },
+  "hH6SHCiX0HAdXugI": {
+    "name": "Mira Arcana",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Atirador</strong>, <strong>Simbolista</strong> e <strong>Mestre de Armas</strong>.</p></blockquote><p>Quando atinge uma ou mais criaturas com um ataque usando uma arma que pertence à categoria <strong>arcana</strong>, o ataque causa 5 pontos de dano adicional e você pode escolher uma dessas criaturas. Se o próximo feitiço ofensivo ( @ICON[offensive] ) que você lançar nesta cena tiver <strong>apenas</strong> a criatura escolhida como alvo, considere o Teste de Magia desse feitiço como um <strong>sucesso crítico</strong> se ambos os dados rolarem o mesmo número (e o teste não for uma <strong>falha crítica</strong>).</p>",
+    "Sumário": "Aumenta a chance de críticos com armas arcanas.",
+    "Requisitos": "Atirador, Simbolista, Mestre de Armas",
+    "Source": "FUHF153"
+  },
+  "iTh63cnp8IVawDwH": {
+    "name": "Nascimento da Crueldade",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Necromante</strong>.</p></blockquote><p>Quando um PNJ que não seja um <strong>Vilão</strong>, que você possa ver e que pertença às espécies <strong>fera</strong>, <strong>humanoide</strong>, <strong>monstro</strong> ou <strong>planta</strong> morrer, você pode gastar 2 Pontos de Túmulo e <strong>reduzir seus Pontos de Vida e Pontos de Mente máximos</strong> em uma quantidade igual ao <strong>nível</strong> desse PNJ. Se fizer isso, o cadáver dele se torna um <strong>Lacaio</strong> que obedece a seus comandos telepáticos:</p><ul><li>Sua espécie se torna <strong>morto-vivo</strong> e ele recebe todas as <strong>regras de Morto-Vivo</strong> (veja <strong>Livro Básico</strong>, página <strong>305</strong>). As novas Afinidades a dano de <strong>trevas</strong>, <strong>luz</strong> e <strong>veneno</strong> substituem quaisquer Afinidades pré-existentes, mas as regras da espécie original são, no restante, <strong>mantidas</strong>.</li><li>Sua <strong>Patente</strong> se torna <strong>soldado</strong>; se a criatura original era <strong>élite</strong> ou <strong>campeã</strong>, o Narrador deve reduzir os PV e PM do Lacaio de acordo (Poderes são <strong>mantidos</strong>).</li><li>O Lacaio recém-criado é uma criatura completamente nova e tem PV cheios, PM cheios e nenhuma condição. Ele retém o <strong>equipamento</strong> original.</li><li>Seu Lacaio age em seu próprio turno durante conflitos, e o Narrador deve contá-lo como um <strong>Personagem de Jogador adicional</strong> ao montar um conflito.</li><li>Quando você <strong>descansa</strong>, seu Lacaio também recebe todos os benefícios do descanso.</li><li>Se seu Lacaio for reduzido a 0 Pontos de Vida, se você estiver a <strong>mais de 1 dia de viagem</strong> de distância dele, ou se você morrer ou perder a consciência, seu Lacaio é imediatamente <strong>destruído</strong>.</li><li>Você também pode destruir seu Lacaio <strong>a qualquer momento</strong>; se quiser criar um novo Lacaio, você deve primeiro destruir o atual.</li><li>Se o Lacaio for destruído, seus PV e PM máximos <strong>retornam ao normal</strong>.</li></ul>",
+    "Sumário": "Transforme um PNJ morto em um Lacaio.",
+    "Requisitos": "Necromante",
+    "Source": "FUBC14"
+  },
+  "iZIhU35ZCZ1zrbfL": {
+    "name": "Descarga de Ondas Mentais",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Esper</strong>.</p></blockquote><p>Enquanto seu <strong>Relógio de Ondas Mentais</strong> estiver <strong>cheio</strong>, você pode usar uma ação para apagar todas as seções dele. Se fizer isso, escolha um: você causa @DMG[20 physical] pontos de dano físico a todos os inimigos presentes na cena; <strong>ou</strong> você causa @DMG[30 physical] pontos de dano físico a um único inimigo que você possa ver. Esse valor aumenta em 10 se você estiver no <strong>nível 20 ou acima</strong>, ou em 20 se você estiver no <strong>nível 40 ou acima</strong>.</p><hr /><ul><li><p><strong>Reiniciar:</strong> @CLOCK[brainwave-clock reset]{Reiniciar Relógio de Ondas Mentais}</p></li><li><p><strong>O Alvo Sofre:</strong> @DMG[&amp;step(20,30,40) physical]{20|30|40 physical (single)}, ou @DMG[&amp;step(30,40,50) physical]{30|40|50 physical (multi)}</p><p></p></li></ul>",
+    "Sumário": "Apague seu Relógio de Ondas Mentais e cause dano.",
+    "Requisitos": "Esper",
+    "Source": "FUTF171"
+  },
+  "ibuohUO9YHDIId4x": {
+    "name": "Flecha Dupla",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Comandante</strong> e <strong>Atirador</strong>.</p></blockquote><p>Quando faz a ação <strong>Ataque</strong> com uma arma <strong>à distância</strong> da categoria <strong>arco</strong>, se você <strong>não tiver nenhuma outra arma equipada</strong>, você pode fazer dois ataques separados em vez de um (contra o mesmo alvo ou contra alvos diferentes). Se fizer isso, ambos os ataques seguem as regras de <strong>combate de duas armas</strong>: cada ataque perde a propriedade <strong>multi</strong> e não pode ganhá-la, e você deve considerar a Rolagem Alta de cada Teste de Precisão como sendo 0 ao determinar o dano.</p><p>Note que este Poder Heroico <strong>não é cumulativo</strong> com a personalização <strong>rápida</strong> de uma arma personalizada (usar <strong>Flecha Dupla</strong> com um arco <strong>rápido</strong> não permite mais de dois ataques, em resumo).</p>",
+    "Sumário": "Ataque duas vezes com arcos.",
+    "Requisitos": "Atirador, Comandante",
+    "Source": "FUHF155"
+  },
+  "jHa5MjZpLP8OLSK9": {
+    "name": "Fagomago",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Quimerista</strong>, <strong>Entropista</strong>, <strong>Gourmet</strong> e <strong>Mutante</strong>.</p></blockquote><p>Quando lança o feitiço <strong>Dissipar</strong>, o custo em <strong>PM</strong> dele torna-se \"10 × A\" e o <strong>alvo</strong> torna-se \"Até três criaturas\".</p><p>Quando você faz um ou mais inimigos deixarem de ser afetados por um ou mais feitiços com <strong>duração</strong> \"Cena\", escolha <strong>um</strong>: você recupera 20 Pontos de Mana para cada feitiço diferente cujos efeitos terminaram em pelo menos um desses inimigos dessa forma; ou, para cada feitiço diferente cujos efeitos terminaram em pelo menos um desses inimigos dessa forma, aplique uma cópia desse feitiço em você (se o feitiço permitia escolhas ao ser lançado, você deve manter as mesmas escolhas feitas naquele lançamento). Essa cópia não exige ações, Pontos de Mana ou Testes e não é tratada como \"lançar um feitiço\".</p>",
+    "Sumário": "Devore a magia presente em seus inimigos.",
+    "Requisitos": "Entropista, Gourmet, Quimerista, Mutante",
+    "Source": "FUBC31"
+  },
+  "jdhnFWPhnFtLRLe8": {
+    "name": "Sonho Partido",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve dominar uma ou mais classes entre <strong>Guerreiro Sombrio</strong> e <strong>Esper</strong>.</p></blockquote><p>Quando acertar uma ou mais criaturas com um ataque do seu Poder @UUID[Compendium.projectfu.skills.Item.W5hE9L8x7AsJI7a1]{Golpe das Sombras} usando uma arma da categoria <strong>espada</strong>, cada uma dessas criaturas perde uma quantidade de Pontos de Mana igual a <strong>【o número que você rolou no seu dado de Vigor para Golpe das Sombras】</strong>. Então, se <strong>【o número que você rolou no seu dado de Vigor para Golpe das Sombras】 foi 8 ou mais</strong>, você pode escolher uma criatura atingida pelo ataque: se essa criatura for seu <strong>foco</strong> ou se você tiver um <strong>Laço</strong> com ela, essa criatura fará uma ação a menos durante o próximo turno dela (mínimo de zero ações).</p><hr><ul><li><p><strong>O Alvo Perde:</strong> @LOSS[(^backlash(mig,hp)+$sl) mp]</p></li></ul>",
+    "Sumário": "Golpe das Sombras reduz PM e faz perder ação ao usar espadas.",
+    "Requisitos": "Guerreiro Sombrio, Esper",
+    "Source": "FUTF173"
+  },
+  "kAoA3OAXH6E6tt9I": {
+    "name": "Esperança",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Espiritualista</strong>.</p></blockquote><p>Você aprende o feitiço supremo de <strong>Espiritualista</strong>: <strong>Esperança</strong>.</p><table style=\"width:93.4884%\" border=\"1\"><colgroup><col style=\"width:11.9601%\"></col><col style=\"width:14.9463%\"></col><col style=\"width:26.2497%\"></col><col style=\"width:46.8439%\"></col></colgroup><tbody><tr><td style=\"text-align:center\"><strong>Esperança</strong></td><td style=\"text-align:center\"><strong>PM: </strong>40</td><td style=\"text-align:center\"><strong>Alvo: </strong>Especial</td><td style=\"text-align:center\"><strong>Duração: </strong>Instantânea</td></tr></tbody></table><p>Você reacende as chamas da coragem e da esperança de um herói derrotado. Escolha um Personagem de Jogador que tenha <strong>se rendido</strong>, mas ainda esteja presente na cena: esse personagem imediatamente recobra a consciência e recupera uma quantidade de Pontos de Vida igual ao seu valor de <strong>Crise</strong>. Note que este feitiço não desfaz as <strong>consequências</strong> da rendição do personagem e não tem utilidade se o personagem tiver saído da cena como parte da rendição — como se tiver sido capturado e arrastado para longe, aprisionado em uma dimensão paralela, e assim por diante.</p><p>Um Personagem de Jogador só pode ser afetado por este feitiço uma vez por cena; se o personagem voltar ao conflito por meio deste feitiço e depois for reduzido a 0 Pontos de Vida novamente, ele deve <strong>se sacrificar</strong> ou <strong>se render</strong> conforme as regras normais (incluindo uma nova <strong>consequência</strong> e mais 2 Pontos de Fabula se ele se render).</p><hr /><p>Adicione o feitiço @UUID[Compendium.projectfu.spells.Item.xp65Fb9BoQuEN6hC]{Esperança} à sua ficha a partir da lista de feitiços de <strong>Espiritualista</strong>.</p>",
+    "Sumário": "Aprenda o feitiço Esperança.",
+    "Requisitos": "Espiritualista",
+    "Source": "FUCR237"
+  },
+  "kxGTMBIvlLKM50Wa": {
+    "name": "Selos Rituais",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Simbolista</strong>.</p></blockquote><p>Quando faz um Ritual fora de uma cena de conflito, se esse Ritual tiver <strong>custo total igual ou menor que 60 Pontos de Mana</strong>, você pode interromper o processo imediatamente antes do Teste de Magia e armazenar o efeito do Ritual dentro de um <strong>selo ritual</strong> colocado em uma superfície que você possa tocar. Se fizer isso, defina um <strong>gatilho</strong> — pode ser qualquer coisa, desde “quando eu entrar em <strong>Crise</strong>” até “assim que eu estalar os dedos”. Quando o gatilho ocorrer, o <strong>selo</strong> desaparece e o Ritual é liberado no local do <strong>selo</strong>: você realiza o Teste de Magia e resolve os efeitos normalmente (mesmo que esteja inconsciente ou não esteja presente na cena).</p><p>Você só pode ter <strong>um selo ritual</strong> ativo por vez — se você morrer ou criar um novo <strong>selo ritual</strong>, o que você criou anteriormente desaparece.</p>",
+    "Sumário": "Armazene rituais em selos.",
+    "Requisitos": "Simbolista",
+    "Source": "FUHF159"
+  },
+  "lYKani6s0f2C8vqA": {
+    "name": "Feitiço Poderoso",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Quimerista</strong>, <strong>Elementalista</strong>, <strong>Entropista</strong> ou <strong>Espiritualista</strong>. </p></blockquote><p>Quando lança um feitiço que causa dano a uma ou mais criaturas, esse feitiço causa 5 pontos de dano adicional a cada criatura. </p><p>Esse dano adicional aumenta para 10 se você estiver no <strong>nível 40 ou acima</strong>. </p>",
+    "Sumário": "Cause dano adicional com feitiços.",
+    "Requisitos": "",
+    "Source": "FUCR239"
+  },
+  "m5uGvbpdVfRmALod": {
+    "name": "Ecos Arcanos",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve dominar a classe <strong>Arcanista</strong>. </p></blockquote><p>Quando você obtém sucesso em um Teste para preencher ou apagar uma ou mais seções de um Relógio, se os <strong>domínios</strong> de um ou mais Arcanos vinculados a você forem aplicáveis ao teste em questão, você pode preencher ou apagar uma seção adicional desse Relógio.</p><p>O Narrador tem a palavra final sobre se um domínio é aplicável ou não. </p>",
+    "Sumário": "Influencie relógios com seus Arcanos.",
+    "Requisitos": "Arcanista",
+    "Source": "FUCR234"
+  },
+  "m6MWTDpEJqEMAb5a": {
+    "name": "Bruxa de Aço",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve dominar a classe <strong>Piloto</strong>.</p></blockquote><p>Após lançar o <strong>primeiro</strong> feitiço do seu turno durante um conflito, se você estiver dirigindo seu <strong>veículo pessoal</strong>, você pode escolher uma opção (após o feitiço ser resolvido): escolha um módulo ativo e <strong>desative</strong>-o, depois escolha um módulo inativo e <strong>ative</strong>-o; <strong>ou</strong> o próximo feitiço que você lançar antes do fim da cena e que causar dano causa 5 pontos de dano adicional; <strong>ou</strong> o próximo feitiço que você lançar antes do fim da cena e que restaurar Pontos de Vida a uma ou mais criaturas restaura 10 Pontos de Vida adicionais em cada um desses alvos.</p><hr /><ul><li><p><strong>O Feitiço Recebe:</strong> @EFFECT[Compendium.projectfu.actor-effects.Item.hQ4zcpGgtwoEOgbR e:eos i:1 t:self]{Efeito: Dano de Feitiço +}, ou @GAIN[10 hp]</p></li></ul>",
+    "Sumário": "Ganhe benefícios quando lançar feitiços em um veículo pessoal.",
+    "Requisitos": "Piloto",
+    "Source": "FUTF177"
+  },
+  "mRwuLhNrlBLPKvoB": {
+    "name": "Grande Invocação",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Arcanista</strong>, e seu personagem deve estar no <strong>nível 30 ou acima</strong>.</p></blockquote><p>Quando você invoca um Arcano, pode decidir gastar 1 Ponto de Fabula e gastar metade dos seus Pontos de Vida atuais (arredondados para baixo) para moldar sua força vital em uma manifestação completa do poder dele. Se fizer isso, o Arcano se manifesta como uma criatura de patente <strong>soldado</strong> da espécie <strong>demônio</strong> sob seu controle (conta como aliado e age em seu próprio turno durante conflitos — se você usar este Poder durante uma cena de conflito, o Arcano entra na cena <strong>no fim</strong> da rodada atual). Você também não recebe nenhum dos benefícios de <strong>fusão</strong> que normalmente receberia ao invocar esse Arcano. A criatura invocada tem o seguinte perfil:</p><ul><li><p><strong>Nível</strong> igual ao seu (recebendo os bônus em Testes e dano listados no <strong>passo 8</strong> da página <strong>303</strong> do <strong>Livro Básico</strong>).</p></li><li><p>Um <strong>d10</strong> em um Atributo à sua escolha, e um <strong>d8</strong> em todos os outros Atributos.</p></li><li><p><strong>Pontos de Vida máximos</strong> iguais a <strong>【</strong><strong>duas vezes o tamanho do dado básico de Vigor da criatura, mais metade dos seus Pontos de Vida máximos</strong><strong>】</strong>. A criatura não tem <strong>Pontos de Mana</strong>.</p></li><li><p>Resistência a <strong>dois</strong> tipos de dano à sua escolha.</p></li><li><p>A criatura recebe todos os benefícios de <strong>fusão</strong> que esse Arcano normalmente concederia quando invocado (Afinidades de dano, imunidade a condições, aumento de tamanhos de dado de Atributo, etc.). Se um benefício de <strong>fusão</strong> faria o Arcano ser dispensado, isso fará a criatura invocada desaparecer a menos que você gaste 20 Pontos de Mana.</p></li><li><p>Um <strong>ataque básico corpo a corpo</strong> cujo Teste de Precisão depende de <strong>dois Atributos diferentes</strong> à sua escolha e causa <strong>【</strong><strong>RA + 8</strong><strong>】</strong> pontos de dano <strong>físico</strong>. Escolha <strong>duas opções diferentes</strong>: o ataque se torna um ataque <strong>à distância</strong>; <strong>ou</strong> ele causa 4 pontos de dano adicional; <strong>ou</strong> ele causa dano de um tipo diferente de <strong>físico</strong>; <strong>ou</strong> o Teste de Precisão depende de um <strong>único Atributo</strong>.</p></li><li><p>A criatura pode fazer a ação <strong>Poder</strong> para produzir um dos efeitos de <strong>dispensar</strong> normalmente concedidos por esse Arcano, mas fazer isso fará a criatura desaparecer a menos que você gaste 20 Pontos de Mana.</p></li></ul><p>As seguintes regras se aplicam quando você faz uma <strong>Grande Invocação</strong> de um Arcano:</p><ul><li><p>A criatura é sempre invocada com Pontos de Vida cheios e sem condições.</p></li><li><p>A criatura desaparece se chegar a 0 Pontos de Vida, se você morrer, perder a consciência ou deixar a cena, ou <strong>se você invocar ou fizer Grande Invocação</strong> de um Arcano novamente. A criatura também desaparece quando uma cena termina, ou se você simplesmente ordenar que ela desapareça (isso <strong>não</strong> ativa o efeito de dispensar correspondente do Arcano).</p></li><li><p>Anote todas as escolhas de <strong>Atributos</strong> e <strong>ataque básico</strong> feitas na primeira vez que você <strong>invocar</strong> um determinado Arcano: essas escolhas permanecem as mesmas sempre que você fizer <strong>Grande Invocação</strong> desse mesmo Arcano no futuro.</p></li></ul><hr /><ul><li><p><strong>Você Gasta:</strong> @LOSS[1 fp] e @LOSS[@actor.resources.hp.value/2 hp]{PV Atuais ÷ 2 PV}</p></li></ul>",
+    "Sumário": "Invoque Arcanos como criaturas.",
+    "Requisitos": "Arcanista, Nível: 30",
+    "Source": "FUHF156"
+  },
+  "mYZHKPvfVmvZ4vNy": {
+    "name": "Tranquilidade Efêmera",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Dançarino</strong> (veja <strong>High Fantasy</strong>, página <strong>142</strong>), <strong>Esper</strong> (veja <strong>Techno Fantasy</strong>, página <strong>150</strong>), <strong>Ladino</strong>, <strong>Espiritualista</strong> e <strong>Simbolista</strong> (veja <strong>High Fantasy</strong>, página <strong>146</strong>).</p></blockquote><p>Quando lança os feitiços @UUID[Compendium.projectfu.spells.Item.JTyMViMTOUrc7bms]{Alucinação} ou @UUID[Compendium.projectfu.spells.Item.9ENpDMvIOH9FJAka]{Torpor} (veja <strong>Livro Básico</strong>, página <strong>208</strong>), você pode aplicar <strong>ambas</strong> as condições a cada alvo atingido pelo feitiço. Durante um conflito, você pode usar uma ação e gastar até 20 Pontos de Mana. A cada 10 Pontos de Mana gastos dessa forma, você pode escolher um inimigo diferente que você possa ver e que esteja sofrendo de <strong>duas ou mais condições</strong>. Cada inimigo escolhido dessa forma se recupera de todas as condições e perde uma quantidade de Pontos de Vida igual a <strong>【metade do seu nível + (o número de condições das quais esse inimigo se recuperou dessa forma, multiplicado por 10)】</strong>. Então, você recupera 20 Pontos de Mana para cada um desses inimigos que entrou em <strong>Crise</strong> ou foi reduzido a 0 Pontos de Vida por este efeito.</p><hr /><ul><li><p><strong>Você Gasta:</strong> @LOSS[10 mp], ou @LOSS[20 mp]</p></li><li><p><strong>O Alvo Perde:</strong> @LOSS[(@source.level.value/2)+($tsc*10) hp]</p></li><li><p><strong>Você Recupera:</strong> @GAIN[20 mp]</p></li></ul>",
+    "Sumário": "Aprimora Alucinação e Torpor, e remove condições para causar perda de PV.",
+    "Requisitos": "Dançarino, Esper, Ladino, Simbolista, Espiritualista",
+    "Source": "FUNF164"
+  },
+  "ngt7aBn7AykfzJDg": {
+    "name": "Mestre de Duelos",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Carteador</strong>, <strong>Furioso</strong>, <strong>Ladino</strong>, <strong>Atirador</strong> e <strong>Mestre de Armas</strong>, e deve ter adquirido o Poder <strong>Cartas Mágicas</strong>.</p></blockquote><p>Quando você resolve o efeito de <strong>Par Mágico</strong>, se atacar com uma arma da categoria <strong>arcana</strong> ou <strong>arremessável</strong>, você causa dano adicional igual ao valor em comum das cartas resolvidas e recupera uma quantidade de Pontos de Mana igual ao dobro desse valor (por exemplo, resolver um par de <strong>5</strong> permite causar 5 pontos de dano adicional e recuperar 10 Pontos de Mana).</p>",
+    "Sumário": "Aprimora o uso do efeito de Par Mágico.",
+    "Requisitos": "Carteador, Ladino, Furioso, Atirador, Mestre de Armas, Poder: Cartas Mágicas",
+    "Source": "FUBC10"
+  },
+  "nm6Ec7nbsrNlRZCf": {
+    "name": "Dedo Verde",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Floralista</strong>.</p></blockquote><p>Quando <strong>você preencher 1 ou mais seções do seu Relógio de Germinação</strong>, você pode escolher um: você preenche <strong>1 seção adicional</strong> do seu Relógio de Germinação; <strong>ou</strong> você preenche <strong>1 seção a menos</strong> do seu Relógio de Germinação (mínimo de 0 seções preenchidas). Se fizer isso, você não pode usar este efeito novamente até depois que seu <strong>Relógio de Germinação</strong> ficar completamente vazio.</p><p>Além disso, dano causado por suas <strong>magissementes</strong> ignora Resistências.</p>",
+    "Sumário": "Acelere ou atrase o crescimento das suas magissementes.",
+    "Requisitos": "Floralista",
+    "Source": "FUNF166"
+  },
+  "nmeZ2ukzybP0lpR9": {
+    "name": "Alma Quimérica",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar uma ou mais classes entre <strong>Quimerista</strong> e <strong>Mutante</strong> (veja <strong>Techno Fantasy</strong>, página <strong>154</strong>), e deve ter adquirido o Poder <strong>Imitação Mágica</strong>.</p></blockquote><p>Quando lança um de seus feitiços de Quimerista, você recebe um benefício baseado na <strong>espécie</strong> da criatura da qual você aprendeu originalmente esse feitiço. Escolha um: você recebe Resistência a ambos os tipos de dano associados àquela espécie; <strong>ou</strong> quando você causa dano de um tipo associado àquela espécie, você causa 5 pontos de dano adicional. O benefício escolhido dura até o fim da cena, ou até você lançar um feitiço de Quimerista novamente.</p><p>Os tipos de dano associados a cada espécie são <strong>ar</strong> e <strong>gelo</strong> (<strong>fera</strong>), <strong>terra</strong> e <strong>veneno</strong> (<strong>construto</strong>), <strong>fogo</strong> e <strong>gelo</strong> (<strong>demônio</strong>), <strong>ar</strong> e <strong>raio</strong> (<strong>elemental</strong>), <strong>raio</strong> e <strong>fogo</strong> (<strong>monstro</strong>), <strong>terra</strong> e <strong>luz</strong> (<strong>planta</strong>), <strong>trevas</strong> e <strong>veneno</strong> (<strong>morto-vivo</strong>).</p><hr /><ul><li><p><strong>Resistências:</strong> @TYPE[affinity air,ice resistance e:eos i:1 t:source]{Efeito: Resistência da Fera}, @TYPE[affinity earth,poison resistance e:eos i:1 t:source]{Efeito: Resistência do Construto}, @TYPE[affinity fire,ice resistance e:eos i:1 t:source]{Efeito: Resistência do Demônio}, @TYPE[affinity air,bolt resistance e:eos i:1 t:source]{Efeito: Resistência do Elemental}, @TYPE[affinity bolt,fire resistance e:eos i:1 t:source]{Efeito: Resistência do Monstro}, @TYPE[affinity earth,light resistance e:eos i:1 t:source]{Efeito: Resistência da Planta}, ou @TYPE[affinity dark,poison resistance e:eos i:1 t:source]{Efeito: Resistência do Morto-Vivo}</p></li><li><p><strong>Dano Adicional:</strong> (TBA)</p></li></ul><p></p>",
+    "Sumário": "Lançar feitiços de quimerista dá benefícios baseados na espécie.",
+    "Requisitos": "Quimerista, Mutante. Poder: Imitação Mágica",
+    "Source": "FUNF163"
+  },
+  "nvR7qGeOaTNe4F9n": {
+    "name": "Sobrecarga Explosiva",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve dominar a classe <strong>Piloto</strong> e deve ter adquirido o Poder @UUID[Compendium.projectfu.skills.Item.kMQH13lhWY4Mlbh8]{Compressão Tecnológica}.</p></blockquote><p>Escolha um tipo de dano entre <strong>raio</strong>, <strong>trevas</strong>, <strong>fogo</strong>, <strong>gelo</strong> e <strong>luz</strong>.</p><p>Quando você for reduzido a 0 Pontos de Vida pela primeira vez durante uma cena, se estiver dirigindo seu <strong>veículo pessoal</strong>, você pode escolher ficar com exatamente 1 Ponto de Vida em vez disso. Se fizer isso, você e quaisquer passageiros <strong>saem</strong> do seu <strong>veículo pessoal</strong>, que <strong>desaparece</strong> do mundo de jogo. Em seguida, você pode causar uma quantidade de dano igual ao seu valor de <strong>Crise</strong> a uma única criatura que você possa ver. Esse dano é do tipo que você escolheu acima. Se seu <strong>veículo pessoal</strong> desaparecer do mundo de jogo dessa forma, o próximo uso do seu Poder @UUID[Compendium.projectfu.skills.Item.kMQH13lhWY4Mlbh8]{Compressão Tecnológica} terá um custo adicional de 1 Ponto de Fabula.</p><hr /><ul><li><p><strong>Você Recupera:</strong> @GAIN[1 hp]</p></li><li><p><strong>O Alvo Perde:</strong> @DMG[@source.resources.hp.max/2 bolt]{PV de Crise}, @DMG[@source.resources.hp.max/2 dark]{PV de Crise}, @DMG[@source.resources.hp.max/2 fire]{PV de Crise}, @DMG[@source.resources.hp.max/2 ice]{PV de Crise}, ou @DMG[@source.resources.hp.max/2 light]{PV de Crise}</p></li></ul>",
+    "Sumário": "Fique com 1 PV e atice seu veículo pessoal contra seus inimigos.",
+    "Requisitos": "Piloto, Poder: Compressão Tecnológica",
+    "Source": "FUTF176"
+  },
+  "oedqQdAvlhW6VCPh": {
+    "name": "Matemágica",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve dominar a classe <strong>Erudito</strong>.</p></blockquote><p>Quando lança um feitiço com alvo \"Uma criatura\", você pode <strong>dobrar o custo total em PM</strong> do feitiço. Se fizer isso, escolha um Atributo (<strong>Destreza</strong>, <strong>Astúcia</strong>, <strong>Vigor</strong> ou <strong>Vontade</strong>) e um tipo de dado (<strong>d6</strong>, <strong>d8</strong>, <strong>d10</strong> ou <strong>d12</strong>). O feitiço agora tem como alvo <strong>todas</strong> as criaturas presentes na cena cujo tamanho <strong>atual</strong> do dado desse Atributo corresponda à sua escolha, sejam elas aliadas ou inimigas (você pode até acabar se incluindo). Os efeitos do feitiço são aplicados integralmente a cada alvo.</p><p>Se o feitiço for ofensivo ( @ICON[offensive] ), ele segue as regras normais: você faz um único Teste de Magia e o compara com a Defesa Mágica de cada alvo para determinar quem é atingido pelo feitiço.</p>",
+    "Sumário": "Estenda feitiços de alvo único.",
+    "Requisitos": "Erudito",
+    "Source": "FUCR237"
+  },
+  "okxC0Vg7jOXrEg6V": {
+    "name": "PV Extras",
+    "Description1": "<p>Aumente permanentemente seus Pontos de Vida máximos em 10.</p><p>A quantidade de PV adicionais aumenta para 20 se você estiver no <strong>nível 40 ou acima</strong>.</p>",
+    "Sumário": "Aumente seus PV máximos.",
+    "Requisitos": "Andarilho, Arcanista, Atirador, Carteador, Comandante, Dançarino, Elementalista, Entropista, Erudito, Esper, Espiritualista, Floralista, Furioso, Gourmet, Guardião, Guerreiro Sombrio, Inventor, Invocador, Ladino, Mercador, Mestre de Armas, Mutante, Necromante, Orador, Piloto, Quimerista, Simbolista, Virtuoso",
+    "Source": "FUCR235"
+    },
+    "p8vmh280ByFh88tK": {
+      "name": "Ou Vai ou Racha",
+      "Description1": "<blockquote><p><strong>Requisitos:</strong> dominar uma ou mais classes entre  <strong>Furioso</strong> e <strong>Guerreiro Sombrio</strong>.</p></blockquote><p>Ao atacar com uma arma, você pode declarar  \"ou vai ou racha!\"  antes do teste de Precisão. Se fizer isso, a <strong>Rolagem Alta (RA)</strong> é <strong>dobrada</strong> para determinar o dano e você aplica as seguintes penalidades se o resultado for um número <strong>par</strong>:</p><ul><li><p>Se a arma usada for  <strong>mutável</strong> (Página <strong>113),</strong> ela <strong>imediatamente muda de forma</strong> e <strong> não pode mudar de forma novamente</strong> até o fim da cena.</p></li><li><p>Se a arma usada <strong>não for mutável,</strong> ou se for uma arma  <strong>mutável</strong> que <strong>não pode mudar de forma</strong> (veja acima), ela é <strong>colocada em sua mochila</strong> e <strong>não pode ser equipada</strong> até o fim da cena; Entretanto, você pode <strong>imediatamente</strong> fazer uma ação de <strong>Equipamento</strong> <strong>sem custo</strong>.</p></li></ul><p>Este poder heroico não se aplica a <strong> ataques desarmados, armas improvisadas, módulos de arma </strong> (veja Página <strong>161</strong>), ou <strong>Escudos Gêmeos</strong> (veja <strong>Livro Básico</strong>, Página <strong>203</strong>)</p>",
+      "Sumário": "Dobre a RA de um ataque, com o risco de danificar a arma..",
+      "Requisitos": "Furioso, Guerreiro Sombrio",
+      "Source": "FUTF175"
+    },
+  "pcqTER5q2Mrcq0r4": {
+    "name": "Retórica Desarmante",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a classe <strong>Orador</strong>.</p></blockquote><p>Durante uma cena de conflito, você pode usar uma ação e escolher uma criatura de patente <strong>soldado</strong> que possa ouvir e entender você (o Narrador deve dizer quem é um alvo válido). Se essa criatura estiver <strong>abalada</strong> ou em <strong>Crise</strong>, você pode gastar uma quantidade de Pontos de Mente igual a <strong>【20 + metade do nível da criatura】</strong> para fazer com que ela saia do conflito de maneira pacífica.</p><p>Descreva como você a convence a desistir.</p><hr><ul><li><p><strong>Você Perde:</strong> @LOSS[20+(@target.level.value/2) mp]{20 + metade do nível da criatura alvo PM}</p></li></ul>",
+    "Sumário": "Convença inimigos a recuarem.",
+    "Requisitos": "Orador",
+    "Source": "FUCR235"
+  },
+  "pqT5C8ap91WD7TDf": {
+    "name": "Ceifeiro do Pesar",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre <strong>Entropista</strong> e <strong>Necromante</strong>, e deve ter aprendido ambos os feitiços <strong>Drenar Espírito</strong> e <strong>Drenar Vigor</strong>.</p></blockquote><p>Quando você lança os feitiços @UUID[Compendium.projectfu.spells.Item.300SqWOqTrc7Qb3L]{Drenar Espírito} ou @UUID[Compendium.projectfu.spells.Item.HCknXFHu7q0bJ2Cg]{Drenar Vigor}, a quantidade de Pontos de Mente ou Pontos de Vida que você recupera é <strong>igual</strong> à perda de PM ou de PV sofrida pelo alvo, respectivamente (em vez de ser reduzida pela metade).</p><p>Além disso, seu <strong>Drenar Espírito</strong> faz o alvo perder <strong>【RA + 20】</strong> Pontos de Mente se você estiver no <strong>20º nível ou acima</strong>, ou <strong>【RA + 25】</strong> Pontos de Mente se você estiver no <strong>40º nível ou acima</strong>, em vez do normal <strong>【RA + 15】</strong>.</p>",
+    "Sumário": "Aumente a potência dos feitiços de Drenar.",
+    "Requisitos": "Entropista, Necromante, Feitiço: Drenar Espírito, Drenar Vigor",
+    "Source": "FUBC14"
+  },
+  "qDXaDmoLcasT2o37": {
+    "name": "Tática da Asa Quebrada",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre Comandante e Guardião.</p></blockquote><p>Depois que um inimigo que você possa ver fizer um <strong>Teste de Precisão</strong> ou um <strong>Teste de Magia</strong> para um feitiço ofensivo ( @ICON[offensive] ) no turno dele durante um conflito, você pode conceder a ele um bônus de +3 ao Resultado do Teste. Se fizer isso, escolha um: você e cada aliado que consiga ouvir você ganham Resistência a todos os tipos de dano até o fim deste turno; ou você e cada aliado que consiga ouvir você causam 5 pontos de dano adicional até o fim deste turno. Após usar este Poder, você não pode reutilizá-lo até o início do seu próximo turno.</p>",
+    "Sumário": "Melhore os ataques dos inimigos para enganá-los.",
+    "Requisitos": "Comandante, Guardião",
+    "Source": "FUBC28"
+  },
+    "qZPjSnXWgwN7Wg0t": {
+      "name": "Efeito: Companheiro Heroico",
+      "Source": "FUCR236"
+  },
+  "qi4qlidm2Dg7R99X": {
+    "name": "Repetição",
+    "Description1": "<blockquote><p><span>Requisitos: você deve ter dominado a classe <strong>Orador</strong>.</span></p></blockquote><p><span>Uma vez por turno durante um conflito, após usar o Poder @UUID[Compendium.projectfu.skills.Item.DtEiCkDsC1amYABn]{Condenar} ou o Poder @UUID[Compendium.projectfu.skills.Item.04DiGVKhF3DtmJ4n]{Encorajar}, você pode imediatamente usar esse mesmo Poder novamente (no mesmo alvo ou em um alvo diferente). Você ainda deve pagar o custo em Pontos de Mente da segunda utilização do Poder.</span></p>",
+    "Sumário": "Condene ou Encoraje duas vezes.",
+    "Requisitos": "Orador",
+    "Source": "FUCR240"
+  },
+  "r6EWpIcwbMmH3u42": {
+    "name": "Previsível!",
+    "Description1": "<blockquote><p><span>Requisitos: você deve ter dominado a classe <strong>Erudito</strong>.</span></p></blockquote><p><span>Durante um conflito, você pode usar uma ação e gastar 20 Pontos de Mente para antecipar os próximos movimentos de uma criatura que você possa ver, desde que conheça <strong>dois ou mais</strong> Traços dessa criatura. Se fizer isso, escolha um tipo de ação entre as seguintes: <strong>Ataque</strong>, <strong>Guarda</strong>, <strong>Objetivo</strong>, <strong>Feitiço</strong> ou <strong>Poder</strong>. Até o início do seu próximo turno, a criatura deve gastar 20 Pontos de Mente sempre que quiser realizar essa ação. Se não puder, ela deve realizar uma ação diferente.</span></p><hr /><ul><li><p><strong>Você Gasta:</strong> <span>@LOSS[20 mp]</span></p></li><li><p><strong>O Alvo Sofre:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.1Oq4CktThiUInrbk]{Effect: Predictable!}</p></li></ul>",
+    "Sumário": "Force um inimigo a gastar PM para realizar ações específicas.",
+    "Requisitos": "Erudito",
+    "Source": "FUCR239"
+  },
+  "rbs7azAWkb9MwSXi": {
+    "name": "Pulso das Larvas",
+    "Description1": "<blockquote><p><strong>Requisitos</strong>: você deve ter dominado a classe Necromante.</p></blockquote><p>Enquanto você tiver <strong>pelo menos 1 Ponto de Túmulo</strong>, você ganha Imunidade a dano de <strong>trevas</strong> e <strong>veneno</strong>, Resistência a dano <strong>físico</strong> e Vulnerabilidade a dano de <strong>luz</strong>. Essas Afinidades <strong>substituem</strong> quaisquer outras Afinidades para esses tipos de dano e não podem ser alteradas <strong>de maneira alguma</strong> enquanto você tiver pelo menos 1 Ponto de Túmulo.</p>",
+    "Sumário": "Pontos de Túmulo modificam suas Afinidades.",
+    "Requisitos": "Necromante",
+    "Source": "FUBC15"
+  },
+  "rlOIe9a68fkv8KS3": {
+    "name": "Cochilo Poderoso",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre <strong>Guardião</strong>, <strong>Mercador</strong> e <strong>Andarilho</strong></p></blockquote><p>No seu turno durante um conflito, você pode usar uma ação para recuperar uma quantidade de Pontos de Vida e Pontos de Mente igual a <strong>【20 + metade do seu nível】</strong> e também se recuperar de todas as condições. Se fizer isso, seu turno termina <strong>imediatamente</strong>, você perde a capacidade de <strong>ouvir e ver</strong>, e seus valores de <strong>Defesa e Defesa Mágica</strong> tornam-se <strong>iguais a 5</strong> e não podem ser modificados de maneira alguma (mas você ainda pode usar o Poder @UUID[Compendium.projectfu.skills.Item.Z4WIA15aR4uLL5ES]{Protect} da classe <strong>Guardião</strong>, se tiver adquirido esse Poder!).</p><p>Essas penalidades duram até o início do seu próximo turno, até depois que você <strong>perder Pontos de Vida</strong>, ou até depois que você <strong>for atingido por um ataque ou feitiço ofensivo</strong> ( @ICON[offensive] ).</p><hr /><ul><li><p><strong>Você Recupera:</strong> @GAIN[20+($cl/2) hp] e @GAIN[20+($cl/2) mp]</p></li><li><p><strong>Você Sofre:</strong> @EFFECT[Compendium.projectfu.heroic-skills.Item.dweyiPp3Ujt9sE43]{Effect: Power Nap}</p></li></ul>",
+    "Sumário": "Tire um cochilo durante um conﬂito para recuperar suas energias.",
+    "Requisitos": "Andarilho, Mercador, Guardião",
+    "Source": "FUNF166"
+  },
+  "s316rQUTr3lgeTx7": {
+    "name": "Adepto das Lâminas",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre <strong>Ladino</strong> e <strong>Mestre de Armas</strong>.</p></blockquote><p>Enquanto você tiver uma ou mais armas <strong>adaga corpo a corpo</strong> equipadas, você ganha um bônus de +1 em Defesa e Defesa Mágica, e você considera que essas armas também pertencem às Categorias <strong>luta</strong>, <strong>espada</strong> e <strong>arremesso</strong> para fins de Poderes e efeitos.</p><p>Além disso, seus ataques com armas que pertencem à Categoria <strong>adaga</strong> podem atingir criaturas que normalmente não podem ser escolhidas como alvo de ataques <strong>corpo a corpo</strong>.</p>",
+    "Sumário": "Ganhe bônus com adagas e trate-as como armas de luta, espada e arremesso.",
+    "Requisitos": "Mestre de Armas, Ladino",
+    "Source": "FUHF154"
+  },
+  "sD7qYF2LZhxfHJ8P": {
+    "name": "Maestria de Ofuda",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre <strong>Arcanista</strong>, <strong>Mercador</strong>, <strong>Simbolista</strong> e <strong>Espiritualista</strong>, e deve ter adquirido o Poder <strong>Simbolismo</strong>.</p></blockquote><p>Quando você usa o Poder <strong>Simbolismo</strong> durante um conflito, você pode gastar 20 Pontos de Mente para ignorar o custo normal do Poder em Pontos de Inventário.</p><p>Quando você realiza um <strong>ataque livre</strong> com uma arma <strong>corpo a corpo</strong> como parte do Poder <strong>Simbolismo</strong>, o ataque pode atingir inimigos que não podem ser escolhidos como alvo de ataques <strong>corpo a corpo</strong>.</p>",
+    "Sumário": "Use Pontos de Mente em vez de Pontos de Inventário para criar símbolos durante conflitos.",
+    "Requisitos": "Simbolista, Espiritualista, Arcanista, Mercador, Poder: Simbolismo",
+    "Source": "FUBC30"
+  },
+  "sEXgOpgUF00z55Y3": {
+    "name": "Hoplita",
+    "Description1": "<blockquote><p><strong>Requisitos: </strong>você deve ter dominado uma ou mais classes entre <strong>Comandante</strong> e <strong>Guardião</strong>.</p></blockquote><p>Enquanto você tiver uma <strong>arma</strong> equipada no seu <strong>espaço de mão dominante</strong> e um <strong>escudo</strong> equipado no seu <strong>espaço de mão secundária</strong>, seus ataques com essa arma causam 5 pontos de dano adicional e você ganha um bônus de +1 em Defesa.</p><p>Este Poder <strong>não</strong> pode ser combinado com <strong>armas personalizadas</strong> com a personalização <strong>aumento na Defesa</strong> (<strong>High Fantasy</strong>, página <strong>106</strong>), <strong>nem</strong> com o Poder @UUID[Compendium.projectfu.skills.Item.aPQXTQegswRisA1R]{Dual Shieldbearer} (<strong>Livro Básico</strong>, página <strong>197</strong>).</p>",
+    "Sumário": "Fortaleça ataques quando lutar com arma e escudo.",
+    "Requisitos": "Comandante, Guardião",
+    "Source": "FUHF157"
+  },
+  "sSq9Z065pczkdBLZ": {
+    "name": "Batalha Incessante",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a classe <strong>Comandante</strong>.</p></blockquote><p>Os custos em PM dos seus Poderes @UUID[Compendium.projectfu.skills.Item.FGihIPfif7yWsBCp]{Decreto do Bispo}, @UUID[Compendium.projectfu.skills.Item.VhWG5AXdBZ8hL4xr]{Carga de Cavalaria} e @UUID[Compendium.projectfu.skills.Item.79xGJD8jn4zGzYpX]{Roque do Rei} são reduzidos pela metade.</p>",
+    "Sumário": "Reduza o custo em PM dos Poderes de Comandante pela metade.",
+    "Requisitos": "Comandante",
+    "Source": "FUHF154"
+  },
+  "sx1dhJqczTT4UkYw": {
+    "name": "Bimagus",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado duas ou mais classes entre <strong>Elementalista</strong>, <strong>Entropista</strong> e <strong>Espiritualista</strong>, e seu personagem deve estar no <strong>30º nível ou acima</strong>.</p></blockquote><p>Uma vez por turno durante um conflito, se você tiver uma arma <strong>arcana</strong> equipada, você pode usar uma ação e gastar <strong>20 a 50 Pontos de Mente</strong> para realizar a ação <strong>Feitiço</strong> de graça <strong>duas vezes</strong>, lançando dois feitiços sem precisar pagar seus custos em PM. Se fizer isso, os dois feitiços devem ter um <strong>custo total combinado em PM igual ou menor que 【20 + a quantidade de PM que você gastou para usar este Poder】</strong>, e o segundo feitiço deve ter um <strong>custo total em PM igual ou menor que metade do custo total em PM</strong> do primeiro feitiço.</p>",
+    "Sumário": "Lance um feitiço após o outro, economizando PM.",
+    "Requisitos": "Elementalista, Entropista, Espiritualista, Nível: 30",
+    "Source": "FUHF154"
+  },
+  "tY6Y0EW7JPP80flT": {
+    "name": "Revelação",
+    "Description1": "<blockquote><p><span>Requisitos: você deve ter dominado a classe <strong>Arcanista</strong>.</span></p></blockquote><p><span>Você faz contato com um Arcano desconhecido e o vincula à sua alma. Esse Arcano deve ser algo que você crie junto do restante do grupo; enquanto você viver, ninguém mais no seu mundo poderá se vincular a esse Arcano.</span></p><p><span>Uma vez por cena, enquanto você estiver <strong>fundido</strong> com um Arcano, você pode usar uma ação e gastar 2 Pontos de Fabula para <strong>acionar</strong> o efeito de <strong>dispensar</strong> desse Arcano (se houver) sem dispensá-lo. Fazer isso não ativa o Poder @UUID[Compendium.projectfu.skills.Item.hEj8s21iAOPhDtJN]{Círculo Arcano} (<strong>Livro Básico</strong>, página <strong>177</strong>).</span></p><hr /><ul><li><p><strong>Você Gasta:</strong> @LOSS[2 fp]</p></li></ul>",
+    "Sumário": "Vincule-se a um Arcano antes desconhecido e melhore efeitos de dispensar.",
+    "Requisitos": "Arcanista",
+    "Source": "FUCR240"
+    },
+    "tfiHN8sIoo9lMl0C": {
+      "name": "Efeito: Lado a Lado"
+  },
+  "uDjrET5eZnO6yaoQ": {
+    "name": "Sacrifício Arcano",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre <strong>Arcanista</strong> e <strong>Guardião</strong>.</p></blockquote><p>Uma vez por cena, quando você e/ou um ou mais aliados que você possa ver forem reduzidos a 0 Pontos de Vida, se você estiver <strong>fundido</strong> com um Arcano, você pode, em vez disso, ser reduzido a exatamente 1 Ponto de Vida. Se fizer isso, você deve imediatamente <strong>dispensar</strong> esse Arcano (sem aplicar qualquer efeito de dispensar) e não pode invocá-lo novamente até o fim da cena.</p>",
+    "Sumário": "Dispense um Arcano para proteger seu grupo.",
+    "Requisitos": "Arcanista, Guardião",
+    "Source": "FUBC28"
+  },
+  "v2oHTRDdfnDEXURD": {
+    "name": "Lado a Lado",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a classe <strong>Andarilho</strong>, e deve ter adquirido o Poder <strong>Companheiro Fiel</strong></p></blockquote><p>Quando seu companheiro causa dano, ele causa 5 pontos de dano adicional.</p><p>Quando seu companheiro realiza um Teste, você pode gastar 1 Ponto de Fabula e <strong>evocar</strong> um dos Traços do seu companheiro para permitir que ele role novamente um ou ambos os dados (conforme as regras da página <strong>46</strong> do <strong>Livro Básico</strong>).</p><p>Após você usar o Poder @UUID[Compendium.projectfu.skills.Item.L34pOGhdH0ZwV4Bt]{Faithful Companion} para fazer seu companheiro realizar uma ação durante o seu turno, você pode escolher uma opção (depois que a ação do companheiro for resolvida): você e seu companheiro recuperam 10 Pontos de Mente cada; <strong>ou</strong> na primeira vez que você ou seu companheiro realizar um Teste até o fim do seu próximo turno, esse Teste recebe um bônus igual a <strong>【seu Nível de Poder em Companheiro Fiel】</strong>.</p><hr /><ul><li><p><strong>Você Gasta:</strong> @LOSS[1 fp]</p></li><li><p><strong>Alvos Recuperam:</strong> @GAIN[10 mp]</p></li><li><p><strong>O Companheiro Recebe:</strong> @UUID[Compendium.projectfu.heroic-skills.Item.tfiHN8sIoo9lMl0C]{Effect: Side by Side}</p></li></ul>",
+    "Sumário": "Aprimore sua sinergia com seu Companheiro Fiel.",
+    "Requisitos": "Andarilho, Poder: Companheiro Fiel",
+    "Source": "FUNF167"
+  },
+  "vwygOswBPj5vyiWN": {
+    "name": "Teriomorfose Maior",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a classe Mutante.</p></blockquote><p>Quando você usa o Poder @UUID[Compendium.projectfu.skills.Item.pmwdU2AGU0JtrWw8]{Theriomorphosis} no seu turno durante um conflito, se isso <strong>não</strong> acontecer por meio do Poder <strong>Genoclepse</strong>, você pode manifestar os efeitos de <strong>até três terioformas</strong> dentre as que você aprendeu (em vez de duas); então, você pode imediatamente realizar uma ação adicional. Essa ação adicional <strong>não pode</strong> ser usada para o Poder <strong>Teriomorfose</strong>.</p>",
+    "Sumário": "Aja depois da Teriomorfose.",
+    "Requisitos": "Mutante",
+    "Source": "FUTF174"
+  },
+  "wr1if7rQttzxelbV": {
+    "name": "Ambidestria",
+    "Description1": "<p>Você pode aplicar os benefícios de <strong>luta com duas armas</strong> (<strong>Livro Básico</strong>, página <strong>69</strong>) a armas que pertençam a categorias diferentes, mesmo que uma seja uma arma <strong>corpo a corpo</strong> e a outra seja uma arma <strong>à distância</strong> (como uma <strong>adaga</strong> e uma <strong>arma de fogo</strong>, por exemplo).</p>",
+    "Sumário": "Lute com duas armas de categorias diferentes.",
+    "Requisitos": "Andarilho, Arcanista, Atirador, Carteador, Comandante, Dançarino, Elementalista, Entropista, Erudito, Esper, Espiritualista, Floralista, Furioso, Gourmet, Guardião, Guerreiro Sombrio, Inventor, Invocador, Ladino, Mercador, Mestre de Armas, Mutante, Necromante, Orador, Piloto, Quimerista, Simbolista, Virtuoso",
+    "Source": "FUCR234"
+  },
+  "xbTcxx4ysOWOamZP": {
+    "name": "Melhoria",
+    "Description1": "<blockquote><p><span>Requisitos: você deve ter dominado a classe <strong>Inventor</strong>.</span></p></blockquote><p><span>Uma vez por <strong>descanso</strong>, você pode escolher uma opção: adicionar uma <strong>Característica</strong> a uma única arma, armadura ou escudo que não tenha uma; <strong>ou</strong> substituir a <strong>Característica</strong> atual de uma única arma, armadura ou escudo por uma Característica diferente.</span></p><p><span>Quando você usa este Poder, deve selecionar uma Característica da lista padrão para esse tipo de item, desde que o modificador de custo associado a essa Característica seja <strong>+1000 zênites ou menos</strong>. Então, você deve gastar uma quantidade de zênites igual a <strong>duas vezes</strong> o modificador de custo da Característica escolhida. O item modificado ficará pronto ao fim do descanso; você só pode modificar <strong>um item por descanso</strong>.</span></p><p><span>A lista padrão de <strong>características de armas</strong> pode ser encontrada na página <strong>269</strong> (<strong>Livro Básico</strong>), enquanto a lista padrão de <strong>características de armaduras e escudos</strong> pode ser encontrada na página <strong>280</strong> (<strong>Livro Básico</strong>).</span></p>",
+    "Sumário": "Modifique características de equipamento.",
+    "Requisitos": "Inventor",
+    "Source": "FUCR241"
+  },
+  "yfJzxbsgRbI0LCpt": {
+    "name": "Anatomista",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado uma ou mais classes entre Furioso, <strong>Erudito</strong>, <strong>Atirador</strong> e <strong>Mestre de Armas</strong>, e deve ter adquirido o Poder <strong>Conhecimento é Poder</strong>.</p></blockquote><p>Sempre que adquirir este Poder Heroico, escolha <strong>duas</strong> espécies entre fera, construto, demônio, elemental, monstro, planta e morto-vivo.</p><p>Quando você causa dano a uma criatura da espécie <strong>humanoide</strong> ou a uma criatura de uma das espécies que você escolheu para este Poder Heroico, você pode escolher uma opção: você causa 5 pontos de dano adicional a essa criatura; <strong>ou</strong> essa criatura fica <strong>desorientada</strong> até o fim da cena. Quando uma criatura <strong>desorientada</strong> recupera Pontos de Vida e/ou Pontos de Mente, em vez disso, ela recupera <strong>metade</strong> da quantidade normal de PV e/ou PM e deixa de estar <strong>desorientada</strong>.</p><p>Este Poder Heroico pode ser adquirido <strong>até três vezes</strong>.</p>",
+    "Sumário": "Você ganha benefícios especiais ao lutar contra criaturas de determinadas espécies.",
+    "Requisitos": "Erudito, Furioso, Atirador, Mestre de Armas",
+    "Source": "FUBC27"
+  },
+  "zggGDIOSuvO8uzHg": {
+    "name": "Cometa",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a classe <strong>Entropista</strong>. <br /></p></blockquote><p>Você aprende o feitiço supremo de <strong>Entropista</strong>: <strong>Cometa</strong>. <br /></p><table style=\"width:94.2636%\" border=\"1\"><colgroup><col style=\"width:12.973%\"></col><col style=\"width:13.1532%\"></col><col style=\"width:27.9279%\"></col><col style=\"width:45.7658%\"></col></colgroup><tbody><tr><td style=\"text-align:center\"><strong>Cometa</strong></td><td style=\"text-align:center\"><strong>PM: </strong>50</td><td style=\"text-align:center\"><strong>Alvo: </strong>Especial</td><td style=\"text-align:center\"><strong>Duração: </strong>Instantânea</td></tr></tbody></table><p>Você rasga um grande portal para o Cosmos, convocando detritos astrais do vazio escancarado. Escolha uma opção: uma criatura que você possa ver sofre @DMG[60 untyped] dano; <strong>ou</strong> você escolhe qualquer número de criaturas que você possa ver, e cada uma delas sofre @DMG[40 untyped] dano. Esses valores aumentam em 5 se você estiver no <strong>20º nível ou acima</strong>, ou em 10 se você estiver no <strong>40º nível ou acima</strong>.</p><p>O dano causado por este feitiço não tem tipo (portanto, não é afetado por Afinidades a dano).</p><hr /><p>Adicione o feitiço @UUID[Compendium.projectfu.spells.Item.Vem0KAbARyK1FtPk]{Comet} à sua ficha a partir da lista de feitiços de <strong>Entropista</strong>.</p>",
+    "Sumário": "Aprenda o feitiço Cometa.",
+    "Requisitos": "Entropista",
+    "Source": "FUCR235"
+  },
+  "zwoUkVKrKQHZzVHV": {
+    "name": "Mão de Gorila",
+    "Description1": "<blockquote><p><strong>Requisitos:</strong> você deve ter dominado a classe <strong>Furioso</strong>. </p></blockquote><p>Você pode equipar armas de duas mãos que pertençam às Categorias <strong>mangual</strong>, <strong>pesada</strong>, <strong>lança</strong> ou <strong>espada</strong> em um único espaço de mão.</p><p>Isso permite, por exemplo, aproveitar os benefícios de <strong>luta com duas armas</strong> (<strong>Livro Básico</strong>, página <strong>69</strong>) enquanto empunha um par de armas de duas mãos, <strong>ou</strong> equipar uma arma de duas mãos no seu <strong>espaço de mão dominante</strong> e um escudo no seu <strong>espaço de mão secundária</strong>.</p>",
+    "Sumário": "Equipe algumas armas de duas mãos em um espaço de uma mão.",
+    "Requisitos": "Furioso",
+    "Source": "FUCR238"
+    }
+  }
+}

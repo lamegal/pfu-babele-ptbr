@@ -1,0 +1,154 @@
+{
+  "label": "Narrador",
+  "mapping": {
+    "source": "system.source.value",
+    "summary": "system.summary.value",
+    "description": "system.description",
+    "Alvo": "system.Alvo.value",
+    "opportunity": "system.opportunity",
+    "class": "system.class.value"
+  },
+  "entries": {
+    "[All NPC Spells]": {
+      "name": "[Todos os Feitiços de PNJ]",
+      "source": "FUCR310",
+      "summary": "",
+      "description": "<p>Feitiços marcados com ( <strong>@ICON[offensive] </strong>) são feitiços ofensivos e precisam de Teste de Magia!</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">mp</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:34px\"><td style=\"height:34px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.1JaRWZz48d1dtVN0]{Condição em Área}</strong></td><td style=\"height:34px;border-width:1px\">20</td><td style=\"height:34px;border-width:1px\">Especial</td><td style=\"height:34px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>Escolha qualquer número de criaturas que você possa ver: cada uma delas sofre (<strong>escolha um: atordoado, abalado, lento, fraco</strong>).</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.SSfB2SP3DVfwslhv]{Sopro} @ICON[offensive]</strong></td><td style=\"height:17px;border-width:1px\">5</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>O alvo sofre <strong>【RA + 10】 </strong>(<strong>escolha tipo</strong>) de dano.</p><table border=\"1\"><colgroup><col style=\"width:49.6168%\"></col><col style=\"width:16.8213%\"></col><col style=\"width:16.8213%\"></col><col style=\"width:16.8213%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.rEWv1yWQHse3soqn]{Maldição} @ICON[offensive]</strong></td><td style=\"height:17px;border-width:1px\">5</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>O alvo sofre (<strong>escolha um: atordoado, abalado, lento, fraco</strong>).</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.S291phTQNL0qbGYa]{Maldição} @ICON[offensive]</strong></td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>O alvo sofre (<strong>escolha dois: atordoado, abalado, lento, fraco</strong>).</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.e5IBMtSXDyfWo0kb]{Sopro Amaldiçoado} @ICON[offensive]</strong></td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>O alvo sofre <strong>【RA + 15】 </strong>(<strong>escolha tipo</strong>) de dano e sofre (<strong>escolha um: atordoado, abalado, lento, fraco</strong>).</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.32sA6nb1MVPzP8lc]{Devastação} @ICON[offensive]</strong></td><td style=\"height:17px;border-width:1px\">30</td><td style=\"height:17px;border-width:1px\">Special</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>Escolha qualquer número de criaturas que você possa ver: cada uma delas sofre 30 <strong>(escolha tipo) </strong>de dano. Você só pode conjurar esse Feitiço <strong>uma vez por turno</strong>. Esse Feitiço só pode ser dado para criaturas de classificação <strong>campeão </strong>e <strong>elite </strong><strong>nível 30 ou maior</strong>, e essas criaturas só podem conjurar este Feitiço durante o <strong> último turno delas na rodada</strong>.</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.Up14pnEa8pWzGkDD]{Lamber Feridas}</strong></td><td style=\"height:17px;border-width:1px\">5</td><td style=\"height:17px;border-width:1px\">Você mesmo</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>Você recupera 20 Pontos de Vida. Esse valor aumenta para 30 Pontos de Vida se você estiver <strong>no nível 20 ou maior</strong>, para 40 Pontos de Vida se você estiver<strong> no nível 40</strong> ou maior, ou para 50 Ponto de Vida e você estiver no <strong>nível 60</strong> ou maior.</p><table border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8588%\"><p>Feitiço</p></td><td style=\"height:17px;border-width:1px;width:17.3054%\"><p>PM</p></td><td style=\"height:17px;border-width:1px;width:16.2162%\"><p>Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.5793%\"><p>Duração</p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8588%\"><p><strong>@UUID[Compendium.projectfu.game-master.Item.MEp2lJPOwnmHvDwk]{Roubo de Vida} @ICON[offensive]</strong></p></td><td style=\"height:17px;border-width:1px;width:17.3054%\"><p>10</p></td><td style=\"height:17px;border-width:1px;width:16.2162%\"><p>Uma criatura</p></td><td style=\"height:17px;border-width:1px;width:16.5793%\"><p>Instantâneo</p></td></tr></tbody></table><p>O alvo sofre <strong>【RA + 15】</strong> (<strong>escolha tipo</strong>) de dano. Em seguida, você recupera uma quantidade de Pontos de Vida (PV) igual à metade da perda de PV que eles sofreram.</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.Jr3T9bVRZdWMmAIw]{Roubo de Mente} @ICON[offensive]</strong></td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>O alvo sofre <strong>【RA + 15】</strong> (<strong>escolha tipo</strong>) de dano. Em seguida, você recupera uma quantidade de Pontos de Mente (PM) igual à metade da perda de PV que eles sofreram.</p><table border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">Feitiço</td><td style=\"height:17px;border-width:1px\">PM</td><td style=\"height:17px;border-width:1px\">Alvo</td><td style=\"height:17px;border-width:1px\">Duração</td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>@UUID[Compendium.projectfu.game-master.Item.PYXh4QmqJDiA2tqy]{Veneno} @ICON[offensive]</strong></td><td style=\"height:17px;border-width:1px\">10 × T</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Instantâneo</td></tr></tbody></table><p>Cada Alvo atingido por este Feitiço sofre <strong>Envenenado.</strong></p><table border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>Feitiço</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>PM</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Duração</p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>@UUID[Compendium.projectfu.game-master.Item.w93PJbDwQ2WvkXvK]{Acelerado}</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>20</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Uma criatura</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Instantâneo</p></td></tr></tbody></table><p>O Alvo pode imediatamente realizar um <strong>ataque livre </strong>com a arma que estiver equipado (ou com um <strong>ataque básico</strong>, se o alvo for um PNJ).</p><table border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>Feitiço</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>PM</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Duração</p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>@UUID[Compendium.projectfu.game-master.Item.dSlyecqTxIXXSa1l]{Fúria} @ICON[offensive]</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10 × A</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Até três criatura</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Instantâneo</p></td></tr></tbody></table><p>Cada Alvo atingido por este Feitiço sofre <strong>enfurecido</strong>.</p><table border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>Feitiço</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>PM</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Duração</p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>@UUID[Compendium.projectfu.game-master.Item.zf8HeDLrqXVMhGt4]{Concha}</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Você mesmo</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Cena</p></td></tr></tbody></table><p>Até este Feitiço terminar, você ganha Resistência a dano <strong>físico </strong>.</p><table border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>Feitiço</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>PM</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Duração</p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>@UUID[Compendium.projectfu.game-master.Item.sJc4OnOFGBTiQEzs]{Grito de Guerra}</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10 × A</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Até três criaturas</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Cena</p></td></tr></tbody></table><p>Até este Feitiço terminar, cada Alvo recebe um bônus de +1 em Testes de Precisão.</p><table border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>Feitiço</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>PM</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Duração</p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>@UUID[Compendium.projectfu.game-master.Item.AUIhgG59yCsNnaT4]{Enfraquecido} @ICON[offensive]</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Uma criatura</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p> Cena</p></td></tr></tbody></table><p>Até este Feitiço terminar, o Alvo sofre 5 de dano extra de todas as fontes que causarem <strong>(escolha tipo) </strong>de dano.</p>"
+    },
+    "Area Status": {
+      "name": "Condição em Área",
+      "source": "FUCR310",
+      "summary": "",
+      "description": "<p>Escolha qualquer número de criaturas que você possa ver: cada uma delas sofre <strong>(escolha um: atordoado, abalado, lento, fraco)</strong>.</p><hr /><p>@EFFECT[dazed] @EFFECT[shaken] @EFFECT[slow] @EFFECT[weak]</p><p>@LOSS[20 mp]</p>",
+      "Alvo": "Especial",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Breath": {
+      "name": "Sopro",
+      "source": "FUCR310",
+      "summary": "",
+      "description": "<p>O alvo sofre <strong>【RA + 10】</strong> (<strong>escolha tipo</strong>) de dano.</p><hr /><p>@LOSS[5 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Curse": {
+      "name": "Maldição",
+      "source": "FUCR310",
+      "summary": "",
+      "description": "<p>O alvo sofre (<strong>escolha um: atordoado, abalado, lento, fraco</strong>).</p><hr /><p>@EFFECT[dazed] @EFFECT[shaken] @EFFECT[slow] @EFFECT[weak]</p><p>@LOSS[5 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Curse XL": {
+      "name": "Maldição XL",
+      "source": "FUCR310",
+      "summary": "",
+      "description": "<p>O alvo sofre (<strong>escolha dois: atordoado, abalado, lento, fraco</strong>).</p><hr /><p>@EFFECT[dazed] @EFFECT[shaken] @EFFECT[slow] @EFFECT[weak]</p><p>@LOSS[10 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Cursed Breath": {
+      "name": "Sopro Amaldiçoado",
+      "source": "FUCR310",
+      "summary": "",
+      "description": "<p>O alvo sofre <strong>【RA + 15】</strong> <strong>(escolha tipo)</strong> de dano e sofre <strong>(escolha um: atordoado, abalado, lento, fraco)</strong>.</p><hr /><p>@EFFECT[dazed] @EFFECT[shaken] @EFFECT[slow] @EFFECT[weak]</p><p>@LOSS[10 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Devastation": {
+      "name": "Devastação",
+      "source": "FUCR310",
+      "summary": "",
+      "description": "<p>Escolha qualquer número de criaturas que você possa ver: cada uma delas sofre <strong>RA0 </strong>+ 30 <strong>(escolha tipo) </strong>de dano. Você só pode conjurar esse Feitiço <strong>uma vez por turno</strong>. Este Feitiço deve ser concedido apenas a criaturass de classificação <strong> campeão</strong>e <strong>elite </strong><strong>level 30 or higher</strong>, e tais criaturas só podem conjurar este Feitiço durante seu <strong>último turno na rodada</strong>.</p><hr /><p>@LOSS[30 mp]</p>",
+      "Alvo": "Especial",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Lick Wounds": {
+      "name": "Lamber Feridas",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>Você recupera @GAIN[20 hp] Pontos de Vida. Esse valor aumenta para @GAIN[30 hp] Ponto de Vida se você estiver no <strong>nível 20 ou maior</strong>, para @GAIN[40 hp] Ponto de Vida se você estiver no <strong>nível 40</strong> ou maior, ou para @GAIN[50 hp] Ponto de Vida se você estiver no <strong>nível 60</strong> ou maior.</p><hr /><p>@LOSS[5 mp]</p>",
+      "Alvo": "Você mesmo",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Life Theft": {
+      "name": "Roubo de Vida",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>O alvo sofre <strong>RA + 15</strong> (<strong>escolha tipo</strong>) de dano. Em seguida, você recupera uma quantidade de Pontos de Vida (PV) igual à metade da perda de PV que eles sofreram.</p><hr /><p>@LOSS[10 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "PNJ"
+    },
+    "Mind Theft": {
+      "name": "Roubo de Mente",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>O alvo sofre <strong>RA + 15</strong> <strong>(escolha tipo)</strong> damage.Em seguida, você recupera uma quantidade de Pontos de Mente igual à metade dos Pontos de Vida que eles perderam.</p><hr /><p>@LOSS[10 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "NPC"
+    },
+    "Poison": {
+      "name": "Veneno",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>Cada Alvo atingido por este Feitiço sofre @EFFECT[poisoned].</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> Alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> Alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> Alvos.</p>",
+      "Alvo": "Up to three creatures",
+      "opportunity": "",
+      "class": "NPC"
+    },
+    "Quicken": {
+      "name": "Acelerar",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>O Alvo pode imediatamente realizar um <strong>ataque gratuito</strong> com uma arma que tenha equipada (ou com um <strong>ataque básico</strong>, se o Alvo for um PNJ).</p><hr /><p>@LOSS[20 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "NPC"
+    },
+    "Rage": {
+      "name": "Fúria",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>Cada Alvo atingido por esse Feitiço sofre @EFFECT[enraged].</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> Alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> Alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> Alvos.</p>",
+      "Alvo": "Up to three creatures",
+      "opportunity": "",
+      "class": "NPC"
+    },
+    "Shell": {
+      "name": "Concha",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>Até esse Feitiço terminar, você ganha resistência à todo dano <strong>físico</strong>.</p><hr /><p>@EFFECT[eyJuYW1lIjoiU2hlbGwiLCJjaGFuZ2VzIjpbeyJrZXkiOiJzeXN0ZW0uYWZmaW5pdGllcy5waHlzaWNhbCIsIm1vZGUiOjAsInZhbHVlIjoidXBncmFkZSJ9XSwiaWNvbiI6Imljb25zL21hZ2ljL2RlZmVuc2l2ZS9iYXJyaWVyLXNoaWVsZC1kb21lLXBpbmsud2VicCJ9]</p><p>@LOSS[10 mp]</p>",
+      "Alvo": "Self",
+      "opportunity": "",
+      "class": "NPC"
+    },
+    "War Cry": {
+      "name": "Grito de Guerra",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>Até esse Feitiço terminar, cada Alvo ganha +1 de bônus em testes de precisão</p><hr /><p>@EFFECT[eyJuYW1lIjoiV2FyIENyeSIsImNoYW5nZXMiOlt7ImtleSI6InN5c3RlbS5ib251c2VzLmFjY3VyYWN5LmFjY3VyYWN5Q2hlY2siLCJtb2RlIjoyLCJ2YWx1ZSI6MX1dLCJpY29uIjoiaWNvbnMvc2tpbGxzL3dvdW5kcy9pbmp1cnktZmFjZS1pbXBhY3Qtb3JhbmdlLndlYnAifQ==]</p><p>@LOSS[10 mp] para <strong>um</strong> Alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> Alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> Alvos.</p>",
+      "Alvo": "Até três criaturas",
+      "opportunity": "",
+      "class": "NPC"
+    },
+    "Weaken": {
+      "name": "Enfraquecer",
+      "source": "FUCR311",
+      "summary": "",
+      "description": "<p>Até esse Feitiço terminar, o alvo sofre 5 pontos de dano extras de todas as fontes que causem dano de tipo <strong>(escolha tipo)</strong>.</p><hr /><p>@LOSS[10 mp]</p>",
+      "Alvo": "Uma criatura",
+      "opportunity": "",
+      "class": "NPC"
+    }
+  }
+}

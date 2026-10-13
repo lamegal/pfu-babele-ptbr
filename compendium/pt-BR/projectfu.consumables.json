@@ -1,0 +1,146 @@
+{
+  "label": "Consumíveis",
+  "mapping": {
+    "source": "system.source.value",
+    "summary": "system.summary.value",
+    "description": "system.description",
+    "quality": "system.quality.value",
+    "folder": "system.folders"
+  },
+  "folders": {
+    "Alchemy": "Alquimia",
+    "Infusion": "Infusão",
+    "Items": "Itens",
+    "Magicannon": "Magicanhão",
+    "Magisphere": "Magiesfera",
+    "Tinkerer Only": "Apenas Inventor"
+  },
+  "entries": {
+    "00h8sKH3ktIFF5ei": {
+      "name": "Fragmento Elemental",
+      "source": "FUCR104",
+      "summary": "Uma criatura sofre 10 de dano de um tipo à sua escolha (10 Ar, 10 Raio, 10 Terra, 10 Fogo ou 10 Gelo).",
+      "description": "<p>Por @LOSS[2 ip], uma criatura sofre 10 de dano de um tipo à sua escolha ( @DMG[10 air], @DMG[10 bolt], @DMG[10 earth], @DMG[10 fire], or @DMG[10 ice] ).</p>"
+    },
+    "7dUU12f8IHa2tESo": {
+      "name": "Magiesfera (Superior)",
+      "source": "FUCR215",
+      "summary": "",
+      "description": "<h5>Pré-Requisito: Benefícios Superiores em @UUID[Compendium.projectfu.skills.Item.EmwWSYlFjlUSGPLL]{Gadget- Magitech}</h5><p>Por <strong>@LOSS[2 ip]</strong>, crie e use um de seus protótipos de magiesfera, replicando os efeitos de um feitiço.</p>"
+    },
+    "8SyblKrH5nuwR11f": {
+      "name": "Alquimia Básica",
+      "source": "FUCR212",
+      "summary": "",
+      "description": "<h5>Pré-Requisito: Benefícios Básicos em @UUID[Compendium.projectfu.skills.Item.SsR6UJXT65Q1qNO2]{Gadget - Alchemy}</h5><p>Por <strong>@LOSS[3 ip]</strong>, role <strong>dois d20s</strong> e escolha um resultado para <strong>alvo </strong>e outro para <strong>efeito</strong>.</p>"
+    },
+    "AbazTRyaMTW4ouhx": {
+      "name": "Magicanhão (Item)",
+      "source": "FUCR215",
+      "summary": "Cria uma arma de fogo que cause dano de Ar, Raio, Terra, Fogo, Gelo ou Físico.",
+      "description": "<h5>Pré-Requisito: Benefícios Avançados em @UUID[Compendium.projectfu.skills.Item.EmwWSYlFjlUSGPLL]{Gadget- Magitech}</h5><p>Por <strong>@LOSS[3 ip]</strong> cria uma arma de fogo que causa dano de <strong>ar</strong>, <strong>raio</strong>, <strong>terra</strong>, <strong>fogo</strong>, <strong>gelo</strong>, OU <strong>físico </strong>damage. Arraste e solte o que você criar na sua ficha de personagem.</p><p><strong>@UUID[Compendium.projectfu.consumables.Item.EGvZsEWEhaTqoCgG]{Magicanhão (Ar)}</strong></p><p><strong>@UUID[Compendium.projectfu.consumables.Item.uuKKqm81klCOiDjO]{Magicanhão (Raio)}</strong></p><p><strong>@UUID[Compendium.projectfu.consumables.Item.sREYRTy6TfK8fe53]{Magicanhão (Terra)}</strong></p><p><strong>@UUID[Compendium.projectfu.consumables.Item.jHbcjw8RW9Ywesyu]{Magicanhão (Fogo)}</strong></p><p><strong>@UUID[Compendium.projectfu.consumables.Item.eVOnHgRLTnL695cP]{Magicanhão (Gelo)}</strong></p><p><strong>@UUID[Compendium.projectfu.consumables.Item.MJoIwfTvo0FHcDqL]{Magicanhão (Físico)}</strong></p>"
+    },
+    "EGvZsEWEhaTqoCgG": {
+      "name": "Magicanhão (Ar)",
+      "source": "FUCR215",
+      "summary": "Uma arma de fogo tecnomágica que causa dano de Ar.",
+      "description": "<p>Uma arma de fogo tecnomágica que causa dano de <strong>ar</strong>@ICON[air].</p>",
+      "quality": "Sem Qualidade"
+    },
+    "EinStehJUI9KA3ng": {
+      "name": "Infusão: Avançada",
+      "source": "FUCR214",
+      "summary": "Por 2 PI, o ataque causa 5 de dano extra e seu dano se torna: Ar, Luz, Terra ou Trevas.",
+      "description": "<h5>Pré-Requisito: Benefícios Avançados em @UUID[Compendium.projectfu.skills.Item.1tfYFkiXLuTOUmre]{Gadget - Infusion}</h5><p>Por <strong>@LOSS[2 ip]</strong> o ataque causa 5 de dano extra e seu dano se torna: <strong>Ar</strong>, <strong>Luz</strong>, <strong>Terra</strong> ou <strong>Trevas</strong>.</p>"
+    },
+    "IRrmsG0dovKFMRR5": {
+      "name": "Infusão: Vampiro (Superior)",
+      "source": "FUCR214",
+      "summary": "",
+      "description": "<h5>Pré-Requisito: Benefícios Superiores em @UUID[Compendium.projectfu.skills.Item.1tfYFkiXLuTOUmre]{Gadget - Infusion}</h5><p>Por <strong>@LOSS[2 ip]</strong> escolha uma opção: você recupera uma quantidade de PV igual à metade da perda de PV sofrida pelo alvo do ataque; <strong>ou</strong> você recupera uma quantidade de PM igual à metade da perda de PV sofrida pelo alvo do ataque.</p><p>Esta infusão só pode ser usada se o ataque tiver como alvo uma única criatura.</p>"
+    },
+    "MJoIwfTvo0FHcDqL": {
+      "name": "Magicanhão (Físico)",
+      "source": "FUCR215",
+      "summary": "Uma arma de fogo tecnomágica que causa dano físico.",
+      "description": "<p>Uma arma de fogo tecnomágica que causa dano <strong>físico</strong> @ICON[physical].</p>",
+      "quality": "Sem Qualidade"
+    },
+    "QYyuig5iy5mMN9F8": {
+      "name": "Barraca Mágica",
+      "source": "FUCR104",
+      "summary": "Essa barraca permite que todo o grupo descanse na natureza e no mar.",
+      "description": "<p>Por @LOSS[4 ip], isso permite que todo o grupo <strong>descanse</strong> na natureza e no mar.</p>"
+    },
+    "VXWexBALs5Uysi2k": {
+      "name": "Infusão: Básica",
+      "source": "FUCR114",
+      "summary": "Por 2 PI, o ataque causa 5 de dano extra e seu dano se torna: Gelo, Fogo ou Raio.",
+      "description": "<h5>Pré-Requisito: Benefícios Básicos em @UUID[Compendium.projectfu.skills.Item.1tfYFkiXLuTOUmre]{Gadget - Infusion}</h5><p>Por <strong>@LOSS[2 ip]</strong> o ataque causa 5 de dano extra e seu dano se torna: <strong>Gelo</strong>, <strong>Fogo</strong> ou <strong>Raio</strong>.</p>"
+    },
+    "WfF0Znw0J3gccA5g": {
+      "name": "Alquimia Avançada",
+      "source": "FUCR212",
+      "summary": "",
+      "description": "<h5>Pré-Requisito: Benefícios Avançados em  @UUID[Compendium.projectfu.skills.Item.SsR6UJXT65Q1qNO2]{Gadget - Alchemy}</h5><p>Por <strong>@LOSS[4 ip]</strong> , role <strong>três d20s</strong> e escolha um resultado para <strong>alvo </strong>e outro para  <strong>efeito</strong>.</p>"
+    },
+    "eVOnHgRLTnL695cP": {
+      "name": "Magicanhão (Gelo)",
+      "source": "FUCR215",
+      "summary": "Uma arma de fogo tecnomágica que causa dano de Gelo.",
+      "description": "<p>Uma arma de fogo tecnomágica que causa dano de <strong>gelo</strong> @ICON[ice].</p>",
+      "quality": "Sem Qualidade"
+    },
+    "fsP24Whi7SVZ79R3": {
+      "name": "Alquimia Superior",
+      "source": "FUCR212",
+      "summary": "",
+      "description": "<h5>Pré-Requisito: Benefícios Superiores em @UUID[Compendium.projectfu.skills.Item.SsR6UJXT65Q1qNO2]{Gadget - Alchemy}</h5><p>Por <strong>@LOSS[5 ip]</strong> role <strong>quatro d20s</strong> e escolha um resultado para um <strong>alvo</strong> e um para <strong>efeito</strong>.</p>"
+    },
+    "iLidslBpjoLfrsT9": {
+      "name": "Remédio",
+      "source": "FUCR104",
+      "summary": "Uma criatura recupera 50 PV.",
+      "description": "<p>Por @LOSS[3 ip] uma criatura recupera @HEAL[50 hp].</p>"
+    },
+    "jHbcjw8RW9Ywesyu": {
+      "name": "Magicanhão (Fogo)",
+      "source": "FUCR215",
+      "summary": "Uma arma de fogo tecnomágica que causa dano de Fogo.",
+      "description": "<p>Uma arma de fogo tecnomágica que causa dano de <strong>fogo</strong> @ICON[fire].</p>",
+      "quality": "Sem Qualidade"
+    },
+    "l9v6v93YjT26B1sT": {
+      "name": "Infusão: Peçonha (Superior)",
+      "source": "FUCR214",
+      "summary": "",
+      "description": "<h5>Pré-Requisito: Benefícios Superiores em @UUID[Compendium.projectfu.skills.Item.1tfYFkiXLuTOUmre]{Gadget - Infusion}</h5><p>Por <strong>@LOSS[2 ip]</strong> o ataque causa 5 de dano extra, seu dano se torna <strong>Veneno</strong>, e cada criatura atingida pelo ataque fica <strong>Envenenada</strong>.</p>"
+    },
+    "mZPZqpxSMxzpQ8uX": {
+      "name": "Tônico",
+      "source": "FUCR104",
+      "summary": "Uma criatura se recupera de uma única condição negativa.",
+      "description": "<p>Por @LOSS[2 ip] uma criatura se recupera de uma única condição negativa.</p>"
+    },
+    "mn3F6qOfdVYM405v": {
+      "name": "Elixir",
+      "source": "FUCR104",
+      "summary": "Uma criatura recupera 50 PM.",
+      "description": "<p>Por @LOSS[3 ip] uma criatura recupera @HEAL[50 mp].</p>"
+    },
+    "sREYRTy6TfK8fe53": {
+      "name": "Magicanhão (Terra)",
+      "source": "FUCR215",
+      "summary": "Uma arma de fogo tecnomágica que causa dano de Terra.",
+      "description": "<p>Uma arma de fogo tecnomágica que causa dano de <strong>terra </strong>@ICON[earth].</p>",
+      "quality": "Sem Qualidade"
+    },
+    "uuKKqm81klCOiDjO": {
+      "name": "Magicanhão (Raio)",
+      "source": "FUCR215",
+      "summary": "Uma arma de fogo tecnomágica que causa dano de Raio.",
+      "description": "<p>Uma arma de fogo tecnomágica que causa dano de <strong>raio</strong> @ICON[bolt].</p>",
+      "quality": "Sem Qualidade"
+    }
+  }
+}

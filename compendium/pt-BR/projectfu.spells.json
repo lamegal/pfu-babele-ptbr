@@ -1,0 +1,421 @@
+{
+  "label": "Feitiços",
+  "mapping": {
+    "source": "system.source.value",
+    "summary": "system.summary.value",
+    "description": "system.description",
+    "target_description": "system.target.value",
+    "opportunity": "system.opportunity",
+    "class": "system.class.value",
+    "folder": "system.folders"
+  },
+  "folders": {
+    "Effects": "Effects",
+    "Elementalista": "Elementalista",
+    "Entropista": "Entropista",
+    "Espiritualista": "Espiritualista"
+  },
+  "entries": {
+    "300SqWOqTrc7Qb3L": {
+      "name": "Drenar Espírito",
+      "summary": "",
+      "description": "<p>Você consome a psique de uma criatura. O alvo perde <strong>【RA + 15】</strong> Pontos de Mente. Em seguida, você recupera uma quantidade de Pontos de Mente igual à metade da perda de Pontos de Mente que ele sofreu (se a perda tiver sido reduzida a 0 de alguma forma, você não recupera nada).</p><hr /><p>@LOSS[5 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR192"
+    },
+    "5CeFT4U2ktbH19nY": {
+      "name": "Iceberg",
+      "summary": "",
+      "description": "<p>Um pilar de magia de gelo envolve seu inimigo, fazendo a temperatura do corpo dele cair subitamente a um nível crítico. O alvo sofre <strong>【RA + 25】 de dano de gelo</strong>.</p><p>O dano causado por este feitiço <strong>ignora Resistências</strong>.</p><hr /><p>@LOSS[20 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR188"
+    },
+    "6QG5ZZgRs4xnxlVl": {
+      "name": "Dissipar",
+      "summary": "",
+      "description": "<p>Você libera uma onda de energia negativa e dissipa toda a magia de uma criatura. Se o alvo estiver sob o efeito de um ou mais feitiços com <strong>duração</strong> de Cena, ele deixa de ser afetado por todos esses feitiços.</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR192"
+    },
+    "74xXBzLlG5C0hTf9": {
+      "name": "Arma Espiritual",
+      "summary": "",
+      "description": "<p>Você imbui uma arma com a energia purificadora do seu espírito. Até este feitiço terminar, todo dano causado pela arma passa a ser do tipo <strong>luz</strong>. Se você tiver essa arma equipada ao conjurar este feitiço, poderá realizar um <strong>ataque livre</strong> com ela como parte da mesma ação.</p><p>Este feitiço só pode ser conjurado em uma arma equipada por uma criatura disposta.</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Uma arma equipada",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR209"
+    },
+    "7Lt7jZqWTtyWXzYR": {
+      "name": "Efeito: Adivinhação"
+    },
+    "87su2PuI6rSMblmN": {
+      "name": "Efeito: Piedade"
+    },
+    "9ENpDMvIOH9FJAka": {
+      "name": "Torpor",
+      "summary": "",
+      "description": "<p>Você sufoca a energia da alma que flui pelos corpos dos adversários, dificultando seus movimentos. <br />Escolha @EFFECT[slow] ou @EFFECT[weak]: cada alvo atingido é afligido pela condição escolhida.</p><hr /><p>@LOSS[5 mp] para <strong>um</strong> alvo.</p><p>@LOSS[10 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[15 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR209"
+    },
+    "AAsEhxIBxlig3hRk": {
+      "name": "Adivinhação",
+      "summary": "",
+      "description": "<p>Você vislumbra brevemente o futuro. Até este feitiço terminar, após uma criatura que você possa ver realizar um Teste, se não tiver sido uma <strong>falha crítica</strong> nem um <strong>sucesso crítico</strong>, você pode forçar essa criatura a rolar novamente ambos os dados. Assim que você tiver forçado <strong>duas</strong> rerrolagens dessa maneira, este feitiço termina.</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Pessoal",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR192"
+    },
+    "AIqyQ1m2hpX27rsd": {
+      "name": "Arma Elemental",
+      "summary": "",
+      "description": "<p>Você imbui uma arma com energia elemental. Escolha um tipo de dano: <strong>ar</strong>, <strong>raio</strong>, <strong>terra</strong>, <strong>fogo</strong> ou <strong>gelo</strong>. Até este feitiço terminar, todo dano causado pela arma passa a ser do tipo escolhido. Se você tiver essa arma equipada ao conjurar este feitiço, poderá realizar um <strong>ataque livre</strong> com ela como parte da mesma ação.</p><p>Este feitiço só pode ser conjurado em uma arma equipada por uma criatura disposta.</p><hr><ul><li><p><strong>Alvos Recebem:</strong> @WEAPON[air bolt earth fire ice]{Arma Elemental}</p></li></ul>",
+      "target_description": "Uma arma",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR188"
+    },
+    "BfZqKbr38FBxLtmH": {
+      "name": "Vulcão",
+      "summary": "",
+      "description": "<h4>Habilidade Heróica Necessária: Vulcão</h4><p>Você canaliza a fúria do planeta em uma poderosa onda de fogo e magma. Escolha uma opção: uma criatura que você possa ver sofre @DMG[50 fire] de dano de fogo; <strong>ou</strong> você escolhe qualquer número de criaturas que possa ver, e cada uma delas sofre @DMG[30 fire] de dano de fogo. Esses valores aumentam em 5 se você for <strong>nível 20 ou superior</strong>, ou em 10 se você for <strong>nível 40 ou superior</strong>.</p><p>O dano causado por este feitiço <strong>ignora Resistências e Imunidades</strong>.</p><hr /><ul><li><p><strong>Alvo Perde:</strong> @DMG[50+&amp;step(0,5,10) fire]{50|55|60 fogo (único)}, ou @DMG[30+&amp;step(0,5,10) fire]{30|35|40 fogo (múltiplos)}</p></li></ul>",
+      "target_description": "Uma Criatura",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR241"
+    },
+    "DgEP4iSKWMcXHFkO": {
+      "name": "Ventus",
+      "summary": "",
+      "description": "<p>Você invoca o poder dos ventos contra seu inimigo. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de ar</strong>.</p><p><strong>Oportunidade:</strong> Cada alvo <strong>voador</strong> atingido por este feitiço é forçado a pousar imediatamente.</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "Cada alvo voador atingido por este feitiço é forçado a pousar imediatamente.",
+      "class": "Elementalista",
+      "source": "FUCR189"
+    },
+    "ERyYzi4cjxjAp7Xw": {
+      "name": "Golpe de Sobrevoo",
+      "summary": "",
+      "description": "<p>O vento carrega seus ataques pelo campo de batalha. Faça imediatamente um <strong>ataque livre</strong> com uma arma <strong>corpo-a-corpo</strong> equipada. Esse ataque também pode ter como alvo criaturas que só podem ser acertadas por ataques <strong>à distância</strong>.</p><p>Se você usou uma arma das categorias <strong>luta</strong> ou <strong>lança</strong> para fazer esse ataque, ele causa 5 pontos de dano adicionais.</p><p>Um alvo voador atingido por este ataque é imediatamente forçado a pousar.</p>",
+      "target_description": "Pessoal",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR189"
+    },
+    "GOEbYMBu3cGnszWt": {
+      "name": "[Feitiços do Elementalista]",
+      "summary": "",
+      "description": "<p>Feitiços marcados com ( @ICON[offensive] ) são feitiços ofensivos e exigem Testes de Magia!</p><table style=\"height:51px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:34px\"><td style=\"height:34px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.jyakaYH34Wp0AlVZ]{Manto Elemental}</td><td style=\"height:34px;border-width:1px\">5 × Alvo</td><td style=\"height:34px;border-width:1px\">Até três criaturas</td><td style=\"height:34px;border-width:1px\">Cena</td></tr></tbody></table><p>Você entrelaça energia mágica e protege os alvos da fúria dos elementos.<br />Escolha um tipo de dano: <strong>ar</strong>, <strong>raio</strong>, <strong>terra</strong>, <strong>fogo </strong>ou <strong>gelo</strong>. Até este feitiço terminar, cada alvo ganha Resistência contra o tipo de dano escolhido.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.AIqyQ1m2hpX27rsd]{Arma Elemental}</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma arma</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você imbuí uma arma com energia elemental. Escolha um tipo de dano: <strong>ar</strong>, <strong>raio</strong>, <strong>terra</strong>, <strong>fogo</strong> ou <strong>gelo</strong>. Até este feitiço terminar, todo dano causado pela arma se torna do tipo escolhido. Se você tiver essa arma equipada ao conjurar este feitiço, pode realizar um <strong>ataque livre</strong> com ela como parte da mesma ação.<br />Este feitiço só pode ser conjurado em uma arma equipada por uma criatura disposta.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6168%\"></col><col style=\"width:16.8213%\"></col><col style=\"width:16.8213%\"></col><col style=\"width:16.8213%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.z3MJucbao8SYheqG]{Clarão} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você canaliza um único raio de fogo contra seu inimigo, sua temperatura tão alta que atravessa a maioria das defesas. O alvo sofre <strong>【RA + 25】 de dano de fogo</strong>.<br />O dano causado por este feitiço ignora Resistências.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.YV1OL72oIzseoLbd]{Fulgur} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">10 × Alvo</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você tece eletricidade em uma onda de relâmpagos crepitantes. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de raio</strong>.<br /><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre <strong>atordoado</strong>.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.rJzSHOASX2ZXOx2u]{Glacies} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">10 × Alvo</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você recobre seus inimigos com uma espessa camada de gelo. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de gelo</strong>.<br /><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre <strong>lento</strong>.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.5CeFT4U2ktbH19nY]{Iceberg} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Um pilar de magia gélida envolve seu inimigo, reduzindo sua temperatura corporal a um nível crítico. O alvo sofre <strong>【RA + 25】 de dano de gelo</strong>.<br />O dano causado por este feitiço ignora Resistências.</p><table style=\"height:51px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:34px\"><td style=\"height:34px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.a9oEuIOkQQdmtw7k]{Ignis} @ICON[offensive]</td><td style=\"height:34px;border-width:1px\">10 × AlvoT</td><td style=\"height:34px;border-width:1px\">Até três criaturas</td><td style=\"height:34px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você desencadeia uma saraivada abrasadora contra seus inimigos, conjurando chamas do nada. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de fogo</strong>.<br /><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre <strong>abalado</strong>.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8588%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:17.3054%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:16.2162%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5793%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8588%\"><p>@UUID[Compendium.projectfu.spells.Item.ERyYzi4cjxjAp7Xw]{Golpe de Sobrevoo}</p></td><td style=\"height:17px;border-width:1px;width:17.3054%\"><p>10</p></td><td style=\"height:17px;border-width:1px;width:16.2162%\"><p>Você</p></td><td style=\"height:17px;border-width:1px;width:16.5793%\"><p>Instantânea</p></td></tr></tbody></table><p>O vento carrega seus golpes pelo campo de batalha. Você pode imediatamente realizar um <strong>ataque livre</strong> com uma arma <strong>corpo a corpo</strong> equipada. Esse ataque pode ter como alvo criaturas que normalmente só poderiam ser atingidas por <strong>ataques à distância</strong>.<br />Se você usou uma arma da Categoria <strong>briga</strong> ou <strong>lança</strong> para esse ataque, ele causa 5 de dano extra.<br />Se atingir um alvo voador com esse ataque, você pode forçá-lo a pousar imediatamente.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.HBpuuefQTab6pE7R]{Terra} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">10 × Alvo</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Torcidas de rochas pontiagudas irrompem do chão sob seus inimigos, se fechando ao redor deles.<br />Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de terra</strong>. Este feitiço não pode ter como alvo criaturas que estejam voando, flutuando, caindo ou de outra forma no ar.<br /><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço realiza uma ação a menos em seu próximo turno (até o mínimo de 0 ações).</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.I4DfvMXCmGMkuXKB]{Raio} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você envia um raio contra seu inimigo. O alvo sofre <strong>【RA + 25】 de dano de raio</strong>.<br />O dano causado por este feitiço ignora Resistências.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>@UUID[Compendium.projectfu.spells.Item.DgEP4iSKWMcXHFkO]{Ventus} @ICON[offensive]</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10 × Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Até três criaturas</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Instantânea</p></td></tr></tbody></table><p>Você invoca o poder dos ventos contra seu inimigo. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de ar</strong>.<br /><strong>Oportunidade:</strong> Cada alvo <strong>voador</strong> atingido por este feitiço é forçado a pousar imediatamente.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>@UUID[Compendium.projectfu.spells.Item.e8zOkUsnSVLHBFLZ]{Vórtice}</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Você</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Cena</p></td></tr></tbody></table><p>Uma rajada rugidora envolve você, afastando flechas e projéteis. Até este feitiço terminar, você recebe +2 de bônus na sua Defesa contra <strong>ataques à distância</strong>.</p>",
+      "opportunity": "",
+      "source": "FUCR188"
+    },
+    "HBpuuefQTab6pE7R": {
+      "name": "Terra",
+      "summary": "",
+      "description": "<p>Espiras de rocha pontiaguda irrompem do chão sob seus inimigos, fechando-se ao redor deles. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de terra</strong>. Este feitiço não pode ter como alvo criaturas que estejam voando, flutuando, caindo ou de outra forma no ar.</p><p><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço realiza uma ação a menos em seu próximo turno (até o mínimo de 0 ações).</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "Cada alvo atingido por este feitiço realiza uma ação a menos em seu próximo turno (até o mínimo de 0 ações).",
+      "class": "Elementalista",
+      "source": "FUCR189"
+    },
+    "HCknXFHu7q0bJ2Cg": {
+      "name": "Drenar Vigor",
+      "summary": "",
+      "description": "<p>Você rouba a força vital de outra criatura. O alvo sofre <strong>【RA + 15】 de dano de trevas</strong>. Em seguida, você recupera uma quantidade de Pontos de Vida igual à metade da perda de Pontos de Vida que ele sofreu (se a perda tiver sido reduzida a 0 de alguma forma, você não recupera nada).</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR192"
+    },
+    "I4DfvMXCmGMkuXKB": {
+      "name": "Raio",
+      "summary": "",
+      "description": "<p>Você envia um raio contra seu inimigo. O alvo sofre <strong>【RA + 25】 de dano de raio</strong>.</p><p>O dano causado por este feitiço <strong>ignora Resistências</strong>.</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR189"
+    },
+    "JTyMViMTOUrc7bms": {
+      "name": "Alucinação",
+      "summary": "",
+      "description": "<p>Você altera os sentidos de seus inimigos, fazendo-os experimentar alucinações bizarras ou assustadoras. <br />Escolha @EFFECT[dazed] ou @EFFECT[shaken]: você impõe a condição escolhida a cada alvo atingido por este feitiço.</p><hr /><p>@LOSS[5 mp] para <strong>um</strong> alvo.</p><p>@LOSS[10 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[15 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR208"
+    },
+    "KXnPac5GBt8hJ5cj": {
+      "name": "Pedregulho",
+      "summary": "",
+      "description": "<p>Você invoca um bloco colossal de pedra e o arremessa diretamente contra seu inimigo. Você causa <strong>【RA + 25】 dano de terra</strong> ao alvo; esse dano ignora Resistências.</p>",
+      "opportunity": "",
+      "class": "Elementalista"
+    },
+    "MWL6NbfZjFkcQ4oC": {
+      "name": "Parar",
+      "summary": "",
+      "description": "<p>Você prende um inimigo dentro de um círculo de tempo e espaço alterados. O alvo realizará uma ação a menos em seu próximo turno (até o mínimo de 0 ações).</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR193"
+    },
+    "NfVMYKMJ8Qp1DHJL": {
+      "name": "Despertar",
+      "summary": "",
+      "description": "<p>Você permite que uma criatura concentre sua energia vital para realizar o que antes não conseguia. Escolha um Atributo: <strong>Destreza</strong>, <strong>Astúcia</strong>, <strong>Vigor</strong> ou <strong>Vontade</strong>. Até este feitiço terminar, o alvo trata o Atributo escolhido como se fosse um dado de tamanho superior (até o máximo de <strong>d12</strong>).</p><hr /><p>@LOSS[20 mp] | @EFFECT[dex-up] @EFFECT[ins-up] @EFFECT[mig-up] @EFFECT[wlp-up]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR208"
+    },
+    "O8ZlgIEzCodMsadz": {
+      "name": "Efeito: Aceleração"
+    },
+    "P33D2g4z1WlN9o6a": {
+      "name": "Apostar",
+      "summary": "",
+      "description": "<p>Você invoca um vórtice de energia caótica. Role seu dado atual de <strong>Vontade</strong> uma vez para cada 10 Pontos de Mente gastos ao conjurar este feitiço, então mantenha o dado <strong>único</strong> que preferir: o número nesse dado determina os efeitos deste feitiço.</p><table style=\"width:94.1085%;height:85px\" border=\"1\"><colgroup><col style=\"width:8.41584%\"></col><col style=\"width:91.5842%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"text-align:center;height:17px\"><strong>1</strong></td><td style=\"height:17px\"><span class=\"fontstyle0\"> Você perde metade dos seus Pontos de Vida atuais e metade dos seus Pontos de Mente atuais.</span> </td></tr><tr style=\"height:17px\"><td style=\"text-align:center;height:17px\"><strong>2-3</strong></td><td style=\"height:17px\"> <span class=\"fontstyle0\">Cada criatura presente na cena, incluindo você, sofre </span><span class=\"fontstyle2\"><strong>envenenado</strong></span><span class=\"fontstyle0\">.</span> </td></tr><tr style=\"height:17px\"><td style=\"text-align:center;height:17px\"><strong>4-6</strong></td><td style=\"height:17px\"> <span class=\"fontstyle0\">Cada criatura presente na cena, incluindo você, sofre </span><span class=\"fontstyle2\"><strong>lento</strong></span><span class=\"fontstyle0\">.</span> </td></tr><tr style=\"height:17px\"><td style=\"text-align:center;height:17px\"><strong>7-8</strong></td><td style=\"height:17px\"> <span class=\"fontstyle0\">Escolha até três criaturas que você possa ver: cada uma delas recupera 50 Pontos de Vida e também se recupera de todas as condições.</span> </td></tr><tr style=\"height:17px\"><td style=\"text-align:center;height:17px\"><strong>9+</strong></td><td style=\"height:17px\"><p> <span class=\"fontstyle0\">Escolha qualquer número de criaturas que você possa ver: cada uma delas sofre 30 de dano. O tipo de dano é determinado aleatoriamente rolando um </span><span class=\"fontstyle2\"><strong>d6</strong></span><span class=\"fontstyle0\">:</span></p><p style=\"text-align:center\"><span class=\"fontstyle0\"><strong>1. </strong></span><span class=\"fontstyle2\"><strong>ar</strong></span><span class=\"fontstyle0\"><strong> 2. </strong></span><span class=\"fontstyle2\"><strong>raio</strong></span><span class=\"fontstyle0\"><strong> 3. </strong></span><span class=\"fontstyle2\"><strong>trevas</strong></span><span class=\"fontstyle0\"><strong> 4. </strong></span><span class=\"fontstyle2\"><strong>terra</strong></span><span class=\"fontstyle0\"><strong> 5. </strong></span><span class=\"fontstyle2\"><strong>fogo</strong></span><span class=\"fontstyle0\"><strong> 6. </strong></span><span class=\"fontstyle2\"><strong>veneno</strong></span> </p></td></tr></tbody></table><hr /><p>@LOSS[10 mp] para rolar <strong>um</strong> dado.</p><p>@LOSS[20 mp] para rolar <strong>dois</strong> dados e manter <strong>um</strong>.</p>",
+      "target_description": "Especial",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR193"
+    },
+    "S5jyPShQHxqZdKZB": {
+      "name": "Arma das Trevas",
+      "summary": "",
+      "description": "<p>Você imbui uma arma com energia sombria. Até este feitiço terminar, todo dano causado pela arma passa a ser do tipo <strong>trevas</strong>. Se você tiver essa arma equipada ao conjurar este feitiço, poderá realizar um <strong>ataque livre</strong> com ela como parte da mesma ação. Este feitiço só pode ser conjurado em uma arma equipada por uma criatura disposta.</p><hr /><p><strong>@LOSS[10 mp]</strong></p>",
+      "target_description": "Uma arma equipada",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR192"
+    },
+    "Vem0KAbARyK1FtPk": {
+      "name": "Cometa",
+      "summary": "",
+      "description": "<h4>Habilidade Heróica Necessária: Cometa</h4><p>Você rasga um grande portal para o Cosmos, invocando destroços astrais do vazio aberto. Escolha uma opção: uma criatura que você possa ver sofre @DMG[60 untyped] de dano; ou você escolhe qualquer número de criaturas que possa ver, e cada uma delas sofre @DMG[40 untyped] de dano. Esses valores aumentam em 5 se você for <strong>nível 20 ou superior</strong>, ou em 10 se você for <strong>nível 40 ou superior</strong>. O dano causado por este feitiço não possui tipo (portanto não é afetado por Afinidades de dano).</p><hr /><ul><li><p><strong>Alvo Perde:</strong> @DMG[60+&amp;step(0,5,10) untyped]{60|65|70 sem tipo (único)}, ou @DMG[40+&amp;step(0,5,10) untyped]{40|45|50 sem tipo (múltiplos)}</p></li></ul>",
+      "target_description": "Qualquer criatura que possa ver",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR235"
+    },
+    "W2jMFJBOausmpSOY": {
+      "name": "Soul Shroud",
+      "summary": "",
+      "description": "<p>You weave energy to safeguard the targets. Choose a damage type: <strong>dark</strong>, <strong>light</strong>, or <strong>poison</strong>. Until this spell ends, each target gains Resistance to the chosen damage type.</p><hr /><ul><li><p><strong>Target Receives: </strong>@EFFECT[Compendium.projectfu.actor-effects.Item.fBbLvII5LUEqInQQ]{Dark Resistance}, @EFFECT[Compendium.projectfu.actor-effects.Item.Xab6AwcRhoxVhygu]{Light Resistance}, <strong>or</strong> @EFFECT[Compendium.projectfu.actor-effects.Item.3xPA7x9S3fggYHkX]{Poison Resistance}</p></li></ul>",
+      "opportunity": "",
+      "class": "Spiritist"
+    },
+    "W9ZYH88gvlcg7atp": {
+      "name": "[Feitiços do Entropista]",
+      "summary": "",
+      "description": "<p>Feitiços marcados com ( @ICON[offensive] <strong>)</strong> são feitiços ofensivos e exigem Testes de Magia!</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.odCKj31VovzmcEUw]{Aceleração}</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você dobra o tecido do tempo. Até este feitiço terminar, o alvo ganha a habilidade de realizar uma ação adicional em cada um de seus turnos. Uma vez que o alvo tenha realizado um total de duas ações adicionais concedidas por este feitiço, o feitiço termina.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.ztNmooCW5dwZqwPx]{Anomalia} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você altera a própria natureza do seu alvo. Até este feitiço terminar, se o alvo sofreria dano de um tipo que ele Absorve ou é Imune, ele é tratado como se fosse Vulnerável a esse tipo de dano. Uma vez que isso ocorra, o feitiço termina.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.S5jyPShQHxqZdKZB]{Arma Sombria}</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma arma equipada</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você imbuí uma arma com energia sombria. Até este feitiço terminar, todo dano causado pela arma se torna do tipo <strong>sombras</strong>. Se você tiver essa arma equipada ao conjurar este feitiço, poderá realizar um <strong>ataque livre</strong> com ela como parte da mesma ação. Este feitiço só pode ser lançado em uma arma equipada por uma criatura voluntária.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.6QG5ZZgRs4xnxlVl]{Dissipar}</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você libera uma onda de energia negativa e dissipa toda a magia de uma criatura. Se o alvo estiver sob efeito de um ou mais feitiços com <strong>duração</strong> de Cena, ele deixa de estar sob efeito de todos eles.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.AAsEhxIBxlig3hRk]{Adivinhação}</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Você</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você vislumbra brevemente o futuro. Até este feitiço terminar, após uma criatura que você pode ver realizar um Teste, se não for um <strong>desastre</strong> nem um <strong>sucesso crítico</strong>, você pode forçá-la a rolar ambos os dados novamente. Uma vez que você tenha forçado <strong>duas</strong> rerrolagens dessa forma, o feitiço termina.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.300SqWOqTrc7Qb3L]{Drenar Espírito} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">5</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você consome a psique de uma criatura. O alvo perde <strong>【RA + 15】</strong> PM. Então, você recupera uma quantidade de PM igual à metade da perda sofrida (se a perda foi reduzida a 0 de alguma forma, você não recupera nada).</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.HCknXFHu7q0bJ2Cg]{Drenar Vigor} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você rouba a força vital de outra criatura. O alvo sofre <strong>【RA + 15】 de dano de sombras</strong>. Então, você recupera uma quantidade de PV igual à metade da perda sofrida (se a perda foi reduzida a 0 de alguma forma, você não recupera nada).</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.P33D2g4z1WlN9o6a]{Aposta}</td><td style=\"height:17px;border-width:1px\">até 20</td><td style=\"height:17px;border-width:1px\">Especial</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você invoca um vórtice de energia caótica. Role seu dado atual de <strong>VON</strong> uma vez para cada 10 PM gastos ao conjurar este feitiço, depois mantenha o <strong>dado único</strong> de sua preferência: o número nele determina os efeitos do feitiço.</p><table style=\"width:100%;height:178px\" border=\"1\"><colgroup><col style=\"width:8.13238%\"></col><col style=\"width:91.8676%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px\"><strong>1</strong></td><td style=\"height:17px\">Você perde metade de seus PV atuais e metade de seus PM atuais.</td></tr><tr style=\"height:17px\"><td style=\"height:17px\"><strong>2-3</strong></td><td style=\"height:17px\">Cada criatura presente na cena, incluindo você, sofre <strong>envenenado</strong>.</td></tr><tr style=\"height:17px\"><td style=\"height:17px\"><strong>4-6</strong></td><td style=\"height:17px\">Cada criatura presente na cena, incluindo você, sofre <strong>lento</strong>.</td></tr><tr style=\"height:55px\"><td style=\"height:55px\"><strong>7-8</strong></td><td style=\"height:55px\"><p>Escolha até três criaturas que você possa ver: cada uma recupera 50 PV e</p><p>também se recupera de todos os efeitos de status.</p></td></tr><tr style=\"height:72px\"><td style=\"height:72px\"><strong>9+</strong></td><td style=\"height:72px\"><p>Escolha qualquer número de criaturas que você possa ver: cada uma sofre 30 de dano. O<br />tipo de dano é determinado aleatoriamente rolando 1d6:</p><ol><li style=\"list-style-type:none\"><p><strong>1. ar    2. raio    3. sombras    4. terra    5. fogo    6. veneno</strong></p></li></ol></td></tr></tbody></table><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.mPwO3kzv6N1P1kiD]{Espelho}</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você distorce as leis da magia. Até este feitiço terminar, se um feitiço ofensivo @ICON[offensive] for lançado sobre o alvo, a criatura que lançou esse feitiço ofensivo será afetada em seu lugar (quaisquer outros alvos permanecem como normal). Uma vez que isso ocorra, o feitiço termina.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.XJM910rLM6sj55Uf]{Ômega} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você invoca a perdição sobre seu inimigo, transformando força em fragilidade. O alvo perde uma quantidade de PV igual a <strong>【20 + metade do nível do alvo】</strong>.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.MWL6NbfZjFkcQ4oC]{Parar} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você prende um inimigo dentro de um círculo de tempo e espaço alterados. O alvo realizará uma ação a menos em seu próximo turno (até o mínimo de 0 ações).</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>@UUID[Compendium.projectfu.spells.Item.q0iHNjkDnWaQJgZN]{Umbra} @ICON[offensive]</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10 × Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Até três criaturas</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Instantânea</p></td></tr></tbody></table><p>Uma tempestade de energia sombria transforma a matéria em cinzas. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de sombras</strong>.<br /><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre <strong>fraco</strong>.</p>",
+      "opportunity": "",
+      "source": "FUCR192"
+    },
+    "XJM910rLM6sj55Uf": {
+      "name": "Omega",
+      "summary": "",
+      "description": "<p>Você invoca a perdição sobre seu inimigo, transformando força em fragilidade. O alvo perde uma quantidade de Pontos de Vida igual a <strong>【20 + metade do nível do alvo】</strong>.</p><hr /><p>@LOSS[20 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR193"
+    },
+    "YIxwINZ4z4p04H8n": {
+      "name": "Purificar",
+      "summary": "",
+      "description": "<p>Você fortalece e purifica a energia da alma que percorre seus aliados. Cada alvo se recupera de todas as condições.</p><hr /><p>@LOSS[5 mp] para <strong>um</strong> alvo.</p><p>@LOSS[10 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[15 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR208"
+    },
+    "YV1OL72oIzseoLbd": {
+      "name": "Fulgur",
+      "summary": "",
+      "description": "<p>Você entrelaça eletricidade em uma onda de relâmpagos crepitantes. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de raio</strong>.</p><p><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre @EFFECT[dazed].</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "Cada alvo atingido por este feitiço sofre atordoado.",
+      "class": "Elementalista",
+      "source": "FUCR188"
+    },
+    "ZxDpmAqbYQqDULxd": {
+      "name": "Reforçar",
+      "summary": "",
+      "description": "<p>Você protege os alvos de ataques que corromperiam seu corpo e espírito. Escolha entre <strong>atordoado</strong>, <strong>enfurecido</strong>, <strong>envenenado</strong>, <strong>abalado</strong>, <strong>lento</strong> ou <strong>fraco</strong>. Até este feitiço terminar, cada alvo se torna imune ao efeito de condição escolhido.</p><hr /><p>@LOSS[5 mp] para <strong>um</strong> alvo.</p><p>@LOSS[10 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[15 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR209"
+    },
+    "a9oEuIOkQQdmtw7k": {
+      "name": "Ignis",
+      "summary": "",
+      "description": "<p>Você desencadeia uma rajada abrasadora contra seus inimigos, conjurando chamas do nada. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de fogo</strong>.</p><p><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre <strong>@EFFECT[shaken]</strong>.</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "Cada alvo atingido por este feitiço sofre abalado.",
+      "class": "Elementalista",
+      "source": "FUCR189"
+    },
+    "c73bNM930l9ZUJZh": {
+      "name": "Lux",
+      "summary": "",
+      "description": "<p>Você foca sua energia interior em uma rajada de raios de alma ofuscantes. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】</strong> de <strong>dano de luz</strong>.</p><p><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre <strong>@EFFECT[dazed]</strong>.</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "Cada alvo atingido por este feitiço sofre atordoado.",
+      "class": "Espiritualista",
+      "source": "FUCR209"
+    },
+    "cyA5qMihPTXCsCyD": {
+      "name": "Efeito: Espelho"
+    },
+    "e8zOkUsnSVLHBFLZ": {
+      "name": "Vórtice",
+      "summary": "",
+      "description": "<p>Um vendaval furioso cerca você, soprando flechas e balas para longe. Enquanto este feitiço durar, você ganha +2 em Defesa contra ataques <strong>à distância</strong>.</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Pessoal",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR189"
+    },
+    "fIzsuP7ro97Xc8H0": {
+      "name": "[Feitiços do Espiritualista]",
+      "summary": "",
+      "description": "<p>Feitiços marcados com ( @ICON[offensive] ) são feitiços ofensivos e exigem Testes de Magia!</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.jd9jMsj2PNq99M64]{Aura}</td><td style=\"height:17px;border-width:1px\">5 × Alvo</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você projeta sua alma para fora do corpo e a direciona para cercar os alvos, protegendo-os da magia perigosa. Até este feitiço terminar, cada alvo pode tratar sua Defesa Mágica como sendo igual a 12 contra quaisquer efeitos que o tenham como alvo (eles ainda podem usar sua Defesa normal se for maior que 12).</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.NfVMYKMJ8Qp1DHJL]{Despertar}</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você permite que uma criatura foque sua energia vital em realizar o que antes não podia. Escolha um Atributo: <strong>DES</strong>, <strong>AST</strong>, <strong>VIG</strong> ou <strong>VON</strong>. Até este feitiço terminar, o alvo trata o Atributo escolhido como se fosse um dado de tamanho maior (até um máximo de <strong>d12</strong>).</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6168%\"></col><col style=\"width:16.8213%\"></col><col style=\"width:16.8213%\"></col><col style=\"width:16.8213%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.pGDJPfT1bc2vErY9]{Barreira}</td><td style=\"height:17px;border-width:1px\">5 × Alvo</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você projeta sua alma para fora do corpo e a tece em uma barreira para proteger os alvos de ataques. Até este feitiço terminar, cada alvo pode tratar sua Defesa como sendo igual a 12 contra quaisquer efeitos que o tenham como alvo (eles ainda podem usar sua Defesa normal se for maior que 12).</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.YIxwINZ4z4p04H8n]{Purificar}</td><td style=\"height:17px;border-width:1px\">5 × AlvoT</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você fortalece e purifica a energia da alma que flui por seus companheiros. Cada alvo se recupera de todos os efeitos de status.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.tUIUOqw8U9flVYFn]{Enfurecer} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">10</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você faz uma criatura perder qualquer traço de temperança e agir de forma impetuosa. O alvo sofre <strong>enfurecido</strong> e não pode realizar as ações <strong>Defender</strong> ou <strong>Feitiço</strong> em seu próximo turno.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.JTyMViMTOUrc7bms]{Alucinação} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">5 × Alvo</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você altera os sentidos de seus inimigos, fazendo-os experimentar alucinações bizarras ou assustadoras. Escolha <strong>confuso</strong> ou <strong>abalado</strong>: você impõe o efeito de status escolhido em cada alvo atingido por este feitiço.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8588%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:17.3054%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:16.2162%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5793%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8588%\"><p>@UUID[Compendium.projectfu.spells.Item.uQd6aE423mPv12Vc]{Curar}</p></td><td style=\"height:17px;border-width:1px;width:17.3054%\"><p>10 × Alvo</p></td><td style=\"height:17px;border-width:1px;width:16.2162%\"><p>Até três criaturas</p></td><td style=\"height:17px;border-width:1px;width:16.5793%\"><p>Instantânea</p></td></tr></tbody></table><p>Você revigora seus companheiros, aliviando sua dor e curando sua fadiga. Cada alvo recupera 40 PV. Esse valor aumenta para 50 PV se você for <strong>nível 20 ou maior</strong>, ou para 60 PV se você for <strong>nível 40 ou maior</strong>.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.c73bNM930l9ZUJZh]{Lux} @ICON[offensive]</td><td style=\"height:17px;border-width:1px\">10 × Alvo</td><td style=\"height:17px;border-width:1px\">Até três criaturas</td><td style=\"height:17px;border-width:1px\">Instantânea</td></tr></tbody></table><p>Você foca sua energia interior em uma rajada de raios de alma ofuscantes. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 luz</strong> de dano.<br /><strong>Oportunidade</strong>: Cada alvo atingido por este feitiço sofre <strong>confuso</strong>.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:49.6504%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col><col style=\"width:16.7832%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Feitiço</strong></td><td style=\"height:17px;border-width:1px\"><strong>PM</strong></td><td style=\"height:17px;border-width:1px\"><strong>Alvo</strong></td><td style=\"height:17px;border-width:1px\"><strong>Duração</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\">@UUID[Compendium.projectfu.spells.Item.puwGwI8mNZeDo7Il]{Misericórdia}</td><td style=\"height:17px;border-width:1px\">20</td><td style=\"height:17px;border-width:1px\">Uma criatura</td><td style=\"height:17px;border-width:1px\">Cena</td></tr></tbody></table><p>Você fortalece o coração de uma criatura contra sofrimento e desespero. Até este feitiço terminar, se o alvo fosse reduzido a 0 PV, ele permanece em pé com exatamente 1 PV. Assim que isso acontece, este feitiço termina.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8466%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5644%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:17.0245%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5644%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8466%\"><p>@UUID[Compendium.projectfu.spells.Item.ZxDpmAqbYQqDULxd]{Reforço}</p></td><td style=\"height:17px;border-width:1px;width:16.5644%\"><p>5 × Alvo</p></td><td style=\"height:17px;border-width:1px;width:17.0245%\"><p>Até três criaturas</p></td><td style=\"height:17px;border-width:1px;width:16.5644%\"><p>Cena</p></td></tr></tbody></table><p>Você protege os alvos de ataques que corromperiam seus corpos e espíritos. Escolha <strong>confuso</strong>, <strong>enfurecido</strong>, <strong>envenenado</strong>, <strong>abalado</strong>, <strong>lento</strong> ou <strong>fraco</strong>. Até este feitiço terminar, cada alvo torna-se imune ao efeito de status escolhido.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>@UUID[Compendium.projectfu.spells.Item.74xXBzLlG5C0hTf9]{Arma Espiritual}</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>10</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Uma arma equipada</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Cena</p></td></tr></tbody></table><p>Você imbui uma arma com a energia purificadora de seu espírito. Até este feitiço terminar, todo dano causado pela arma torna-se do tipo <strong>luz</strong>. Se você tiver essa arma equipada ao lançar este feitiço, pode realizar um <strong>ataque gratuito</strong> com ela como parte da mesma ação.<br />Este feitiço só pode ser lançado em uma arma equipada por uma criatura voluntária.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\"border=\"1\"><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p><strong>Feitiço</strong></p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p><strong>PM</strong></p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p><strong>Alvo</strong></p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p><strong>Duração</strong></p></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px;width:49.8404%\"><p>@UUID[Compendium.projectfu.spells.Item.9ENpDMvIOH9FJAka]{Torpor} @ICON[offensive]</p></td><td style=\"height:17px;border-width:1px;width:16.5417%\"><p>5 × AlvoT</p></td><td style=\"height:17px;border-width:1px;width:16.9691%\"><p>Até três criaturas</p></td><td style=\"height:17px;border-width:1px;width:16.6489%\"><p>Instantânea</p></td></tr></tbody></table><p>Você sufoca a energia da alma que percorre os corpos de seus inimigos, dificultando seus movimentos. Escolha <strong>lento</strong> ou <strong>fraco</strong>: você impõe o efeito de status escolhido em cada alvo atingido por este feitiço.</p>",
+      "opportunity": "",
+      "source": "FUCR208"
+    },
+    "jd9jMsj2PNq99M64": {
+      "name": "Aura",
+      "summary": "",
+      "description": "<p>Você projeta sua alma para fora do corpo e a direciona para cercar os alvos, protegendo-os de magias perigosas. Até este feitiço terminar, cada alvo pode tratar sua Defesa Mágica como sendo igual a 12 contra quaisquer efeitos que o tenham como alvo (eles ainda podem usar seu valor normal de Defesa se este for superior a 12).</p><hr /><p>@EFFECT[eyJuYW1lIjoiQXVyYSIsImljb24iOiJpY29ucy9tYWdpYy9kZWZlbnNpdmUvYmFycmllci1zaGllbGQtZG9tZS1kZWZsZWN0LWJsdWUud2VicCIsImNoYW5nZXMiOlt7ImtleSI6InN5c3RlbS5kZXJpdmVkLm1kZWYudmFsdWUiLCJtb2RlIjo0LCJ2YWx1ZSI6IjEyIn1dLCJkaXNhYmxlZCI6ZmFsc2UsImR1cmF0aW9uIjp7InN0YXJ0VGltZSI6MCwic2Vjb25kcyI6bnVsbCwiY29tYmF0IjpudWxsLCJyb3VuZHMiOm51bGwsInR1cm5zIjpudWxsLCJzdGFydFJvdW5kIjpudWxsLCJzdGFydFR1cm4iOm51bGx9LCJkZXNjcmlwdGlvbiI6IjxwPjxzcGFuIHN0eWxlPVwiZm9udC1mYW1pbHk6ICdQVCBTYW5zIE5hcnJvdycsIHNhbnMtc2VyaWZcIj5Zb3UgcHJvamVjdCB5b3VyIHNvdWwgb3V0c2lkZSB5b3VyIGJvZHkgYW5kIGRpcmVjdCBpdCB0byBzdXJyb3VuZCB0aGUgdGFyZ2V0cywgc2hpZWxkaW5nIHRoZW0gZnJvbSBkYW5nZXJvdXMgbWFnaWMuIFVudGlsIHRoaXMgc3BlbGwgZW5kcywgZWFjaCB0YXJnZXQgbWF5IHRyZWF0IHRoZWlyIE1hZ2ljIERlZmVuc2UgYXMgYmVpbmcgZXF1YWwgdG8gMTIgYWdhaW5zdCBhbnkgZWZmZWN0cyB0aGF0IHRhcmdldCBpdCAodGhleSBhcmUgc3RpbGwgZnJlZSB0byB1c2UgdGhlaXIgbm9ybWFsIERlZmVuc2Ugc2NvcmUgaWYgaGlnaGVyIHRoYW4gMTIpLsKgPC9zcGFuPjwvcD4iLCJvcmlnaW4iOm51bGwsInRpbnQiOm51bGwsInRyYW5zZmVyIjpmYWxzZSwic3RhdHVzZXMiOltdLCJmbGFncyI6eyJwcm9qZWN0ZnUiOnsiQ3Jpc2lzSW50ZXJhY3Rpb24iOiJub25lIn19fQ==]</p><p>@LOSS[5 mp] para <strong>um</strong> alvo.</p><p>@LOSS[10 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[15 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR208"
+    },
+    "jyakaYH34Wp0AlVZ": {
+      "name": "Mortalha Elemental",
+      "summary": "",
+      "description": "<p>Você entrelaça energia mágica e protege os alvos da fúria dos elementos. Escolha um tipo de dano: <strong>ar</strong>, <strong>raio</strong>, <strong>terra</strong>, <strong>fogo</strong> ou <strong>gelo</strong>. Até este feitiço terminar, cada alvo ganha Resistência contra o tipo de dano escolhido.</p><hr /><ul><li><p><strong>Alvos Recebem: </strong>@TYPE[affinity air resistance e:eos i:1 t:source], @TYPE[affinity bolt resistance e:eos i:1 t:source], @TYPE[affinity earth resistance e:eos i:1 t:source], @TYPE[affinity fire resistance e:eos i:1 t:source], ou @TYPE[affinity ice resistance e:eos i:1 t:source]</p></li></ul>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR188"
+    },
+    "mPwO3kzv6N1P1kiD": {
+      "name": "Espelho",
+      "summary": "",
+      "description": "<p>Você distorce as leis da magia. Até este feitiço terminar, se um feitiço ofensivo ( @ICON[offensive] ) for conjurado contra o alvo, a criatura que conjurou esse feitiço ofensivo será alvo em seu lugar (quaisquer outros alvos do feitiço ofensivo serão afetados normalmente). Assim que isso acontecer, este feitiço termina.</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR193"
+    },
+    "odCKj31VovzmcEUw": {
+      "name": "Aceleração",
+      "summary": "",
+      "description": "<p>Você dobra o tecido do tempo. Até este feitiço terminar, o alvo ganha a habilidade de realizar uma única ação adicional em cada um de seus turnos. Assim que o alvo tiver realizado um total de duas ações adicionais concedidas por este feitiço, este feitiço termina.</p><hr /><p>@LOSS[20 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR192"
+    },
+    "pGDJPfT1bc2vErY9": {
+      "name": "Barreira",
+      "summary": "",
+      "description": "<p>Você projeta sua alma para fora do corpo e a tece em uma barreira para proteger os alvos de ataques. Até este feitiço terminar, cada alvo pode tratar sua Defesa como sendo igual a 12 contra quaisquer efeitos que o tenham como alvo (eles ainda podem usar seu valor normal de Defesa se este for superior a 12).</p><hr /><p>@EFFECT[eyJuYW1lIjoiQmFycmllciIsImljb24iOiJpY29ucy9tYWdpYy9kZWZlbnNpdmUvYmFycmllci1zaGllbGQtZG9tZS1waW5rLndlYnAiLCJjaGFuZ2VzIjpbeyJrZXkiOiJzeXN0ZW0uZGVyaXZlZC5kZWYudmFsdWUiLCJtb2RlIjo0LCJ2YWx1ZSI6IjEyIn1dLCJkaXNhYmxlZCI6ZmFsc2UsImR1cmF0aW9uIjp7InN0YXJ0VGltZSI6MCwic2Vjb25kcyI6bnVsbCwiY29tYmF0IjpudWxsLCJyb3VuZHMiOm51bGwsInR1cm5zIjpudWxsLCJzdGFydFJvdW5kIjpudWxsLCJzdGFydFR1cm4iOm51bGx9LCJkZXNjcmlwdGlvbiI6IjxwPjxzcGFuIGNsYXNzPVwiZm9udHN0eWxlMFwiPlZvY8OqIHByb2pldGEgc3VhIGFsbWEgcGFyYSBmb3JhIGRvIGNvcnBvIGUgYSB0ZWNlIGVtIHVtYSBiYXJyaWVyYSBwYXJhIHByb3RlZ2VyIG9zIGFsdm9zIGRlIGF0YXF1ZXMuIEF0w6kgZXN0ZSBmZWl0acOqY28gdGVybWluYXIsIGNhZGEgYWx2byBwb2RlIHRyYXRhciBzdWEgRGVmZXNhIGNvbW8gc2VuZG8gaWd1YWwgYSAxMiBjb250cmEgcXVhaXMgaWVmZWl0b3MgcXVlIG8gdGVuaGFtIGNvbW8gYWx2byAoZWxlcyBhaW5kYSBwb2RlbSB1c2FyIHNldSB2YWxvciBub3JtYWwgZGUgRGVmZXNhIHNlIGVzdGUgZm9yIHN1cGVyaW9yIGEgMTIpLjwvc3Bhbj48L3A+Iiwib3JpZ2luIjpudWxsLCJ0aW50IjpudWxsLCJ0cmFuc2ZlciI6ZmFsc2UsInN0YXR1c2VzIjpbXSwiZmxhZ3MiOnsicHJvamVjdGZ1Ijp7IkNyaXNpc0ludGVyYWN0aW9uIjoibm9uZSJ9fX0=]</p><p>@LOSS[5 mp] para <strong>um</strong> alvo.</p><p>@LOSS[10 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[15 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR208"
+    },
+    "puwGwI8mNZeDo7Il": {
+      "name": "Piedade",
+      "summary": "",
+      "description": "<p>Você fortalece o coração de uma criatura contra o sofrimento e o desespero. Até este feitiço terminar, se o alvo fosse ser reduzido a 0 Pontos de Vida, ele permanece de pé com exatamente 1 Ponto de Vida. Assim que isso acontecer, este feitiço termina.</p><hr /><p>@LOSS[20 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR209"
+    },
+    "q0iHNjkDnWaQJgZN": {
+      "name": "Umbra",
+      "summary": "",
+      "description": "<p>Uma tempestade de energia sombria transforma a matéria em cinzas. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de trevas</strong>.</p><p><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre @EFFECT[weak].</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "Cada alvo atingido por este feitiço sofre fraco.",
+      "class": "Entropista",
+      "source": "FUCR193"
+    },
+    "rJzSHOASX2ZXOx2u": {
+      "name": "Glacies",
+      "summary": "",
+      "description": "<p>Você cobre seus inimigos com uma espessa camada de gelo. Cada alvo atingido por este feitiço sofre <strong>【RA + 15】 de dano de gelo</strong>.</p><p><strong>Oportunidade:</strong> Cada alvo atingido por este feitiço sofre @EFFECT[slow].</p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "Cada alvo atingido por este feitiço sofre lento.",
+      "class": "Elementalista",
+      "source": "FUCR188"
+    },
+    "rOzrw717cgCgjTZ7": {
+      "name": "Efeito: Anomalia"
+    },
+    "tUIUOqw8U9flVYFn": {
+      "name": "Enfurecer",
+      "summary": "",
+      "description": "<p>Você faz com que uma criatura perca qualquer vestígio de autocontrole e aja de forma imprudente. O alvo sofre @EFFECT[enraged] e não pode realizar as ações <strong>Guarda</strong> ou <strong>Feitiço</strong> em seu próximo turno.</p><hr /><p>@LOSS[10 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR208"
+    },
+    "uQd6aE423mPv12Vc": {
+      "name": "Curar",
+      "summary": "",
+      "description": "<p>Você revigora seus aliados, aliviando sua dor e curando sua fadiga. Cada alvo recupera @HEAL[40 hp]<span>. Esse valor aumenta para </span>@HEAL[50 hp] <span>se você for <strong>nível 20 ou superior</strong>, ou para </span>@HEAL[60 hp] <span>se você for <strong>nível 40 ou superior</strong>.</span></p><hr /><p>@LOSS[10 mp] para <strong>um</strong> alvo.</p><p>@LOSS[20 mp] para <strong>dois</strong> alvos.</p><p>@LOSS[30 mp] para <strong>três</strong> alvos.</p>",
+      "target_description": "Até três criaturas",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR209"
+    },
+    "xp65Fb9BoQuEN6hC": {
+      "name": "Esperança",
+      "summary": "",
+      "description": "<h4>Habilidade Heróica Necessária: Esperança</h4><p>Você reacende as chamas da coragem e da esperança dentro de um herói derrotado. Escolha um Personagem Jogador que tenha <strong>se rendido</strong>, mas ainda esteja presente na cena: esse Personagem Jogador imediatamente recobra a consciência e recupera uma quantidade de Pontos de Vida igual ao seu valor de <strong>Crise</strong>. Note que este feitiço não anula as <strong>consequências</strong> da rendição do personagem e não serve se ele tiver deixado a cena como parte da rendição — como, por exemplo, se foi capturado e arrastado para longe, ou se ficou preso em uma dimensão paralela, e assim por diante.</p><p>Um Personagem Jogador só pode ser afetado por este feitiço uma vez por cena; se um personagem for trazido de volta ao conflito por este feitiço e, em seguida, for reduzido novamente a 0 Pontos de Vida, ele deve <strong>sacrificar-se</strong> ou <strong>render-se</strong> conforme as regras normais (incluindo uma nova <strong>consequência</strong> e mais 2 Pontos de Fábula se optar por render-se).</p><hr /><p>@LOSS[40 mp]</p>",
+      "target_description": "Especial",
+      "opportunity": "",
+      "class": "Espiritualista",
+      "source": "FUCR237"
+    },
+    "z3MJucbao8SYheqG": {
+      "name": "Clarão",
+      "summary": "",
+      "description": "<p>Você canaliza um único raio de fogo contra seu inimigo, sua temperatura tão alta que atravessa a maioria das defesas. O alvo sofre <strong>【RA + 25】 de dano de fogo</strong>.</p><p>O dano causado por este feitiço <strong>ignora Resistências</strong>.</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Elementalista",
+      "source": "FUCR188"
+    },
+    "ztNmooCW5dwZqwPx": {
+      "name": "Anomalia",
+      "summary": "",
+      "description": "<p>Você altera a própria natureza do seu alvo. Até este feitiço terminar, se o alvo fosse sofrer dano de um tipo ao qual ele Absorve ou é Imune, em vez disso ele será tratado como se fosse Vulnerável a esse tipo de dano. Assim que isso acontecer, este feitiço termina.</p><hr /><p>@LOSS[20 mp]</p>",
+      "target_description": "Uma criatura",
+      "opportunity": "",
+      "class": "Entropista",
+      "source": "FUCR192"
+    }
+  }
+}

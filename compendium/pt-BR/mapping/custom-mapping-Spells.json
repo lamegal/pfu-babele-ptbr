@@ -1,0 +1,29 @@
+{
+  "actor": {},
+  "item": {
+    "0": {
+      "key": "source",
+      "value": "system.source.value"
+    },
+    "1": {
+      "key": "summary",
+      "value": "system.summary.value"
+    },
+    "2": {
+      "key": "description",
+      "value": "system.description"
+    },
+    "3": {
+      "key": "target_description",
+      "value": "system.target.value"
+    },
+    "4": {
+      "key": "opportunity",
+      "value": "system.opportunity"
+    },
+    "5": {
+      "key": "class",
+      "value": "system.class.value"
+    }
+  }
+}
